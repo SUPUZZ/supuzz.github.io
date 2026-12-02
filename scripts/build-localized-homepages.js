@@ -23,7 +23,7 @@ for (const locale of locales.filter(locale => locale.directory !== 'en')) {
                     <p class="home-eyebrow">${escape(h.eyebrow)}</p>
                     <h1>${escape(h.title)}<br><span>${escape(h.accent)}</span></h1>
                     <p class="hero-description">${escape(h.description)}</p>
-                    ${h.future ? `<a href="future.html" class="hero-future">${escape(h.future)}</a>` : ''}
+                    ${h.puzzle ? `<a href="puzzle.html" class="hero-future">${escape(h.puzzle)}</a>` : ''}
                 </div>
                 <figure class="hero-img">
                     <span class="hero-image-label">${escape(h.imageLabel)}</span>
