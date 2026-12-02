@@ -168,6 +168,8 @@ GitHub Pages 部署使用零秒 `meta refresh` 和指向新地址的 canonical�
 
 根首页 `/`、`/index.html` 直接展示完整英文首页，不再显示跳转提示或根据浏览器语言跳走。`scripts/build-root-homepage.js` 从 `en/index.html` 生成根入口，开发和生产构建自动执行；更新英文首页后可运行 `npm run homepage:root` 单独同步。生成的根文件保留公共头尾 include，使用 `<base href="/en/">` 确保导航、商品、文章、样式和模块引用与英文目录一致。canonical 保留 `https://supuzz.com/en/index.html`，统一同内容入口的搜索信号。
 
+首页由 `builders/HomeBuilder.js`、`templates/pages/home.cjs` 和 `resource/home/<locale>.json` 生成，英雄区文案在 `resource/homepage-locales.json`。`npm run home:base` 只写首页骨架；`npm run homepage:build` 会继续运行商品集合、评论、首页文章卡片和根入口脚本，生成完整首页。商品、评论和文章区仍由各自的数据脚本填充，避免在首页模板里复制这些内容。
+
 `/contact.html` 和旧文章地址继续使用一致的固定英文跳转和 canonical，不添加 `noindex`。`lang.html?from=...` 是语言选择工具页，继续保留 `noindex, follow`；它不需要作为搜索结果收录。
 
 运行 `npm run seo:check` 检查源文件，或在构建后运行 `npm run seo:check -- --dist` 检查发布产物。生产构建自动执行后者，检查所有旧网址的零秒跳转、canonical、目标可索引性和 sitemap，防止重新加入 `noindex` 或跳转到不存在的页面。Search Console 中旧网址转为“网页会自动重定向”属于正常结果，正式内容以语言目录中的规范网址为准。

@@ -1,0 +1,45 @@
+{
+  "geoRegion": "US",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "alternateName": "SUPUZZ Kids Products",
+      "url": "https://supuzz.com/en/",
+      "logo": "https://supuzz.com/images/android-chrome-512x512.png",
+      "description": "Discover SUPUZZ's new coral STEM building blocks for kids. Explore Coral Reef, Icy World and Dinosaur series, multi-dimensional building play and Christmas gift ideas.",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Support",
+        "email": "atmanpro@163.com",
+        "url": "https://supuzz.com/en/contact.html"
+      },
+      "sameAs": [
+        "https://twitter.com/SupuzzBrand"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SUPUZZ | New Coral STEM Building Blocks for Kids – Coral, Icy World & Dinosaur Series",
+      "description": "Discover SUPUZZ's new coral STEM building blocks for kids. Explore Coral Reef, Icy World and Dinosaur series, multi-dimensional building play and Christmas gift ideas.",
+      "url": "https://supuzz.com/en/index.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "SUPUZZ",
+        "url": "https://supuzz.com/"
+      },
+      "inLanguage": "en-US"
+    }
+  ],
+  "currency": null
+}

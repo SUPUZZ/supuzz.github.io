@@ -1,0 +1,28 @@
+{
+  "geoRegion": "ES",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/es/index.html",
+      "logo": "/images/android-chrome-512x512.png",
+      "description": "Descubre los nuevos bloques STEM de coral de SUPUZZ para niños. Explora las series Arrecife de coral, Mundo de hielo y Dinosaurios, construcciones multidimensionales e ideas de regalos de Navidad.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Wholesale Inquiries",
+        "url": "https://supuzz.com/es/contact.html"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/es/index.html"
+    }
+  ],
+  "currency": "es"
+}

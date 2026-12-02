@@ -22,7 +22,7 @@ const items = featuredFiles.map(file => {
   return post;
 });
 if (new Set(items.map(post => post.file)).size !== items.length) throw new Error('Duplicate homepage posts');
-for (const directory of ['en', ...Object.keys(translations)]) {
+for (const directory of [...new Set(['en', ...Object.keys(translations)])]) {
 const copy = translations[directory]?.journal || {
   eyebrow:'OUR WORLD', title:'Inside SUPUZZ.', intro:'Meet the ideas behind our toys, and discover new ways to play.',
   all:'Explore all articles', story:'Our story', play:'Play ideas'

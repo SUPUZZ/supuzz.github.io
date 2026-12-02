@@ -220,9 +220,10 @@ function generateLocale(locale) {
     <link rel="icon" href="../images/favicon.ico">
     <meta name="theme-color" content="#FEDD00">
     ${jsonLd(schema)}
+
     <link rel="canonical" href="${pageUrl(product)}">
     ${alternates(pageName(product))}
-  </head>
+</head>
   <body class="product-page">
     <include src="components/header.html"></include>
     <main class="product-detail container" data-product-theme="${product.key}">
@@ -260,7 +261,7 @@ function generateLocale(locale) {
   }
 
   function alternates(filename) {
-    return [...locales.map(item => `<link rel="alternate" hreflang="${item.directory}" href="${site}/${item.directory}/${filename}">`), `<link rel="alternate" hreflang="x-default" href="${site}/en/${filename}">`].join('\n  ');
+    return [...locales.map(item => `<link rel="alternate" hreflang="${item.directory}" href="${site}/${item.directory}/${filename}">`), `<link rel="alternate" hreflang="x-default" href="${site}/en/${filename}">`].join('\n    ');
   }
   for (const product of availableCatalog) fs.writeFileSync(path.join(root, locale.directory, pageName(product)), localizeUi(productPage(product)).replace(/[ \t]+$/gm, ''));
 
@@ -320,7 +321,7 @@ function generateLocale(locale) {
   const homeMeta = { description:locale.homeDescription, keywords:locale.homeKeywords, 'og:title':locale.homeTitle, 'og:description':locale.homeDescription, 'twitter:title':locale.homeTitle, 'twitter:description':locale.homeDescription, 'og:image':site + productImages(availableCatalog[0])[0].file, 'twitter:image':site + productImages(availableCatalog[0])[0].file, 'og:image:width':String(productImages(availableCatalog[0])[0].width), 'og:image:height':String(productImages(availableCatalog[0])[0].height), 'og:locale':locale.ogLocale, 'og:image:alt':locale.homeTitle, 'twitter:image:alt':locale.homeTitle };
   home = home.replace(/<meta\b[^>]*>/g, tag => { const key=tag.match(/(?:name|property)="([^"]+)"/)?.[1]; return Object.hasOwn(homeMeta,key) ? tag.replace(/content="[^"]*"/, 'content="' + escape(homeMeta[key]) + '"') : tag; });
   home = home.replace(/\s*<link\b[^>]*(?:rel="canonical"|hreflang=)[^>]*>/g, '');
-  home = home.replace('</head>', '<link rel="canonical" href="' + site + '/' + locale.directory + '/index.html">\n' + alternates('index.html') + '\n</head>');
+  home = home.replace('</head>', '\n    <link rel="canonical" href="' + site + '/' + locale.directory + '/index.html">\n    ' + alternates('index.html') + '\n</head>');
   if (!home.includes('href="../css/products-en.css"')) home = home.replace('<link rel="stylesheet" href="../css/style.css">', '<link rel="stylesheet" href="../css/style.css">\n    <link rel="stylesheet" href="../css/products-en.css">');
   if (!home.includes('src="/js/products-en.js"')) home = home.replace('</body>', '    <script type="module" src="/js/products-en.js"></script>\n</body>');
   home = home.replace('width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no', 'width=device-width, initial-scale=1.0');

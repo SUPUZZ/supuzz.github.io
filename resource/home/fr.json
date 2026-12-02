@@ -1,0 +1,52 @@
+{
+  "geoRegion": "FR",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "alternateName": "SUPUZZ Kids Products",
+      "url": "https://supuzz.com/fr/",
+      "logo": "/images/android-chrome-512x512.png",
+      "description": "Découvrez les nouveaux blocs STEM SUPUZZ sur le thème du corail pour enfants. Explorez les séries Récif corallien, Monde de glace et Dinosaures, les constructions multidimensionnelles et des idées de cadeaux de Noël.",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Wholesale Inquiries",
+        "email": "atmanpro@163.com",
+        "url": "https://supuzz.com/fr/contact.html"
+      },
+      "sameAs": [
+        "https://twitter.com/SupuzzBrand"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/fr/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SUPUZZ | Nouveaux blocs STEM sur le thème du corail pour enfants – Corail, Glace et Dinosaures",
+      "description": "Découvrez les nouveaux blocs STEM SUPUZZ sur le thème du corail pour enfants. Explorez les séries Récif corallien, Monde de glace et Dinosaures, les constructions multidimensionnelles et des idées de cadeaux de Noël.",
+      "url": "https://supuzz.com/fr/index.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "SUPUZZ",
+        "url": "https://supuzz.com/"
+      },
+      "inLanguage": "fr"
+    }
+  ],
+  "currency": null,
+  "lateStyles": true
+}

@@ -1,0 +1,51 @@
+{
+  "geoRegion": "TW",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "alternateName": "SUPUZZ Kids Products",
+      "url": "https://supuzz.com/zh-Hant/",
+      "logo": "/images/android-chrome-512x512.png",
+      "description": "探索 SUPUZZ 新款兒童珊瑚 STEM 積木，認識珊瑚礁、冰雪世界與恐龍系列，體驗多維積木的立體拼搭樂趣。發掘兒童 STEM 玩具與聖誕禮物靈感，為孩子開啟新的創意冒險。",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Wholesale Inquiries",
+        "email": "atmanpro@163.com",
+        "url": "https://supuzz.com/zh-Hant/contact.html"
+      },
+      "sameAs": [
+        "https://twitter.com/SupuzzBrand"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/zh-Hant/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SUPUZZ｜新款兒童珊瑚 STEM 積木｜珊瑚、冰雪與恐龍系列",
+      "description": "探索 SUPUZZ 新款兒童珊瑚 STEM 積木，認識珊瑚礁、冰雪世界與恐龍系列，體驗多維積木的立體拼搭樂趣。發掘兒童 STEM 玩具與聖誕禮物靈感，為孩子開啟新的創意冒險。",
+      "url": "https://supuzz.com/zh-Hant/index.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "SUPUZZ",
+        "url": "https://supuzz.com/"
+      },
+      "inLanguage": "zh-Hant"
+    }
+  ],
+  "currency": null
+}

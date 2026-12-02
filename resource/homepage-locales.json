@@ -1,4 +1,18 @@
 {
+  "en": {
+    "hero": {
+      "eyebrow": "SMALL PIECES. BIG IMAGINATIONS.",
+      "title": "Coral Reef",
+      "accent": "Building Set.",
+      "description": "A little ocean. A world of possibilities. Create colorful coral gardens, meet sea creatures, and dream up a new underwater adventure.",
+      "puzzle": "Play Puzzle Online",
+      "imageLabel": "MEET YOUR NEXT LITTLE WORLD",
+      "imageAlt": "SUPUZZ Coral Reef L3 136-piece building set with colorful coral and sea creatures",
+      "collection": "THE CORAL REEF COLLECTION",
+      "caption": "Made for their imagination.",
+      "worlds": "MORE WORLDS TO BUILD"
+    }
+  },
   "es": {
     "hero": {
       "eyebrow": "PIEZAS PEQUEÑAS. GRANDES IDEAS.",

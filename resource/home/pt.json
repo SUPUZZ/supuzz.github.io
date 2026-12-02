@@ -1,0 +1,51 @@
+{
+  "geoRegion": "PT",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "alternateName": "SUPUZZ Kids Products",
+      "url": "https://supuzz.com/pt/",
+      "logo": "/images/android-chrome-512x512.png",
+      "description": "Descubra os novos blocos STEM de coral da SUPUZZ para crianças. Explore as séries Recife de coral, Mundo de gelo e Dinossauros, construções multidimensionais e ideias de presentes de Natal.",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Wholesale Inquiries",
+        "email": "atmanpro@163.com",
+        "url": "https://supuzz.com/pt/contact.html"
+      },
+      "sameAs": [
+        "https://twitter.com/SupuzzBrand"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/pt/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SUPUZZ | Novos blocos STEM de coral para crianças – Coral, Gelo e Dinossauros",
+      "description": "Descubra os novos blocos STEM de coral da SUPUZZ para crianças. Explore as séries Recife de coral, Mundo de gelo e Dinossauros, construções multidimensionais e ideias de presentes de Natal.",
+      "url": "https://supuzz.com/pt/index.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "SUPUZZ",
+        "url": "https://supuzz.com/"
+      },
+      "inLanguage": "pt"
+    }
+  ],
+  "currency": null
+}

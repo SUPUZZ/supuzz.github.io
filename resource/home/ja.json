@@ -1,0 +1,51 @@
+{
+  "geoRegion": "JP",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "alternateName": "SUPUZZ キッズプロダクト",
+      "url": "https://supuzz.com/ja/",
+      "logo": "/images/android-chrome-512x512.png",
+      "description": "SUPUZZの新しい子ども向けサンゴSTEMブロックをご紹介。サンゴ礁・氷の世界・恐竜シリーズで、多方向につなぐ立体的な組み立て遊びを楽しめます。子ども向けSTEM玩具やクリスマスプレゼントのアイデアを見つけましょう。",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "卸売り問い合わせ",
+        "email": "atmanpro@163.com",
+        "url": "https://supuzz.com/ja/contact.html"
+      },
+      "sameAs": [
+        "https://twitter.com/SupuzzBrand"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/ja/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SUPUZZ｜新しい子ども向けサンゴSTEMブロック｜サンゴ・氷の世界・恐竜シリーズ",
+      "description": "SUPUZZの新しい子ども向けサンゴSTEMブロックをご紹介。サンゴ礁・氷の世界・恐竜シリーズで、多方向につなぐ立体的な組み立て遊びを楽しめます。子ども向けSTEM玩具やクリスマスプレゼントのアイデアを見つけましょう。",
+      "url": "https://supuzz.com/ja/index.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "SUPUZZ",
+        "url": "https://supuzz.com/"
+      },
+      "inLanguage": "ja-JP"
+    }
+  ],
+  "currency": "ja"
+}

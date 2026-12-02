@@ -1,0 +1,51 @@
+{
+  "geoRegion": "DE",
+  "ogImage": "https://supuzz.com/product-images/supuzz-waffle-building-blocks-128-main.webp",
+  "ogImageWidth": 876,
+  "ogImageHeight": 1200,
+  "structuredData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SUPUZZ",
+      "alternateName": "SUPUZZ Kids Products",
+      "url": "https://supuzz.com/de/",
+      "logo": "/images/android-chrome-512x512.png",
+      "description": "Entdecke die neuen Korallen-STEM-Bausteine von SUPUZZ für Kinder: die Serien Korallenriff, Eiswelt und Dinosaurier, mehrdimensionales Bauen und Weihnachtsgeschenkideen.",
+      "foundingDate": "2023",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Wholesale Inquiries",
+        "email": "atmanpro@163.com",
+        "url": "https://supuzz.com/de/contact.html"
+      },
+      "sameAs": [
+        "https://twitter.com/SupuzzBrand"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SUPUZZ",
+      "url": "https://supuzz.com/de/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SUPUZZ | Neue Korallen-STEM-Bausteine für Kinder – Korallenriff, Eiswelt & Dinosaurier",
+      "description": "Entdecke die neuen Korallen-STEM-Bausteine von SUPUZZ für Kinder: die Serien Korallenriff, Eiswelt und Dinosaurier, mehrdimensionales Bauen und Weihnachtsgeschenkideen.",
+      "url": "https://supuzz.com/de/index.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "SUPUZZ",
+        "url": "https://supuzz.com/"
+      },
+      "inLanguage": "de"
+    }
+  ],
+  "currency": null
+}
