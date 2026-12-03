@@ -21,6 +21,7 @@
       "description": "Un pequeño océano lleno de posibilidades. Crea jardines de coral, conoce animales marinos e imagina una nueva aventura bajo el agua.",
       "explore": "Explorar la colección",
       "shop": "SUPUZZ en Amazon",
+      "puzzle": "Jugar a Puzzle Online",
       "imageLabel": "TU PRÓXIMO PEQUEÑO MUNDO",
       "imageAlt": "Set SUPUZZ Arrecife de Coral L3 de 136 piezas con corales y animales marinos",
       "collection": "LA COLECCIÓN ARRECIFE DE CORAL",
@@ -68,7 +69,7 @@
     "hero": {
       "eyebrow": "小さなピース。大きな想像力。", "title": "サンゴ礁の", "accent": "ブロックセット。",
       "description": "小さな海に、広がる可能性。色とりどりのサンゴをつくり、海の生きものと出会い、新しい海の冒険を想像しよう。",
-      "explore": "コレクションを見る", "shop": "AmazonでSUPUZZを見る",
+      "explore": "コレクションを見る", "shop": "AmazonでSUPUZZを見る", "puzzle": "Puzzle Online で遊ぶ",
       "imageLabel": "次はどんな小さな世界をつくろう", "imageAlt": "色鮮やかなサンゴと海の生きものが入ったSUPUZZ サンゴ礁 L3・136ピースセット",
       "collection": "サンゴ礁コレクション", "caption": "想像力をかたちに。", "worlds": "もっと広がるブロックの世界"
     },
@@ -151,7 +152,7 @@
     "hero": {
       "eyebrow": "KLEINE TEILE. GROSSE FANTASIE.", "title": "Korallenriff", "accent": "zum Bauen.",
       "description": "Ein kleiner Ozean voller Möglichkeiten. Baue bunte Korallengärten, entdecke Meerestiere und erfinde dein nächstes Unterwasserabenteuer.",
-      "explore": "Kollektion entdecken", "shop": "SUPUZZ auf Amazon", "imageLabel": "DEINE NÄCHSTE KLEINE WELT",
+      "explore": "Kollektion entdecken", "shop": "SUPUZZ auf Amazon", "puzzle": "Puzzle Online spielen", "imageLabel": "DEINE NÄCHSTE KLEINE WELT",
       "imageAlt": "SUPUZZ Korallenriff L3 mit 136 Bauteilen, bunten Korallen und Meerestieren", "collection": "DIE KORALLENRIFF-KOLLEKTION",
       "caption": "Für ihre Fantasie gemacht.", "worlds": "NOCH MEHR WELTEN ZUM BAUEN"
     },
@@ -190,7 +191,7 @@
     "hero": {
       "eyebrow": "PEÇAS PEQUENAS. GRANDES IDEIAS.", "title": "Recife de coral", "accent": "para montar.",
       "description": "Um pequeno oceano cheio de possibilidades. Crie jardins de coral coloridos, conheça animais marinhos e imagine uma nova aventura debaixo de água.",
-      "explore": "Explorar a coleção", "shop": "SUPUZZ na Amazon", "imageLabel": "O SEU PRÓXIMO PEQUENO MUNDO",
+      "explore": "Explorar a coleção", "shop": "SUPUZZ na Amazon", "puzzle": "Jogar Puzzle Online", "imageLabel": "O SEU PRÓXIMO PEQUENO MUNDO",
       "imageAlt": "Conjunto SUPUZZ Recife de Coral L3 com 136 peças, corais coloridos e animais marinhos", "collection": "A COLEÇÃO RECIFE DE CORAL", "caption": "Para dar forma à imaginação.", "worlds": "MAIS MUNDOS PARA CONSTRUIR"
     },
     "journal": {
@@ -228,7 +229,7 @@
     "hero": {
       "eyebrow": "PETITES PIÈCES. GRANDE IMAGINATION.", "title": "Récif de corail", "accent": "à construire.",
       "description": "Un petit océan plein de possibilités. Créez des jardins de corail colorés, découvrez les animaux marins et imaginez une nouvelle aventure sous l’eau.",
-      "explore": "Découvrir la collection", "shop": "SUPUZZ sur Amazon", "imageLabel": "VOTRE PROCHAIN PETIT MONDE",
+      "explore": "Découvrir la collection", "shop": "SUPUZZ sur Amazon", "puzzle": "Jouer à Puzzle Online", "imageLabel": "VOTRE PROCHAIN PETIT MONDE",
       "imageAlt": "Coffret SUPUZZ Récif de Corail L3 de 136 pièces avec coraux colorés et animaux marins", "collection": "LA COLLECTION RÉCIF DE CORAIL", "caption": "Pour donner forme à leur imagination.", "worlds": "ENCORE DES MONDES À CONSTRUIRE"
     },
     "journal": {
