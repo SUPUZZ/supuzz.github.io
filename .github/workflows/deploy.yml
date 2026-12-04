@@ -100,3 +100,5 @@ jobs:
         run: |
           echo "::error::GitHub Pages deploy failed on all 4 attempts (artifact listing race, see actions/deploy-pages#451)."
           exit 1
+
+# Trigger note: workflow re-registered after the December 2026 Actions incident.
