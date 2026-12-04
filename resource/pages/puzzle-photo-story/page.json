@@ -1,0 +1,114 @@
+{
+  "file": "article-puzzle-photo-story.html",
+  "builder": "PuzzlePhotoStoryBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/article-guide.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-12-04T10:00:00+08:00",
+    "dateModified": "2026-12-04T10:00:00+08:00",
+    "image": "/product-images/journal/article-puzzle-photo-story-cover.webp",
+    "imageWidth": 1440,
+    "imageHeight": 810,
+    "summary": true,
+    "sections": [
+      {
+        "key": "why"
+      },
+      {
+        "key": "how",
+        "list": true,
+        "ordered": true
+      },
+      {
+        "key": "amazon",
+        "links": [
+          {
+            "key": "playPuzzle",
+            "href": "puzzle.html"
+          },
+          {
+            "key": "snowGarden",
+            "href": "product-icy-world-l2.html"
+          },
+          {
+            "key": "amazon",
+            "href": "https://www.amazon.com/stores/Supuzz/page/F8F78FC5-0171-41C7-93DF-ABE20C958710"
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "table": true
+      },
+      {
+        "key": "privacy"
+      },
+      {
+        "key": "together",
+        "image": {
+          "src": "/product-images/banner-desktop-siblings-blocks.webp",
+          "width": 1464,
+          "height": 600
+        }
+      },
+      {
+        "key": "again",
+        "links": [
+          {
+            "key": "levels",
+            "href": "article-levels.html"
+          },
+          {
+            "key": "mixPlay",
+            "href": "article-mix-play.html"
+          }
+        ]
+      },
+      {
+        "key": "mission",
+        "links": [
+          {
+            "key": "about",
+            "href": "about.html"
+          },
+          {
+            "key": "blog",
+            "href": "blog.html"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "key": "playPuzzle",
+        "href": "puzzle.html"
+      },
+      {
+        "key": "icyWorld",
+        "href": "article-icy-world.html"
+      },
+      {
+        "key": "mixPlay",
+        "href": "article-mix-play.html"
+      },
+      {
+        "key": "about",
+        "href": "about.html"
+      }
+    ]
+  }
+}

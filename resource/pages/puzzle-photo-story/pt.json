@@ -1,0 +1,188 @@
+{
+  "documentTitle": "Puzzle Online: a montagem do seu filho vira quebra-cabeça",
+  "title": "Da caixa da Amazon ao desafio do quebra-cabeça: como a SUPUZZ dá uma segunda vida à montagem do seu filho",
+  "description": "Monte um conjunto SUPUZZ, tire uma foto e transforme-a em quebra-cabeça grátis no navegador: 9 a 49 peças, sem app, e a foto nunca sai do seu aparelho.",
+  "imageAlt": "Uma montagem de jardim de neve SUPUZZ ao lado da mesma imagem recortada em um quebra-cabeça 4×4 no navegador",
+  "homeLabel": "Início",
+  "blogLabel": "Blog",
+  "shortTitle": "Da montagem ao desafio do quebra-cabeça",
+  "categoryLabel": "História da marca",
+  "author": "Equipe editorial SUPUZZ",
+  "publishedLabel": "Publicado em ",
+  "intro": "Um conjunto SUPUZZ costuma começar no chão. A caixa é aberta, as peças são separadas e, por uma tarde, a sala vira um jardim de neve, um recife de coral ou uma selva dos dinossauros. Depois a montagem fica pronta, a foto é tirada e vem a pergunta: e agora? O Puzzle Online é a nossa resposta. Ele transforma a foto dessa montagem em um quebra-cabeça grátis no navegador, de 9 a 49 peças, sem app, sem conta e sem enviar a imagem.",
+  "hero": {
+    "caption": "Uma foto, duas formas de jogar: a montagem na mesa e a mesma cena em um quebra-cabeça 4×4."
+  },
+  "summary": {
+    "title": "Respostas rápidas",
+    "items": [
+      "O Puzzle Online é um quebra-cabeça grátis no navegador: transforma uma foto em um jogo com 9, 16, 25, 36 ou 49 peças.",
+      "Uma montagem SUPUZZ pronta pode virar a imagem: fotografe, escolha “Usar minha foto” e jogue.",
+      "Sem app, sem cadastro e sem download; funciona em celulares, tablets e computadores.",
+      "A foto é processada no navegador e nunca é enviada aos servidores da SUPUZZ."
+    ]
+  },
+  "sections": {
+    "why": {
+      "title": "Um brinquedo não deveria terminar quando a última peça encaixa",
+      "paragraphs": [
+        "Um conjunto de montar tem um ritmo estranho. Por uma hora ou duas, é o objeto mais interessante da casa; depois, vira uma coisa pronta na estante. Nada quebrou. A brincadeira simplesmente ficou sem próximo passo.",
+        "A gente vê isso nas fotos que as famílias nos enviam: uma criança ajoelhada ao lado de um recife de coral terminado, orgulhosa e um pouco entediada. O conjunto cumpriu o papel dele. Faltava um motivo para olhar a montagem de novo.",
+        "O Puzzle Online começou como esse motivo. Não é um brinquedo novo, nem uma recompensa, nem uma lição. É só um jeito de transformar o que seu filho acabou de fazer nos próximos dez minutos de brincadeira."
+      ]
+    },
+    "how": {
+      "title": "Como uma montagem vira um desafio de quebra-cabeça",
+      "paragraphs": [
+        "O processo todo leva cerca de um minuto para preparar, o que importa quando uma mão segura o celular e a outra segura um brinquedo.",
+        "Não existe foto perfeita. Uma foto de frente, tirada de um pouco acima e com a montagem inteira no enquadramento, já basta para o jogo cortar um quebra-cabeça limpo."
+      ],
+      "items": [
+        "Monte e exponha. Termine uma cena SUPUZZ, ou deixe seu filho inventar uma, e coloque-a onde a luz seja uniforme.",
+        "Tire uma foto. Chegue perto o bastante para a montagem ocupar o enquadramento e mantenha a câmera firme por um segundo.",
+        "Abra o Puzzle Online. Em supuzz.com, abra Jogos e escolha Puzzle Online. Nada para instalar, nada para cadastrar.",
+        "Escolha “Usar minha foto”. Pegue a imagem na galeria do celular e escolha uma grade de 3×3 (9 peças) até 7×7 (49 peças).",
+        "Resolva e depois remonte. Arraste as peças até encaixá-las de novo e pergunte o que seu filho mudaria no conjunto de verdade."
+      ]
+    },
+    "amazon": {
+      "title": "Da caixa da Amazon ao primeiro quebra-cabeça",
+      "paragraphs": [
+        "Muitas famílias conhecem a SUPUZZ por um pedido na Amazon. O conjunto chega, a caixa é aberta e, por um tempo, o site é a última coisa em que alguém pensa.",
+        "Queríamos que o site fosse útil naquele momento, e não só na próxima compra. Por isso o Puzzle Online não pede nada: sem conta, sem e-mail, sem brinquedo novo. As imagens do jogo vêm dos nossos conjuntos de jardim de neve, recife de coral, selva dos dinossauros e blocos waffle arco-íris, e a opção de usar a própria foto funciona com qualquer montagem, de qualquer marca.",
+        "Se você ainda está escolhendo o primeiro conjunto, cada coleção de quebra-cabeças leva de volta ao brinquedo que a inspirou, para você ver quantos detalhes cabem em um quebra-cabeça de 9 peças ou de 49 peças."
+      ],
+      "links": {
+        "playPuzzle": "Jogar o Puzzle Online",
+        "snowGarden": "Conhecer os conjuntos de jardim de neve",
+        "amazon": "Comprar SUPUZZ na Amazon"
+      }
+    },
+    "compare": {
+      "title": "O que o quebra-cabeça acrescenta e os blocos não",
+      "paragraphs": [
+        "Um quebra-cabeça não é melhor que um conjunto de montar, e não é essa a ideia. Ele pede outro tipo de atenção, e é justamente por isso que funciona como segundo ato.",
+        "A tabela abaixo mostra a versão honesta: o que muda quando a mesma imagem sai da mesa e vai para a tela."
+      ],
+      "table": {
+        "headers": [
+          "O que as crianças praticam",
+          "Montar na mesa",
+          "Resolver a mesma imagem no navegador"
+        ],
+        "rows": [
+          [
+            "Coordenação motora fina",
+            "Apertar, girar e conectar peças",
+            "Arrastar peças pequenas com um dedo ou com o mouse"
+          ],
+          [
+            "Memória visual",
+            "Seguir um modelo ou inventar um novo",
+            "Lembrar onde fica um detalhe sem tocar nele"
+          ],
+          [
+            "Paciência e espera pela vez",
+            "Montagens longas, muitas vezes com um adulto por perto",
+            "Rodadas curtas que os irmãos podem revezar"
+          ],
+          [
+            "Olhar de perto",
+            "Escolher cores, formas e equilíbrio",
+            "Reparar em detalhes que a câmera acabou captando"
+          ]
+        ]
+      }
+    },
+    "privacy": {
+      "title": "A parte que decidimos não construir: o botão de enviar a foto",
+      "paragraphs": [
+        "Uma foto tirada no quarto de uma criança pode mostrar um nome na parede, um uniforme escolar, um irmão ao fundo. Não queríamos essa imagem parada em um servidor por causa de um quebra-cabeça.",
+        "O Puzzle Online lê a foto dentro do navegador e faz o recorte ali mesmo. A imagem não é enviada para nós, não é armazenada e não é usada para mais nada. Feche a aba e ela sumiu.",
+        "Essa escolha também facilita o uso do jogo em sala de aula: o professor pode transformar a foto do projeto da turma em um quebra-cabeça sem pedir que as famílias autorizem uma transferência de dados."
+      ]
+    },
+    "together": {
+      "title": "Um jogo que combina com o jeito que as famílias brincam",
+      "paragraphs": [
+        "O quebra-cabeça é curto de propósito. Uma rodada de 3×3 leva alguns minutos, mais ou menos a atenção que uma criança de quatro anos ainda tem depois de uma montagem longa.",
+        "Ele também dá ao adulto uma tarefa que não é “olhar para mim”. Um pai ou uma mãe pode tirar a foto, entregar o tablet e ser chamado de volta quando uma peça se recusa a encaixar. Irmãos mais velhos podem apostar corrida com o cronômetro; avós podem jogar a mesma imagem na própria tela."
+      ],
+      "image": {
+        "alt": "Duas crianças brincando juntas com blocos waffle arco-íris da SUPUZZ no chão da sala",
+        "caption": "A montagem é o material; o quebra-cabeça é uma segunda entrada para a mesma história."
+      }
+    },
+    "again": {
+      "title": "Depois, as peças voltam para o chão",
+      "paragraphs": [
+        "A parte mais útil acontece depois da última peça. Uma criança que passou dez minutos olhando uma foto tem opiniões: a árvore devia ser mais alta, o pinguim está no lugar errado, o coral precisa de mais um galho.",
+        "Então o último passo não é o jogo. É a remontagem. O quebra-cabeça dá à montagem um segundo olhar, e o segundo olhar costuma mandar as crianças de volta para a caixa.",
+        "Esse é o ciclo que a gente queria: montar, fotografar, resolver, remontar e terminar com algo que não existia antes."
+      ],
+      "links": {
+        "levels": "Como os conjuntos crescem do L1 ao L3",
+        "mixPlay": "Misturar os mundos oceano, gelo e floresta"
+      }
+    },
+    "mission": {
+      "title": "Por que uma marca de brinquedos cria um quebra-cabeça",
+      "paragraphs": [
+        "A SUPUZZ fabrica brinquedos de montar e móveis infantis. Um quebra-cabeça no navegador não é um próximo produto óbvio, e nunca vai substituir a mesa.",
+        "Nossa missão é Explore New Life: o mesmo conjunto, visto de novo, vira um mundo novo. O Puzzle Online é essa ideia na sua forma mais simples. Uma criança nem sempre precisa de um brinquedo novo para ter uma experiência nova; às vezes, ela só precisa de outro jeito de olhar para o que já tem.",
+        "PLAY WITH ALL KIDS. Às vezes isso significa irmãos em volta de uma pilha de blocos. Às vezes significa cinco minutos tranquilos com um quebra-cabeça no caminho de volta da escola."
+      ],
+      "links": {
+        "about": "Sobre a SUPUZZ",
+        "blog": "Mais histórias no blog"
+      }
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "O Puzzle Online da SUPUZZ é grátis?",
+        "answer": "Sim. Todos os quebra-cabeças em supuzz.com são gratuitos, sem cadastro, sem download e sem compras dentro do jogo."
+      },
+      {
+        "question": "Preciso de um app ou de uma conta?",
+        "answer": "Não. O Puzzle Online funciona em um navegador moderno no celular, no tablet, no notebook ou no computador. Não há nada para instalar."
+      },
+      {
+        "question": "Posso usar uma foto da montagem do meu filho?",
+        "answer": "Sim. Escolha “Usar minha foto”, selecione qualquer imagem do seu aparelho e o jogo a corta em 9 a 49 peças. A foto é processada no navegador e nunca é enviada."
+      },
+      {
+        "question": "Com quantas peças uma criança pequena deve começar?",
+        "answer": "Comece com 3×3 (9 peças) para crianças de três a quatro anos e depois avance para 4×4 (16 peças). Grades de 5×5 em diante servem para crianças maiores e adultos."
+      },
+      {
+        "question": "A foto precisa ser de um brinquedo SUPUZZ?",
+        "answer": "Não. A opção de usar a própria foto funciona com qualquer imagem: uma montagem, um desenho, um modelo de outra marca, um trabalho escolar ou uma foto de viagem."
+      },
+      {
+        "question": "Funciona no celular ou no tablet?",
+        "answer": "Sim. Arraste as peças com um dedo. Em telas pequenas, comece com 9 ou 16 peças e vire o aparelho para a horizontal para ter mais espaço."
+      },
+      {
+        "question": "Professores podem usar em sala de aula?",
+        "answer": "Sim. Como a foto nunca sai do aparelho, uma turma pode transformar a foto de um projeto em quebra-cabeça sem um termo de consentimento para transferência de dados, e não é preciso criar conta."
+      },
+      {
+        "question": "O quebra-cabeça substitui a montagem?",
+        "answer": "Não. É uma atividade curta e diferente que costuma devolver as crianças aos blocos com ideias novas. A montagem continua sendo o evento principal."
+      }
+    ]
+  },
+  "related": {
+    "title": "Continue jogando",
+    "links": {
+      "playPuzzle": "Jogar o Puzzle Online",
+      "icyWorld": "Brinquedo de empilhar jardim de neve: conjuntos Icy World",
+      "mixPlay": "Juntar oceano, gelo e floresta",
+      "about": "Sobre a SUPUZZ"
+    }
+  },
+  "backLabel": "Voltar ao blog"
+}

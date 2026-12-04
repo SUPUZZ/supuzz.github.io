@@ -34,6 +34,10 @@
     ],
     "posts": [
       {
+        "href": "article-puzzle-photo-story.html",
+        "category": "brand-story"
+      },
+      {
         "href": "article-apec-shenzhen-gifts-2026.html",
         "category": "building-blocks"
       },

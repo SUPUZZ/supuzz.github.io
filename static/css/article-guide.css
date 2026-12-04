@@ -32,3 +32,18 @@
     .article-guide .breadcrumb { padding-top: 90px; }
     .article-guide .link-box { padding: 20px; }
 }
+.article-guide .answer-box { margin: 8px 0 32px; padding: 20px 24px; border-radius: 16px; background: var(--brand-tint); border-left: 6px solid var(--brand-yellow); }
+.article-guide .answer-box h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.article-guide .answer-box ul { margin: 0; padding-left: 22px; list-style: disc; }
+.article-guide .answer-box li { margin-bottom: 6px; }
+.article-guide .answer-box li:last-child { margin-bottom: 0; }
+.article-guide .table-scroll { overflow-x: auto; margin: 8px 0 24px; }
+.article-guide table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.6; }
+.article-guide th, .article-guide td { padding: 10px 12px; border: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+.article-guide thead th { background: var(--brand-tint); color: var(--text-main); font-weight: 700; }
+.article-guide tbody tr:nth-child(even) { background: #fafafa; }
+@media (max-width: 600px) {
+    .article-guide .answer-box { padding: 16px 18px; }
+    .article-guide table { font-size: .875rem; }
+    .article-guide th, .article-guide td { padding: 8px 10px; }
+}

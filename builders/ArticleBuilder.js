@@ -27,10 +27,25 @@ class ArticleBuilder {
         };
         const links = (values, key) => {
             if (!Array.isArray(values) || !values.length) throw new Error(`Missing article links: ${key}`);
+            const localHref = /^[a-z0-9][a-z0-9-]*\.html(?:[?#][a-z0-9_?=&#%-]*)?$/;
+            const externalHref = /^https:\/\/[^\s"'<>]+$/i;
             return `<ul class="article-links">${values.map(({ key: name, href }) => {
-                if (typeof href !== 'string' || !/^[a-z0-9][a-z0-9-]*\.html(?:[?#][a-z0-9_?=&#%-]*)?$/.test(href)) throw new Error(`Invalid article link: ${key}.${name}`);
-                return `<li><a href="${escape(href)}">${text(`${key}.${name}`)}</a></li>`;
+                const isExternal = typeof href === 'string' && externalHref.test(href);
+                if (typeof href !== 'string' || (!localHref.test(href) && !isExternal)) throw new Error(`Invalid article link: ${key}.${name}`);
+                const attrs = isExternal ? ' target="_blank" rel="noopener"' : '';
+                return `<li><a href="${escape(href)}"${attrs}>${text(`${key}.${name}`)}</a></li>`;
             }).join('\n')}</ul>`;
+        };
+        const table = (key, section) => {
+            const headers = entries(`${key}.table.headers`);
+            const rows = entries(`${key}.table.rows`);
+            if (rows.some(row => !Array.isArray(row) || row.length !== headers.length)) {
+                throw new Error(`Invalid article table row: ${key}`);
+            }
+            return `<div class="table-scroll"><table>
+                    <thead><tr>${headers.map((_, index) => `<th scope="col">${text(`${key}.table.headers.${index}`)}</th>`).join('')}</tr></thead>
+                    <tbody>${rows.map((row, rowIndex) => `<tr>${row.map((_, cellIndex) => `<td>${text(`${key}.table.rows.${rowIndex}.${cellIndex}`)}</td>`).join('')}</tr>`).join('\n')}</tbody>
+                </table></div>`;
         };
         if (!Array.isArray(shared.sections) || !shared.sections.length) throw new Error('Missing article sections');
         const keys = shared.sections.map(({ key }) => key);
@@ -41,12 +56,17 @@ class ArticleBuilder {
             return `<section aria-labelledby="section-${section.key}">
                 <h2 id="section-${section.key}">${text(`${key}.title`)}</h2>
                 ${entries(`${key}.paragraphs`).map((_, index) => `<p>${text(`${key}.paragraphs.${index}`)}</p>`).join('\n')}
-                ${list}
+                ${list}${section.table ? table(key, section) : ''}
                 ${section.image ? image(section.image, `${key}.image`) : ''}
                 ${section.links ? links(section.links, `${key}.links`) : ''}
             </section>`;
         }).join('\n');
         const date = new Intl.DateTimeFormat(locale.htmlLang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(shared.datePublished));
+        const summary = shared.summary ? `
+            <aside class="answer-box" aria-labelledby="answer-title">
+                <h2 id="answer-title">${text('summary.title')}</h2>
+                <ul>${entries('summary.items').map((_, index) => `<li>${text(`summary.items.${index}`)}</li>`).join('\n')}</ul>
+            </aside>` : '';
         const newsletterCta = renderCta(locale.directory, escape, this.pageId ? `article-${this.pageId}` : 'article');
         return `
 <main class="container article-guide">
@@ -59,7 +79,7 @@ class ArticleBuilder {
         </div>
         ${image({ src: shared.image, width: shared.imageWidth, height: shared.imageHeight }, 'hero', true)}
         <div class="content">
-            <p class="intro">${text('intro')}</p>
+            <p class="intro">${text('intro')}</p>${summary}
             ${sections}
             <section class="faq-section" aria-labelledby="faq-title">
                 <h2 id="faq-title">${text('faq.title')}</h2>

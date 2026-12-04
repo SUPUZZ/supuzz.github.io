@@ -16,6 +16,7 @@
     "community:build": "node builders/CommunityBuilder.js",
     "building-blocks-premium:build": "node builders/BuildingBlocksPremiumBuilder.js",
     "coral-reef-gift-kenya:build": "node builders/CoralReefGiftKenyaBuilder.js",
+    "puzzle-photo-story:build": "node builders/PuzzlePhotoStoryBuilder.js",
     "pages:test": "node --test scripts/build-pages.test.js scripts/build-root-homepage.test.js",
     "seo:prepare": "node scripts/prepare-seo.js",
     "seo:check": "node scripts/check-seo-redirects.js",

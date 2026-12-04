@@ -1,0 +1,188 @@
+{
+  "documentTitle": "SUPUZZ Puzzle Online: Vom Bauwerk zum Puzzle",
+  "title": "Vom Amazon-Karton zur Puzzle-Herausforderung: Wie SUPUZZ dem Bauwerk deines Kindes ein zweites Leben gibt",
+  "description": "Baue ein SUPUZZ-Set, fotografiere es und mach daraus ein kostenloses Browser-Puzzle mit 9 bis 49 Teilen – ohne App, und das Foto verlässt dein Gerät nie.",
+  "imageAlt": "Ein SUPUZZ-Schneegartenbauwerk neben demselben Bild, in ein Online-Puzzle mit 4×4 Teilen zerschnitten",
+  "homeLabel": "Startseite",
+  "blogLabel": "Blog",
+  "shortTitle": "Vom Bauwerk zur Puzzle-Herausforderung",
+  "categoryLabel": "Markengeschichte",
+  "author": "SUPUZZ-Redaktion",
+  "publishedLabel": "Veröffentlicht am ",
+  "intro": "Ein SUPUZZ-Set beginnt meist auf dem Boden. Der Karton wird geöffnet, die Teile werden sortiert, und für einen Nachmittag wird das Wohnzimmer zum Schneegarten, zum Korallenriff oder zum Dinosaurier-Dschungel. Dann ist das Bauwerk fertig, das Foto ist gemacht, und die Frage kommt: Und jetzt? Puzzle Online ist unsere Antwort. Es macht aus einem Foto dieses Bauwerks ein kostenloses Browser-Puzzle mit 9 bis 49 Teilen – ohne App, ohne Konto und ohne Upload.",
+  "hero": {
+    "caption": "Ein Foto, zwei Arten zu spielen: das Bauwerk auf dem Tisch und dieselbe Szene als 4×4-Puzzle."
+  },
+  "summary": {
+    "title": "Kurz erklärt",
+    "items": [
+      "Puzzle Online ist ein kostenloses Browser-Puzzle: Es macht aus einem Foto ein Puzzle mit 9, 16, 25, 36 oder 49 Teilen.",
+      "Ein fertiges SUPUZZ-Bauwerk kann zum Bild werden – fotografieren, „Eigenes Foto verwenden“ wählen und spielen.",
+      "Keine App, keine Anmeldung, kein Download; es läuft auf Handy, Tablet und Computer.",
+      "Das Foto wird im Browser verarbeitet und nie auf SUPUZZ-Server hochgeladen."
+    ]
+  },
+  "sections": {
+    "why": {
+      "title": "Ein Spielzeug sollte nicht enden, wenn das letzte Teil einrastet",
+      "paragraphs": [
+        "Ein Bauset hat einen seltsamen Rhythmus. Ein, zwei Stunden lang ist es das interessanteste Ding im Haus, danach ist es ein fertiges Objekt im Regal. Kaputt ist nichts. Dem Spiel sind einfach die nächsten Schritte ausgegangen.",
+        "Wir sehen das in den Fotos, die uns Familien schicken: ein Kind, das neben einem fertigen Korallenriff kniet, stolz und ein wenig gelangweilt. Das Set hat seinen Job gemacht. Es fehlte ein Grund, das Bauwerk noch einmal anzusehen.",
+        "Puzzle Online begann als genau dieser Grund. Kein neues Spielzeug, keine Belohnung, keine Lektion. Nur ein Weg, aus dem, was dein Kind gerade gebaut hat, die nächsten zehn Minuten Spiel zu machen."
+      ]
+    },
+    "how": {
+      "title": "Wie aus einem Bauwerk eine Puzzle-Herausforderung wird",
+      "paragraphs": [
+        "Der ganze Ablauf braucht etwa eine Minute Vorbereitung – das zählt, wenn eine Hand das Handy hält und die andere ein Spielzeug.",
+        "Es gibt kein perfektes Foto. Eine Aufnahme von leicht oben, geradeaus, mit dem ganzen Bauwerk im Bild, reicht, damit das Spiel ein sauberes Puzzle schneiden kann."
+      ],
+      "items": [
+        "Bauen und aufstellen. Baue eine SUPUZZ-Szene fertig, oder lass dein Kind eine erfinden, und stelle sie dorthin, wo das Licht gleichmäßig ist.",
+        "Ein Foto machen. Stell dich nah genug hin, dass das Bauwerk das Bild füllt, und halte die Kamera eine Sekunde still.",
+        "Puzzle Online öffnen. Auf supuzz.com unter Spiele Puzzle Online öffnen. Nichts zu installieren, nichts anzumelden.",
+        "„Eigenes Foto verwenden“ wählen. Wähle das Bild aus deiner Galerie und dann ein Raster von 3×3 (9 Teile) bis 7×7 (49 Teile).",
+        "Lösen, dann neu bauen. Zieh die Teile wieder zusammen und frag danach, was dein Kind am echten Set ändern würde."
+      ]
+    },
+    "amazon": {
+      "title": "Vom Amazon-Karton zum ersten Puzzle",
+      "paragraphs": [
+        "Viele Familien lernen SUPUZZ über eine Bestellung bei Amazon kennen. Das Set kommt an, der Karton wird geöffnet, und eine Weile ist die Website das Letzte, woran jemand denkt.",
+        "Wir wollten, dass die Seite genau in diesem Moment nützlich ist, nicht erst beim nächsten Kauf. Deshalb verlangt Puzzle Online nichts: kein Konto, keine E-Mail, kein neues Spielzeug. Die Bilder im Spiel stammen aus unseren Schneegarten-, Korallenriff-, Dinosaurier- und Regenbogen-Sets, und die Option für das eigene Foto funktioniert mit jedem Bauwerk, von jeder Marke.",
+        "Wenn du noch ein erstes Set aussuchst: Jede Puzzle-Sammlung verlinkt zurück zum Spielzeug, das sie inspiriert hat, sodass du siehst, wie viel Detail ein Puzzle mit 9 Teilen oder mit 49 Teilen tragen würde."
+      ],
+      "links": {
+        "playPuzzle": "Puzzle Online spielen",
+        "snowGarden": "Schneegarten-Sets ansehen",
+        "amazon": "SUPUZZ bei Amazon kaufen"
+      }
+    },
+    "compare": {
+      "title": "Was das Puzzle ergänzt, was die Bausteine nicht können",
+      "paragraphs": [
+        "Ein Puzzle ist kein besseres Spielzeug als ein Bauset, und das soll es auch nicht sein. Es verlangt eine andere Art von Aufmerksamkeit – genau deshalb funktioniert es als zweiter Akt.",
+        "Die Tabelle unten ist die ehrliche Version: Was ändert sich, wenn dasselbe Bild vom Tisch auf den Bildschirm wandert?"
+      ],
+      "table": {
+        "headers": [
+          "Was Kinder üben",
+          "Bauen auf dem Tisch",
+          "Dasselbe Bild online lösen"
+        ],
+        "rows": [
+          [
+            "Feinmotorik",
+            "Teile drücken, drehen und verbinden",
+            "Kleine Teile mit einem Finger oder der Maus ziehen"
+          ],
+          [
+            "Visuelles Gedächtnis",
+            "Einer Vorlage folgen oder eine neue erfinden",
+            "Sich merken, wohin ein Detail gehört, ohne es anzufassen"
+          ],
+          [
+            "Geduld und Abwechseln",
+            "Lange Aufbauten, oft mit einem Erwachsenen daneben",
+            "Kurze Runden, bei denen Geschwister sich abwechseln können"
+          ],
+          [
+            "Genaues Hinsehen",
+            "Farben, Formen und Balance wählen",
+            "Details bemerken, die die Kamera zufällig eingefangen hat"
+          ]
+        ]
+      }
+    },
+    "privacy": {
+      "title": "Den Teil, den wir nicht gebaut haben: einen Upload-Button",
+      "paragraphs": [
+        "Ein Foto aus dem Kinderzimmer kann einen Namen an der Wand zeigen, eine Schuluniform, ein Geschwisterkind im Hintergrund. Wir wollten nicht, dass dieses Bild wegen eines Puzzles auf einem Server liegt.",
+        "Puzzle Online liest das Foto im Browser und schneidet es dort in Teile. Das Bild wird nicht an uns geschickt, nicht gespeichert und für nichts anderes verwendet. Tab schließen, und es ist weg.",
+        "Diese Entscheidung macht das Spiel auch im Klassenzimmer leichter: Eine Lehrkraft kann ein Foto des Klassenprojekts in ein Puzzle verwandeln, ohne dass Familien einer Datenübertragung zustimmen müssen."
+      ]
+    },
+    "together": {
+      "title": "Ein Spiel, das zu dem passt, wie Familien wirklich spielen",
+      "paragraphs": [
+        "Das Puzzle ist bewusst kurz. Eine Runde mit 3×3 dauert ein paar Minuten – ungefähr die Aufmerksamkeit, die ein vierjähriges Kind nach einem langen Aufbau noch übrig hat.",
+        "Es gibt auch Erwachsenen eine Aufgabe, die nicht „Schau mir zu“ heißt. Ein Elternteil kann das Foto machen, das Tablet weitergeben und wird gerufen, wenn ein Teil nicht passen will. Ältere Geschwister können gegen die Zeit spielen; Großeltern spielen dasselbe Bild auf ihrem eigenen Bildschirm."
+      ],
+      "image": {
+        "alt": "Zwei Kinder spielen gemeinsam mit bunten SUPUZZ-Regenbogen-Waffelbausteinen auf dem Wohnzimmerboden",
+        "caption": "Das Bauwerk ist das Material; das Puzzle ist ein zweiter Weg in dieselbe Geschichte."
+      }
+    },
+    "again": {
+      "title": "Dann gehen die Teile zurück auf den Boden",
+      "paragraphs": [
+        "Der nützlichste Teil passiert nach dem letzten Teil. Ein Kind, das zehn Minuten auf ein Foto gestarrt hat, hat Meinungen: Der Baum sollte höher sein, der Pinguin steht an der falschen Stelle, die Koralle braucht noch einen Ast.",
+        "Der letzte Schritt ist also nicht das Spiel. Es ist der neue Aufbau. Das Puzzle schenkt dem Modell einen zweiten Blick, und der zweite Blick schickt Kinder meist zurück zum Karton.",
+        "Das ist der Kreislauf, den wir uns erhofft haben: bauen, fotografieren, lösen, neu bauen – und am Ende etwas haben, das vorher nicht da war."
+      ],
+      "links": {
+        "levels": "Wie die Sets von L1 bis L3 wachsen",
+        "mixPlay": "Ozean-, Eis- und Waldwelten mischen"
+      }
+    },
+    "mission": {
+      "title": "Warum eine Spielzeugmarke überhaupt ein Puzzle baut",
+      "paragraphs": [
+        "SUPUZZ macht Bauspielzeug und Kindermöbel. Ein Browser-Puzzle ist kein naheliegendes nächstes Produkt, und es wird den Tisch nie ersetzen.",
+        "Unsere Mission ist Explore New Life: dasselbe Set, neu gesehen, wird eine neue Welt. Puzzle Online ist diese Idee in ihrer kleinsten Form. Ein Kind braucht nicht immer ein neues Spielzeug für eine neue Erfahrung; manchmal braucht es eine neue Art, auf das zu schauen, was es schon hat.",
+        "PLAY WITH ALL KIDS. Manchmal heißt das Geschwister um einen Haufen Bausteine. Manchmal heißt es fünf ruhige Minuten mit einem Puzzle auf dem Heimweg von der Schule."
+      ],
+      "links": {
+        "about": "Über SUPUZZ",
+        "blog": "Mehr Geschichten im Blog"
+      }
+    }
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Ist SUPUZZ Puzzle Online kostenlos?",
+        "answer": "Ja. Jedes Puzzle auf supuzz.com ist kostenlos spielbar, ohne Anmeldung, ohne Download und ohne In-App-Käufe."
+      },
+      {
+        "question": "Brauche ich eine App oder ein Konto?",
+        "answer": "Nein. Puzzle Online läuft in einem modernen Browser auf Handy, Tablet, Laptop oder Desktop-PC. Es gibt nichts zu installieren."
+      },
+      {
+        "question": "Kann ich ein Foto vom eigenen Bauwerk meines Kindes verwenden?",
+        "answer": "Ja. Wähle „Eigenes Foto verwenden“, nimm ein beliebiges Bild von deinem Gerät, und das Spiel schneidet es in 9 bis 49 Teile. Das Foto wird im Browser verarbeitet und nie hochgeladen."
+      },
+      {
+        "question": "Mit wie vielen Teilen sollte ein jüngeres Kind beginnen?",
+        "answer": "Beginne mit 3×3 (9 Teile) für Kinder von drei bis vier Jahren und steigere dich dann auf 4×4 (16 Teile). Raster ab 5×5 passen zu älteren Kindern und Erwachsenen."
+      },
+      {
+        "question": "Muss das Foto ein SUPUZZ-Spielzeug zeigen?",
+        "answer": "Nein. Die Option für das eigene Foto funktioniert mit jedem Bild: einem Bauwerk, einer Zeichnung, einem Modell einer anderen Marke, einem Schulprojekt oder einem Urlaubsfoto."
+      },
+      {
+        "question": "Funktioniert es auf Handy oder Tablet?",
+        "answer": "Ja. Zieh die Teile mit einem Finger. Auf einem kleinen Bildschirm beginnst du am besten mit 9 oder 16 Teilen und drehst das Gerät ins Querformat, damit mehr Platz da ist."
+      },
+      {
+        "question": "Können Lehrkräfte es im Unterricht nutzen?",
+        "answer": "Ja. Weil das Foto das Gerät nie verlässt, kann eine Klasse ein Projektfoto in ein Puzzle verwandeln, ohne eine Einwilligung zur Datenübertragung zu brauchen, und ein Konto ist nicht nötig."
+      },
+      {
+        "question": "Ersetzt das Puzzle das Bauen?",
+        "answer": "Nein. Es ist eine kurze, andere Aktivität, die Kinder meist mit neuen Ideen zu den Bausteinen zurückschickt. Das Bauen bleibt das Hauptprogramm."
+      }
+    ]
+  },
+  "related": {
+    "title": "Weiterspielen",
+    "links": {
+      "playPuzzle": "Puzzle Online spielen",
+      "icyWorld": "Schneegarten-Stapelspielzeug: Icy World Sets",
+      "mixPlay": "Ozean, Eis und Wald zusammenbringen",
+      "about": "Über SUPUZZ"
+    }
+  },
+  "backLabel": "Zurück zum Blog"
+}
