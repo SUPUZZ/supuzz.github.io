@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      submit_all:
+        description: '把 sitemap 里的全部地址提交给 IndexNow'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -40,6 +45,8 @@ jobs:
         run: |
           cp static/robots.txt dist/robots.txt
           cp static/sitemap.xml dist/sitemap.xml
+          # IndexNow 校验文件（文件名即 key，必须位于站点根目录）
+          cp static/*.txt dist/
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
@@ -102,3 +109,27 @@ jobs:
           exit 1
 
 # Trigger note: workflow re-registered after the December 2026 Actions incident.
+
+  # 部署完成后把本次变动的页面地址推给 IndexNow（Bing / Yandex / Naver / Seznam）。
+  # Google 不参与 IndexNow：Google 一侧依赖 sitemap 的 lastmod 与站内链接自动抓取。
+  indexnow:
+    needs: deploy
+    if: github.event_name == 'push' || inputs.submit_all
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Submit changed URLs to IndexNow
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          INDEXNOW_ALL: ${{ inputs.submit_all && '1' || '' }}
+        run: node scripts/indexnow.js

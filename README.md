@@ -160,6 +160,21 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 更新报价后运行 `npm run products:build` 和 `npm run products:check`，再构建发布。检查会扫描全站 HTML 中的产品标记，防止缺少 `offers`、`review` 和 `aggregateRating` 的问题再次出现。发布后可在 Google 富媒体搜索结果测试中检查 URL，再在 Search Console 中点击“验证修复”；报告需等待 Google 重新抓取后更新。
 
+## 发布后的搜索引擎收录
+
+新文章上线后**不需要**在 Google Search Console 里逐篇添加网址。一次性把 `https://supuzz.com/sitemap.xml` 提交到 GSC（域名资源提交一次即可），之后每次 push 自动完成：
+
+- `seo:prepare` 重写 sitemap 时，`<lastmod>` 直接取页面 JSON-LD 里的 `dateModified`；没有结构化日期的页面不写 lastmod，避免给 Google 不准确的更新时间。
+- 新文章自动进入对应语言的 `blog.html` 列表，站内链接是 Google 发现新页面的主要路径。
+- 部署完成后 `indexnow` job 把本次 push 新增/修改的页面提交给 IndexNow（Bing、Yandex、Naver、Seznam）。Google 不参与 IndexNow。
+
+需要人工介入的只剩两种情况：
+
+- **想立刻被抓取**：GSC 的网址检查 →「请求编入索引」只能人工点，且有每日配额。这是加速手段，不是发布必需步骤。
+- **手动全量提交 IndexNow**：在 Actions 里手动运行 Deploy 工作流并勾选 `submit_all`；本地预览用 `npm run indexnow -- --dry-run`。
+
+不要用 Google Indexing API 提交博客文章：该接口只接受 JobPosting 和 BroadcastEvent，其他类型会被忽略。IndexNow 的校验文件是 `static/<32位key>.txt`，文件名即 key，部署时复制到站点根目录；更换 key 时删除旧文件。
+
 ## 旧网址兼容
 
 历史根目录网址（例如 `/index-es.html`、`/article-kids-chair-en.html`）的跳转页保存在 `static/`，由 `parcel-reporter-static-files-copy` 原样复制到发布目录根部。它们固定跳转到对应语言和文章的新地址，不根据语言 cookie 切换目标。

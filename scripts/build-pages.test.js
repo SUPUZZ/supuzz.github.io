@@ -54,6 +54,8 @@ test('one template generates seven locales with reciprocal SEO, shared facts, es
   prepareSeo(root);
   const sitemap = fs.readFileSync(path.join(root, 'static/sitemap.xml'), 'utf8');
   for (const language of languages) assert(sitemap.includes(`https://supuzz.com/${language}/article-sample.html`));
+  // 文章的 <lastmod> 取自页面结构化数据的 datePublished/dateModified，而不是构建时间。
+  assert.match(sitemap, /<loc>https:\/\/supuzz\.com\/en\/article-sample\.html<\/loc>\s*<lastmod>2026-10-20<\/lastmod>/);
 });
 
 test('missing translations or template text fail before changing any generated pages', t => {

@@ -82,6 +82,35 @@ function normalizePage(filePath, locale, fileName, pageSets) {
   fs.writeFileSync(filePath, html, 'utf8');
 }
 
+// Read the article's own structured-data date so <lastmod> reflects a real edit,
+// not the build time. Google only trusts lastmod when it is consistently accurate.
+function pageLastModified(filePath, { timeFallback = false } = {}) {
+  if (!fs.existsSync(filePath)) return null;
+  const html = fs.readFileSync(filePath, 'utf8');
+  const dates = [];
+  const visit = (value) => {
+    if (!value || typeof value !== 'object') return;
+    const types = Array.isArray(value['@type']) ? value['@type'] : [value['@type']];
+    if (types.some(type => ['BlogPosting', 'Article', 'NewsArticle', 'ReportageNewsArticle'].includes(type))) {
+      const date = value.dateModified || value.datePublished;
+      const match = typeof date === 'string' ? date.match(/^\d{4}-\d{2}-\d{2}/) : null;
+      if (match) dates.push(match[0]);
+    }
+    for (const child of Object.values(value)) {
+      if (typeof child === 'object') visit(child);
+    }
+  };
+  for (const match of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/g)) {
+    try { visit(JSON.parse(match[1])); } catch { /* ignore malformed blocks */ }
+  }
+  if (dates.length) return dates.sort().pop();
+  // 只有博客列表用卡片上的最新日期作为更新时间：它确实随新文章变化。
+  // 产品页、首页里的 <time> 可能是评论或活动日期，不能当作页面更新时间。
+  if (!timeFallback) return null;
+  const times = [...html.matchAll(/<time\b[^>]*datetime=["'](\d{4}-\d{2}-\d{2})/g)].map(match => match[1]);
+  return times.sort().pop() || null;
+}
+
 function buildSitemap(pageSets, baseDir = rootDir) {
   const urls = locales.flatMap((locale) =>
     [...pageSets.get(locale.directory)]
@@ -92,17 +121,30 @@ function buildSitemap(pageSets, baseDir = rootDir) {
   const existing = fs.existsSync(destination) ? fs.readFileSync(destination, 'utf8') : '';
   const allowed = new Set(urls);
   const seen = new Set();
-  // Retain existing order and metadata such as genuine lastmod dates.
-  const entries = [...existing.matchAll(/<url\b[^>]*>[\s\S]*?<\/url>/g)]
-    .map(([entry]) => entry)
-    .filter((entry) => {
-      const url = entry.match(/<loc>\s*([^<]+)\s*<\/loc>/)?.[1].trim();
-      if (!allowed.has(url) || seen.has(url)) return false;
-      seen.add(url);
-      return true;
-    });
-  for (const url of urls) if (!seen.has(url)) entries.push(`<url>\n    <loc>${url}</loc>\n  </url>`);
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.map(entry => `  ${entry}`).join('\n')}\n</urlset>\n`;
+  // Read existing order and lastmod, then refresh lastmod from the page itself
+  // when the page declares a structured-data date (new and edited articles).
+  const entries = [];
+  for (const [entry] of existing.matchAll(/<url\b[^>]*>[\s\S]*?<\/url>/g)) {
+    const url = entry.match(/<loc>\s*([^<]+)\s*<\/loc>/)?.[1].trim();
+    if (!allowed.has(url) || seen.has(url)) continue;
+    seen.add(url);
+    const file = url.replace(`${siteUrl}/`, '');
+    const existingLastmod = entry.match(/<lastmod>\s*([^<]+)\s*<\/lastmod>/)?.[1].trim() || null;
+    const computedLastmod = pageLastModified(path.join(baseDir, file), { timeFallback: path.basename(file) === 'blog.html' });
+    const lastmod = computedLastmod && existingLastmod
+      ? (computedLastmod > existingLastmod ? computedLastmod : existingLastmod)
+      : (computedLastmod || existingLastmod);
+    entries.push({ url, lastmod });
+  }
+  for (const url of urls) {
+    if (seen.has(url)) continue;
+    seen.add(url);
+    entries.push({ url, lastmod: pageLastModified(path.join(baseDir, url.replace(`${siteUrl}/`, '')), { timeFallback: url.endsWith('/blog.html') }) });
+  }
+  const body = entries.map(({ url, lastmod }) => lastmod
+    ? `  <url>\n    <loc>${url}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`
+    : `  <url>\n    <loc>${url}</loc>\n  </url>`).join('\n');
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
   fs.writeFileSync(destination, sitemap, 'utf8');
   return urls.length;
 }
