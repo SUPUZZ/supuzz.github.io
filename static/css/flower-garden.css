@@ -1,0 +1,75 @@
+/* Flower garden building toy landing page. Scoped to the page. */
+.flower-garden-page .intro { font-size: 1.15rem; }
+
+.flower-garden-page .featured-img {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: contain;
+    padding: 18px;
+    background: #f7f7f2;
+}
+
+.flower-garden-page .garden-picks { margin: 48px 0 8px; }
+.flower-garden-page .garden-picks h2 { margin-top: 0; }
+.flower-garden-page .garden-picks-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.flower-garden-page .garden-pick {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    border: 1px solid #ece7d6;
+    border-radius: 16px;
+    background: #fff;
+}
+.flower-garden-page .garden-pick-media { display: block; text-decoration: none; }
+.flower-garden-page .garden-pick-media img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    padding: 10px;
+    border-radius: 12px;
+    background: #f7f7f2;
+    mix-blend-mode: multiply;
+}
+.flower-garden-page .garden-pick h3 { margin: 14px 0 8px; font-size: 1.05rem; line-height: 1.4; }
+.flower-garden-page .garden-pick h3 a { text-decoration: none; }
+.flower-garden-page .garden-pick p { flex: 1; margin: 0 0 14px; font-size: .92rem; line-height: 1.6; }
+.flower-garden-page .garden-pick-cta {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    background: var(--brand-yellow);
+    color: var(--on-primary);
+    font-size: .85rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.flower-garden-page .garden-pick-cta:hover { background: var(--brand-yellow-dark); }
+
+.flower-garden-page .faq-item {
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    border-radius: 14px;
+    background: #fff9e8;
+}
+.flower-garden-page .faq-item h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.flower-garden-page .faq-item p { margin: 0; font-size: .97rem; line-height: 1.7; }
+.flower-garden-page .link-box ul { list-style: none; padding-left: 0; }
+.flower-garden-page .link-box li { margin-bottom: 10px; }
+
+@media (max-width: 980px) {
+    .flower-garden-page .garden-picks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+    .flower-garden-page .featured-img { aspect-ratio: 1 / 1; padding: 10px; }
+    .flower-garden-page .garden-picks-grid { grid-template-columns: 1fr; }
+    .flower-garden-page .garden-pick-media img { height: 210px; }
+}

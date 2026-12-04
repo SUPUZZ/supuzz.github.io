@@ -70,5 +70,5 @@ ${body}
 ${(definition.scripts || []).map(src => `    <script type="module" src="${escape(src)}"></script>`).join('\n')}
 </body>
 </html>
-`;
+`.replace(/\n\n(?=    <link rel="preconnect")/g, '\n');
 };

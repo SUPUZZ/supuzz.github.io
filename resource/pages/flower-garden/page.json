@@ -1,0 +1,20 @@
+{
+  "file": "article-creativity.html",
+  "builder": "FlowerGardenBuilder.js",
+  "type": "page",
+  "locales": [
+    "en"
+  ],
+  "styles": [
+    "/css/article-guide.css",
+    "/css/flower-garden.css"
+  ],
+  "shared": {
+    "image": "/product-images/garden-toy.webp",
+    "imageWidth": 1000,
+    "imageHeight": 1000,
+    "preloadImage": {
+      "href": "/product-images/garden-toy.webp"
+    }
+  }
+}

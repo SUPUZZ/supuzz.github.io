@@ -19,7 +19,7 @@
   ],
   "shared": {
     "datePublished": "2025-11-20T00:00:00+00:00",
-    "dateModified": "2026-10-21T00:00:00+08:00",
+    "dateModified": "2026-12-04T00:00:00+08:00",
     "image": "/product-images/journal/article-icy-world-cover.webp",
     "imageWidth": 1200,
     "imageHeight": 675,
@@ -83,6 +83,10 @@
       {
         "key": "levels",
         "href": "article-levels.html"
+      },
+      {
+        "key": "flower",
+        "href": "article-creativity.html"
       },
       {
         "key": "gifts",

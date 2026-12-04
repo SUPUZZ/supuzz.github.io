@@ -104,9 +104,11 @@ function generateLocale(locale) {
       ],
       dinosaurs: [
         ['article-dinosaur-gift-guide.html', 'Choosing a dinosaur building gift'],
-        ['article-dinosaur-building-blocks-ocean-inspired.html', 'Dinosaur building blocks and nature-inspired play']
+        ['article-dinosaur-building-blocks-ocean-inspired.html', 'Dinosaur building blocks and nature-inspired play'],
+        ['article-creativity.html', 'Flower garden building toys and garden play']
       ],
       ice: [
+        ['article-icy-world.html', 'Snow garden stacking toy: winter play and gift guide'],
         ['article-levels.html', 'Compare Icy World and Coral Reef set sizes'],
         ['article-mix-play.html', 'Ideas for mixing ocean, ice and forest building play']
       ],
@@ -125,6 +127,8 @@ function generateLocale(locale) {
   function productPage(product) {
     const photos = productImages(product);
     if (!photos.length) throw new Error(`Missing photos: ${product.key}`);
+    // English pages can use a search-led H1 while the product keeps its brand name in cards.
+    const pageHeading = locale.directory === 'en' && product.heading ? product.heading : product.name;
     // All locale purchase links lead to these verified Amazon.com offers in USD.
     // Identify the US marketplace in the visible, translated purchase note.
     const offer = productOffers.products[product.key];
@@ -159,7 +163,7 @@ function generateLocale(locale) {
     const productEntity = {
       '@type': 'Product',
       '@id': `${pageUrl(product)}#product`,
-      name: `SUPUZZ ${product.name}`,
+      name: `SUPUZZ ${pageHeading}`,
       description: product.description,
       url: pageUrl(product),
       image: photos.map((photo) => site + photo.file),
@@ -183,7 +187,7 @@ function generateLocale(locale) {
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: t('Home'), item: `${site}/${locale.directory}/index.html` },
           { '@type': 'ListItem', position: 2, name: t('Products'), item: `${site}/${locale.directory}/index.html#products` },
-          { '@type': 'ListItem', position: 3, name: product.name, item: pageUrl(product) }
+          { '@type': 'ListItem', position: 3, name: pageHeading, item: pageUrl(product) }
         ] }
       ]
     };
@@ -227,7 +231,7 @@ function generateLocale(locale) {
   <body class="product-page">
     <include src="components/header.html"></include>
     <main class="product-detail container" data-product-theme="${product.key}">
-      <nav class="product-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="index.html#products">Products</a></li><li aria-current="page">${escape(product.name)}</li></ol></nav>
+      <nav class="product-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="index.html#products">Products</a></li><li aria-current="page">${escape(pageHeading)}</li></ol></nav>
       <div class="product-overview">
         <div class="product-gallery" data-product-gallery>
           <a class="product-gallery-main" href="${escape(`/gallery.html?product=${product.key}&lang=${locale.directory}`)}" aria-label="Open full-size product image">${img(photos[0], photos[0].alt, { main: true })}<span class="product-zoom-label" aria-hidden="true">View full image ↗</span></a>
@@ -236,7 +240,7 @@ function generateLocale(locale) {
         </div>
         <div class="product-summary">
           <p class="product-eyebrow">${escape(product.label)}</p>
-          <h1>${escape(product.name)}</h1>
+          <h1>${escape(pageHeading)}</h1>
           <p class="product-subtitle">${escape(product.subtitle || '')}</p>
           <dl class="product-metrics">${(product.metrics || product.facts.map((fact) => [fact,''])).map(([value,label]) => `<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join('')}</dl>
           <p class="product-intro">${escape(product.intro)}</p>
