@@ -9,7 +9,7 @@ const translations = require('../resource/homepage-locales.json');
 const posts = require('../resource/home-posts-en.json');
 const blogIndex = require('../resource/pages/blog/page.json');
 const legacyCards = require('../resource/blog-legacy.json');
-const latestLimit = 4;
+const latestLimit = 6;
 const categories = { 'play-ideas':'Play ideas', 'product-guides':'Product guides', 'gifts-family':'Gifts & family', 'our-story':'Our story' };
 const featuredFiles = [
   'article-how-supuzz-designs-building-toys.html',
@@ -70,7 +70,7 @@ const localizedItems = items.map(post => {
 });
 const latestItems = latestPosts.map(post => {
   const meta = publicationMetadata(path.join(root, directory, post.href), directory);
-  return `                <li><a href="${escape(post.href)}"><time datetime="${escape(meta.date)}">${escape(meta.dateText)}</time><span class="journal-latest-headline">${escape(latestTitle(post.href, directory))}</span><span class="journal-latest-arrow" aria-hidden="true">↗</span></a></li>`;
+  return `                <li><a href="${escape(post.href)}"><span class="journal-latest-headline">${escape(latestTitle(post.href, directory))}</span><time class="journal-latest-date" datetime="${escape(meta.date)}">${escape(meta.dateText)}</time></a></li>`;
 }).join('\n');
 const cards = localizedItems.map(post => blogCardInclude({
   href:post.file, category:post.category, image:post.image, width:post.width, height:post.height,
