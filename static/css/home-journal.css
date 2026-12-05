@@ -14,3 +14,18 @@
   .journal-heading h2 { font-size:1.6rem; }
   .journal-grid { grid-template-columns:1fr; gap:24px; }
 }
+/* 最新文章：保留两篇置顶大卡，下方用轻量列表承接新文章与内链 */
+.journal-latest { margin-top:40px; border-top:1px solid #dfe3df; padding-top:22px; }
+.journal-latest-title { margin:0 0 6px; font-size:.82rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#5d6f63; }
+.journal-latest-list { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:32px; }
+.journal-latest-list li { border-bottom:1px solid #e4e9e4; }
+.journal-latest-list a { display:flex; align-items:baseline; gap:16px; padding:12px 0; color:#25312b; text-decoration:none; }
+.journal-latest-list time { flex:none; font-size:.78rem; letter-spacing:.02em; color:#71806f; white-space:nowrap; }
+.journal-latest-headline { flex:1; font-size:.98rem; line-height:1.45; }
+.journal-latest-arrow { flex:none; font-size:.85rem; color:#71806f; }
+.journal-latest-list a:hover .journal-latest-headline { text-decoration:underline; text-underline-offset:3px; }
+@media (max-width:720px) {
+  .journal-latest { margin-top:28px; padding-top:18px; }
+  .journal-latest-list { grid-template-columns:1fr; column-gap:0; }
+  .journal-latest-list a { gap:12px; }
+}
