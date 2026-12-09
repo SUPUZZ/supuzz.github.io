@@ -95,6 +95,7 @@ function generateLocale(locale) {
     if (locale.directory !== 'en') return '';
     const guides = {
       blocks: [
+        ['article-building-a-robot.html', 'Building a robot with blocks: a step-by-step guide'],
         ['article-waffle-blocks-stem-toddler.html', 'Waffle blocks for toddlers: first builds and choosing a set'],
         ['article-waffle-blocks-early-education.html', 'Waffle blocks for shared play and early education']
       ],

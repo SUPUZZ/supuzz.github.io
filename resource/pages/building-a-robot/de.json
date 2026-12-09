@@ -1,0 +1,227 @@
+{
+  "documentTitle": "Roboter aus Bausteinen bauen: Anleitung für Kinder | SUPUZZ",
+  "title": "Roboter aus Bausteinen bauen: Schritt für Schritt mit Kindern",
+  "description": "Mit 64 Waffelbausteinen einen Roboter bauen: Teile sortieren, Beine aufstellen, Räder als Hände anbauen und prüfen, was ihn kippen lässt.",
+  "shortTitle": "Roboter bauen",
+  "categoryLabel": "MINT und Spielen",
+  "author": "SUPUZZ Redaktion",
+  "publishedLabel": "Veröffentlicht am ",
+  "backLabel": "Zurück zum Blog",
+  "homeLabel": "Startseite",
+  "blogLabel": "Blog",
+  "imageAlt": "Vater und Sohn bauen im Wohnzimmer auf einem Teppich einen bunten Roboter aus Waffelbausteinen",
+  "hero": {
+    "caption": "Der fertige Roboter: 64 Teile, zwei Räder als Hände und eine Scheibe auf der Brust, die die Schulterverbindung verdeckt."
+  },
+  "intro": "Für einen Roboter braucht es keinen Motor, keine Batterie und keine App. Es braucht einen Roboter mit einer Aufgabe, eine Schale mit Steckteilen und einen Erwachsenen, der zulässt, dass er umfällt. Der Roboter auf dieser Seite besteht aus 64 Teilen, und die Reihenfolge unten hielt ihn aufrecht, während ein Kind Teile am Kopf anbrachte.",
+  "summary": {
+    "title": "Kurz beantwortet",
+    "items": [
+      "Ein Roboter lässt sich aus gewöhnlichen Steckbausteinen bauen – ohne Motor, Batterie oder Bildschirm.",
+      "Das Beispiel auf dieser Seite nutzt 64 Teile aus einer Schale, darunter zwei runde Teile als Hände.",
+      "Von unten nach oben bauen: Füße, Beine, Hüfte, Körper, Schultern, Kopf, dann Arme.",
+      "Nach zwei oder drei Lagen testen und die Basis verbreitern, bevor der Roboter kippt.",
+      "Der erste Aufbau mit einem Kind dauert etwa 30 bis 40 Minuten, inklusive Sortieren."
+    ]
+  },
+  "sections": {
+    "robot": {
+      "title": "Ein Roboter ist zuerst eine Aufgabe, dann eine Form",
+      "paragraphs": [
+        "Fragen Sie zuerst, wofür der Roboter da ist, und wählen Sie dann die Farbe. Ein Türwächter, ein Kissensucher, ein Dinosaurierfütterer: Jede Aufgabe legt einen anderen Körper nahe. Ein Wächter braucht einen breiten Stand, ein Helfer lange Arme, und ein kleiner Rover braucht Räder unten, nicht an den Händen.",
+        "Das ist der Teil, den Kinder am besten können. Erwachsene beginnen gern mit dem Rumpf, weil er der größte Abschnitt ist. Kinder beginnen mit der Geschichte, und die Geschichte entscheidet, ob der Roboter groß, schnell, freundlich oder absichtlich etwas wackelig wird.",
+        "Ein Bausteinroboter nimmt nichts wahr und entscheidet nichts. Das Spiel entsteht aus dem So-Tun-als-ob: Das Kind liefert die Anweisungen, die Stimme und den Grund, warum der Roboter am Teppichrand stehen bleibt."
+      ]
+    },
+    "parts": {
+      "title": "Die Teileschale: Was jedes Teil tut",
+      "paragraphs": [
+        "Die Teileschale für diesen Roboter enthält 64 Teile in 16 Formen. Nach Form statt nach Farbe zu sortieren macht den Aufbau schneller, weil das nächste Teil nach seiner Aufgabe gewählt wird und nicht nach seinem Aussehen.",
+        "Diese Rollen übernehmen die Formen beim Bauen. Die Zahlen stammen aus der Schale auf dem Foto; ein kleineres Set kann denselben Roboter mit weniger Dekorteilen bauen."
+      ],
+      "table": {
+        "headers": [
+          "Form",
+          "Einsatzort",
+          "Aufgabe"
+        ],
+        "rows": [
+          [
+            "Lange Stäbe",
+            "Beine, Arme, Wirbelsäule",
+            "Bringen Höhe ohne viel Gewicht"
+          ],
+          [
+            "H-förmige und quadratische Verbinder",
+            "Hüfte, Schultern, Brust",
+            "Verbinden zwei Seiten im rechten Winkel"
+          ],
+          [
+            "Kleine Kreuzteile",
+            "Hände, Ohren, Details",
+            "Füllen eine Lücke und sichern eine Ecke"
+          ],
+          [
+            "Runde Räder",
+            "Hände, Augen, Gelenke",
+            "Schaffen einen Drehpunkt"
+          ],
+          [
+            "Gebogene Teile",
+            "Schultern, Füße",
+            "Runden eine Ecke ab, damit sie nicht hakt"
+          ],
+          [
+            "Flache Platten",
+            "Füße, Basis",
+            "Verteilen das Gewicht auf eine größere Fläche"
+          ]
+        ]
+      },
+      "image": {
+        "alt": "Teileschale für den Roboter: 16 Bausteinformen mit Anzahl, daneben der fertige Roboter",
+        "caption": "Die Schale für diesen Aufbau. Die Beschriftungen zeigen, wie viele Teile je Form enthalten sind."
+      }
+    },
+    "build": {
+      "title": "Den Roboter in dieser Reihenfolge bauen",
+      "paragraphs": [
+        "Die Reihenfolge ist wichtiger als das Modell. Jeder Schritt erleichtert den nächsten, und ab Schritt drei steht der Roboter von selbst."
+      ],
+      "items": [
+        "Teile nach Form sortieren. Lange Stäbe auf einen Haufen, Verbinder auf einen anderen, die kleinen Kreuze in Reichweite.",
+        "Zwei Füße bauen. Eine flache Platte hinlegen und einen Stab quer daraufdrücken, sodass jeder Fuß mindestens drei Felder breit ist.",
+        "Die Beine aufstellen. In jeden Fuß einen Stab stecken und die beiden Stäbe oben mit einem H-Teil verbinden. Den Roboter hinstellen und loslassen.",
+        "Die Hüfte sichern. Eine flache Platte quer über beide Beine drücken. Sie verhindert, dass die Beine auseinanderrutschen, wenn der Körper schwer wird.",
+        "Den Körper in kurzen Reihen bauen. Zwei oder drei Teile ansetzen, andrücken und das Wackeln prüfen, bevor mehr dazukommt.",
+        "Die Brustscheibe anbringen. Das runde Teil vorn verdeckt die Verbindung zwischen Körper und Schultern und gibt dem Körper ein Gesicht.",
+        "Den Kopf separat bauen. Augen, Ohren und Antennen lassen sich leichter setzen, solange der Kopf flach auf dem Teppich liegt.",
+        "Erst den Kopf, dann die Arme anbringen. Die Räder kommen zuletzt, und die Arme bleiben leicht; eine schwere Hand zieht den Roboter nach vorn.",
+        "Zurücktreten und testen. Sanft auf Schulterhöhe drücken, dann an den Füßen. Das erste Wackeln beheben, bevor dekoriert wird."
+      ]
+    },
+    "stand": {
+      "title": "Warum Bausteinroboter umfallen – und was sich ändern lässt",
+      "paragraphs": [
+        "Fast jeder Bausteinroboter neigt sich irgendwann. Die Lösung ist meist ein Teil, kein Neubau. Schauen Sie, wo sich der Roboter beim Drücken bewegt, und ändern Sie genau diesen Teil."
+      ],
+      "table": {
+        "headers": [
+          "Was Sie sehen",
+          "Wahrscheinliche Ursache",
+          "Was Sie versuchen können"
+        ],
+        "rows": [
+          [
+            "Er kippt nach vorn",
+            "Kopf oder Arme sind schwerer als die Basis",
+            "Den Kopf ein Feld nach hinten setzen und jeden Arm um einen Stab kürzen"
+          ],
+          [
+            "Die Beine spreizen sich",
+            "Die beiden Beine sind nicht verbunden",
+            "Eine flache Platte über die Hüfte drücken und jeden Fuß um eine Reihe verlängern"
+          ],
+          [
+            "Die Arme hängen",
+            "Die Schulterverbindung trägt zu viel Länge",
+            "Die Radhand näher an den Körper holen oder den Arm von unten stützen"
+          ],
+          [
+            "Der ganze Roboter rutscht",
+            "Die Füße sind klein und der Boden glatt",
+            "Auf einem Teppich oder einer großen Grundplatte bauen und die Füße beschweren"
+          ],
+          [
+            "Er steht und klappt dann zusammen",
+            "Die oberen Reihen sind breiter als die unteren",
+            "Jede Reihe nach oben hin etwas schmaler machen"
+          ]
+        ]
+      }
+    },
+    "play": {
+      "title": "Den Roboter zur Figur machen",
+      "paragraphs": [
+        "Wenn der Roboter steht, ist der Aufbau erst halb fertig. Ein Name, eine Aufgabe und eine Stimme machen aus einem Stapel Bausteine etwas, zu dem ein Kind nach dem Mittagessen zurückkehrt.",
+        "Die Ergänzungen bleiben günstig und abnehmbar: ein Abzeichen aus Papier, ein Bedienpaneel aus Karton, eine auf Papier gezeichnete Route. Der Roboter kann ein Regal bewachen, einen Snack bringen oder an einer erfundenen Bushaltestelle warten."
+      ],
+      "items": [
+        "Geben Sie ihm einen Namen und eine Aufgabe und fragen Sie, was es tut, wenn niemand zusieht.",
+        "Zeichnen Sie einen Drei-Bilder-Comic: Der Roboter kommt an, trifft ein Problem, findet eine Lösung.",
+        "Filmen Sie zehn Sekunden und lassen Sie das Kind die Anweisungen des Roboters erzählen.",
+        "Bauen Sie einen zweiten Roboter mit anderer Aufgabe und lassen Sie die beiden miteinander sprechen."
+      ]
+    },
+    "variations": {
+      "title": "Drei Roboter aus derselben Schale",
+      "paragraphs": [
+        "Dieselben Teile ergeben sehr verschiedene Roboter. Jede Variante ändert nur einen Abschnitt, so bleibt der Aufbau vertraut und das Ergebnis neu."
+      ],
+      "items": [
+        "Hoher Wächter: zwei zusätzliche Körperreihen, lange Beine, breite Füße. Gut für eine Tür, schlecht für ein schmales Regal.",
+        "Kleiner Rover: Der Körper sitzt tief auf einer Radbasis, die Arme werden zu Antennen. Schneller gebaut und für jüngere Kinder leichter zu tragen.",
+        "Helfer: kurze Beine, lange Arme und eine Radhand nur auf einer Seite. Er erreicht eine Tischplatte, ohne zu kippen, solange die andere Seite etwas Gewicht trägt."
+      ]
+    },
+    "grownups": {
+      "title": "Was Erwachsene sagen können statt „Gib her, ich mache das“",
+      "paragraphs": [
+        "Der hilfreichste Schritt der Erwachsenen ist eine Frage, keine Korrektur. „Wo bewegt er sich, wenn du drückst?“ gibt dem Kind einen Weg, das Problem zu finden. „Welches Teil könnte diese beiden Seiten zusammenhalten?“ zeigt auf eine Lösung, ohne sie zu setzen.",
+        "Heben Sie Ihre Hände für das auf, was Kraft oder Genauigkeit braucht: einen widerspenstigen Verbinder ganz hineindrücken oder den Körper halten, während das Kind den Kopf aufsetzt. Farben, Name und Reihenfolge der Deko wählt das Kind, auch wenn das Ergebnis weniger wie das Bild aussieht.",
+        "Prüfen Sie Altersempfehlung und Warnhinweise zu Kleinteilen des verwendeten Produkts. SUPUZZ Regenbogen-Waffelbausteine sind für 2–8 Jahre empfohlen; der erste Roboter braucht vielleicht einen Erwachsenen in der Nähe, und Teile gehören nicht in die Nähe von Kindern unter drei, die Spielzeug noch in den Mund nehmen."
+      ]
+    },
+    "choose": {
+      "title": "Bausteine für den Roboterbau auswählen",
+      "paragraphs": [
+        "Achten Sie auf Teile, die in mehr als eine Richtung verbinden. Ein Roboter braucht eine waagerechte Verbindung an der Hüfte, eine senkrechte an den Schultern und eine seitliche an den Armen. Bausteine, die sich nur nach oben stapeln, ergeben einen Turm, keinen Roboter.",
+        "Die Teilezahl ist weniger wichtig als die Mischung der Formen. Ein Set mit vielen Stäben, Verbindern und ein paar Rädern baut mehr Roboter als ein größeres Set mit lauter gleichen Steinen. Auch die Aufbewahrung zählt: Eine Box, die sich schließen lässt, macht den nächsten Aufbau leichter.",
+        "Das hier verwendete SUPUZZ-Set sind die Rainbow Waffle Blocks mit 128 Teilen, verschließbarem Koffer und Ideenheft. Das Heft enthält Anfänger-, Fortgeschrittenen- und Profimodelle, was hilfreich ist, sobald der erste Roboter steht."
+      ],
+      "links": {
+        "robotBlocks": "Regenbogen-Waffelbausteine L3 ansehen",
+        "giftChecklist": "Checkliste für Baustein-Geschenke"
+      }
+    }
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Wie viele Bausteine braucht man für einen Roboter?",
+        "answer": "Für einen Roboter mit Kopf, Körper, Armen und Beinen reichen etwa 40 bis 70 Teile. Das Beispiel hier nutzt 64. Ein kleiner Roboter geht mit 20 Teilen, und übrige Teile sind gut für Deko."
+      },
+      {
+        "question": "Ab welchem Alter ist Roboterbau geeignet?",
+        "answer": "Das hängt von den Bausteinen ab. Große Steckteile eignen sich für Vorschulkinder mit Hilfe, kleine Teile für ältere Kinder. Prüfen Sie Altersempfehlung und Kleinteilwarnung des jeweiligen Produkts."
+      },
+      {
+        "question": "Braucht man Batterien oder Programmierung?",
+        "answer": "Nein. Ein Bausteinroboter ist ein Aufbau ohne Strom; Bewegung und Geschichte kommen vom Kind. Elektronik-Sets sind eine andere Aktivität und können später dazukommen."
+      },
+      {
+        "question": "Wie bringt man einen Bausteinroboter zum Stehen?",
+        "answer": "Von den Füßen nach oben bauen, die Basis breiter als den Kopf halten, die Beine mit einer Platte über der Hüfte verbinden und nach wenigen Reihen testen. Wenn er sich neigt, zuerst die Basis reparieren."
+      },
+      {
+        "question": "Kann man einen Roboter ohne Anleitung bauen?",
+        "answer": "Ja. Die Reihenfolge hier dient als Gerüst; Aufgabe, Farben und Details entscheidet das Kind. Ein Foto des fertigen Roboters reicht, um ihn erneut zu bauen."
+      },
+      {
+        "question": "Wie lange dauert der erste Roboter?",
+        "answer": "Mit einem Kind etwa 30 bis 40 Minuten inklusive Sortieren. Sind die Teile vertraut, dauert derselbe Roboter rund 15 Minuten."
+      }
+    ]
+  },
+  "related": {
+    "title": "Weiter entdecken",
+    "links": {
+      "robotBlocks": "Regenbogen-Waffelbausteine L3: 128 Teile",
+      "premium": "Wie Steckbausteine verbinden",
+      "stem": "Erstes MINT-Spiel mit Waffelbausteinen",
+      "gift": "Checkliste für Baustein-Geschenke",
+      "education": "Bildungseinkauf · 10 % Rabatt"
+    }
+  }
+}

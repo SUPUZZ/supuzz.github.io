@@ -15,6 +15,7 @@
     "privacy:build": "node builders/PrivacyBuilder.js",
     "community:build": "node builders/CommunityBuilder.js",
     "building-blocks-premium:build": "node builders/BuildingBlocksPremiumBuilder.js",
+    "building-a-robot:build": "node builders/BuildingARobotBuilder.js",
     "coral-reef-gift-kenya:build": "node builders/CoralReefGiftKenyaBuilder.js",
     "puzzle-photo-story:build": "node builders/PuzzlePhotoStoryBuilder.js",
     "pages:test": "node --test scripts/build-pages.test.js scripts/build-root-homepage.test.js",

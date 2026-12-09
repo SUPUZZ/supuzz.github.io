@@ -145,7 +145,7 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 验证：运行 `npm run pages:test`、`npm run pages:build`，针对实际新增页面执行 Parcel 构建，检查公共组件展开，再运行 `git diff --check`。生成器会拒绝覆盖不带当前来源注释的旧页面；迁移旧页面应先核对并保存旧内容，再明确替换为生成输出。
 
-文章 `building-blocks-premium`、`icy-world`、`mix-play`、`waffle-blocks-stem-toddler`、`rainbow-blocks-gift-checklist`、`thanksgiving-gift`、`kids-chair`、`levels` 已全部迁入新框架，生成英语、西班牙语、日语、繁体中文、德语、葡萄牙语、法语共 56 个页面。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期、链接与章节配置；同目录七份语言 JSON 保存各语言正文和图片说明。其余七篇复用 `builders/ArticleBuilder.js` 的文章布局及 `static/css/article-guide.css`，彩虹华夫积木详解保留独立的图片画廊布局。
+文章 `building-blocks-premium`、`icy-world`、`mix-play`、`waffle-blocks-stem-toddler`、`rainbow-blocks-gift-checklist`、`thanksgiving-gift`、`kids-chair`、`levels`、`building-a-robot` 已全部迁入新框架，生成英语、西班牙语、日语、繁体中文、德语、葡萄牙语、法语共 63 个页面。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期、链接与章节配置；同目录七份语言 JSON 保存各语言正文和图片说明。其余八篇复用 `builders/ArticleBuilder.js` 的文章布局及 `static/css/article-guide.css`，彩虹华夫积木详解保留独立的图片画廊布局。
 
 运行 `npm run pages:build` 会生成所有已迁移页面并同步七种语言的博客卡片；`npm start` 和生产构建都会先执行。也可直接运行对应 Builder，仅生成该篇的七种语言页面（例如 `npm run building-blocks-premium:build`）；需要同步博客时再运行 `npm run pages:build`。缺少译文会使构建失败，不使用英文兜底。旧 HTML 已由生成文件替换，后续只改 Builder、共享资料与语言 JSON。
 

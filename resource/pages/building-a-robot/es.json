@@ -1,0 +1,227 @@
+{
+  "documentTitle": "Construir un robot con bloques: guía paso a paso para niños | SUPUZZ",
+  "title": "Construir un robot con bloques: guía paso a paso para niños",
+  "description": "Construye un robot con bloques waffle: separa las 64 piezas, levanta las piernas, añade ruedas como manos y descubre qué lo hace tambalearse.",
+  "shortTitle": "Construir un robot",
+  "categoryLabel": "STEM y juego",
+  "author": "Equipo editorial de SUPUZZ",
+  "publishedLabel": "Publicado el ",
+  "backLabel": "Volver al blog",
+  "homeLabel": "Inicio",
+  "blogLabel": "Blog",
+  "imageAlt": "Un padre y su hijo construyen un robot de colores con bloques waffle encajables sobre una alfombra del salón",
+  "hero": {
+    "caption": "El robot terminado: 64 piezas, dos ruedas como manos y un disco en el pecho que oculta la unión de los hombros."
+  },
+  "intro": "Construir un robot no necesita motor, pila ni aplicación. Solo hace falta un robot con una misión, una bandeja de piezas encajables y un adulto dispuesto a dejar que se caiga. El robot de esta página usa 64 piezas, y el orden de abajo es el que lo mantuvo en pie mientras un niño añadía piezas a la cabeza.",
+  "summary": {
+    "title": "Respuestas rápidas",
+    "items": [
+      "Puedes construir un robot con bloques encajables corrientes: sin motor, pilas ni pantallas.",
+      "El ejemplo de esta página usa 64 piezas de una sola bandeja, incluidas dos piezas redondas como manos.",
+      "Construye desde el suelo: pies, piernas, caderas, cuerpo, hombros, cabeza y, por último, brazos.",
+      "Prueba el robot cada dos o tres capas y ensancha la base antes de que se incline.",
+      "Primera construcción con un niño: unos 30 o 40 minutos, contando la clasificación."
+    ]
+  },
+  "sections": {
+    "robot": {
+      "title": "Un robot es una misión antes que una forma",
+      "paragraphs": [
+        "Pregunta para qué sirve el robot antes de elegir un color. Un guardián de la puerta, un buscador de almohadas, un comedero de dinosaurios: cada misión sugiere un cuerpo distinto. Un guardián necesita una postura ancha, un ayudante necesita brazos largos y un pequeño explorador necesita ruedas debajo, no en las manos.",
+        "Esta es la parte de la construcción que mejor hacen los niños. Los adultos suelen empezar por el torso, porque es la sección más grande. Los niños empiezan por la historia, y la historia decide si el robot es alto, rápido, simpático o un poco inestable a propósito.",
+        "Un robot de bloques no percibe ni decide nada. El juego consiste en fingir que sí: el niño pone las instrucciones, la voz y el motivo por el que el robot se detiene al borde de la alfombra."
+      ]
+    },
+    "parts": {
+      "title": "La bandeja de piezas: qué hace cada una",
+      "paragraphs": [
+        "La bandeja de este robot contiene 64 piezas en 16 formas. Clasificar por forma y no por color acelera la construcción, porque la siguiente pieza se elige por su función y no por su aspecto.",
+        "Estos son los papeles que cumplen las formas en la construcción. Las cantidades son las de la bandeja de la foto; un set más pequeño puede construir el mismo robot con menos piezas decorativas."
+      ],
+      "table": {
+        "headers": [
+          "Forma de la pieza",
+          "Dónde va",
+          "Qué hace"
+        ],
+        "rows": [
+          [
+            "Barras largas",
+            "Piernas, brazos, columna",
+            "Aporta altura sin mucho peso"
+          ],
+          [
+            "Conectores en H y cuadrados",
+            "Caderas, hombros, pecho",
+            "Une dos lados en ángulo recto"
+          ],
+          [
+            "Cruces pequeñas",
+            "Manos, orejas, detalles",
+            "Rellena un hueco y fija una esquina"
+          ],
+          [
+            "Ruedas redondas",
+            "Manos, ojos, articulaciones",
+            "Crea un punto de giro"
+          ],
+          [
+            "Piezas curvas",
+            "Hombros, pies",
+            "Suaviza una esquina para que no se enganche"
+          ],
+          [
+            "Placas planas",
+            "Pies, base",
+            "Reparte el peso en una superficie mayor"
+          ]
+        ]
+      },
+      "image": {
+        "alt": "Bandeja de piezas del robot: 16 formas de bloques con sus cantidades, junto al robot terminado",
+        "caption": "La bandeja de esta construcción. Las etiquetas indican cuántas piezas hay de cada forma."
+      }
+    },
+    "build": {
+      "title": "Construye el robot en este orden",
+      "paragraphs": [
+        "El orden importa más que el modelo. Cada paso facilita el siguiente y el robot ya se sostiene solo a partir del tercero."
+      ],
+      "items": [
+        "Clasifica las piezas por forma. Pon las barras largas en un montón, los conectores en otro y las cruces pequeñas al alcance.",
+        "Haz dos pies. Coloca una placa plana y presiona una barra encima para que cada pie tenga al menos tres cuadrados de ancho.",
+        "Levanta las piernas. Introduce una barra en cada pie y une las dos barras por arriba con una pieza en H. Pon el robot de pie y suelta.",
+        "Fija las caderas. Presiona una placa plana sobre las dos piernas. Es la pieza que evita que las piernas se separen cuando el cuerpo pesa.",
+        "Construye el cuerpo por filas cortas. Añade dos o tres piezas, presiónalas y comprueba el equilibrio antes de seguir.",
+        "Añade el disco del pecho. La pieza redonda de delante cubre la unión entre cuerpo y hombros y le da una cara al cuerpo.",
+        "Construye la cabeza por separado. Los ojos, las orejas y las antenas son más fáciles de colocar con la cabeza tumbada en la alfombra.",
+        "Coloca la cabeza y después los brazos. Pon las ruedas al final y mantén los brazos ligeros; una mano pesada inclina el robot hacia delante.",
+        "Apártate y pruébalo. Empuja suavemente a la altura de los hombros y luego en los pies. Corrige el primer balanceo antes de decorar."
+      ]
+    },
+    "stand": {
+      "title": "Por qué se caen los robots de bloques y qué cambiar",
+      "paragraphs": [
+        "Casi todos los robots de bloques se inclinan en algún momento. La solución suele ser una pieza, no reconstruirlo todo. Fíjate en dónde se mueve el robot al empujarlo y cambia esa parte de la estructura."
+      ],
+      "table": {
+        "headers": [
+          "Lo que ves",
+          "Causa probable",
+          "Qué probar"
+        ],
+        "rows": [
+          [
+            "Se inclina hacia delante",
+            "La cabeza o los brazos pesan más que la base",
+            "Mueve la cabeza un cuadrado hacia atrás y acorta cada brazo una barra"
+          ],
+          [
+            "Las piernas se abren",
+            "Nada une las dos piernas",
+            "Presiona una placa plana sobre las caderas y alarga cada pie una fila"
+          ],
+          [
+            "Los brazos caen",
+            "La unión del hombro sostiene demasiada longitud",
+            "Acerca la mano con rueda al cuerpo o sujeta el brazo desde abajo"
+          ],
+          [
+            "Todo el robot resbala",
+            "Los pies son pequeños y la superficie es lisa",
+            "Construye sobre una alfombra o una placa base grande y añade peso a los pies"
+          ],
+          [
+            "Se mantiene y luego se hunde",
+            "Las filas superiores son más anchas que las inferiores",
+            "Haz cada fila un poco más estrecha al subir"
+          ]
+        ]
+      }
+    },
+    "play": {
+      "title": "Convierte el robot en un personaje",
+      "paragraphs": [
+        "Cuando el robot se sostiene, la construcción solo está medio terminada. Un nombre, una misión y una voz convierten una torre de bloques en algo a lo que el niño vuelve después de comer.",
+        "Que los añadidos sean baratos y desmontables: una chapa de papel, un panel de cartón, una ruta dibujada en una hoja. El robot puede vigilar una estantería, repartir una merienda o esperar en una parada de autobús imaginaria."
+      ],
+      "items": [
+        "Dale un nombre y una misión, y pregúntale qué hace cuando nadie mira.",
+        "Dibuja un cómic de tres viñetas: el robot llega, encuentra un problema y halla una solución.",
+        "Graba un vídeo de diez segundos y deja que el niño narre las instrucciones del robot.",
+        "Construye un segundo robot con otra misión y haz que los dos hablen entre ellos."
+      ]
+    },
+    "variations": {
+      "title": "Tres robots con la misma bandeja",
+      "paragraphs": [
+        "Las mismas piezas pueden producir robots muy distintos. Cada variación cambia una sección cada vez, así la construcción resulta familiar y el resultado es nuevo."
+      ],
+      "items": [
+        "Centinela alto: dos filas más de cuerpo, piernas largas y pies anchos. Va bien para vigilar una puerta y mal en una estantería estrecha.",
+        "Pequeño explorador: el cuerpo va bajo sobre una base de ruedas y los brazos se convierten en antenas. Se construye más rápido y un niño pequeño lo puede llevar.",
+        "Ayudante: piernas cortas, brazos largos y una mano con rueda solo en un lado. Alcanza la mesa sin volcar, siempre que el otro lado lleve algo de peso."
+      ]
+    },
+    "grownups": {
+      "title": "Qué puede decir un adulto en lugar de «déjame, lo hago yo»",
+      "paragraphs": [
+        "La intervención adulta más útil es una pregunta, no una corrección. «¿Dónde se mueve cuando lo empujas?» da al niño una forma de encontrar el problema. «¿Qué pieza podría unir estos dos lados?» señala una solución sin colocarla.",
+        "Reserva tus manos para lo que necesita fuerza o precisión: encajar del todo un conector rebelde o sujetar el cuerpo mientras el niño pone la cabeza. Deja que el niño elija los colores, el nombre y el orden de los adornos, aunque el resultado se parezca menos a la imagen.",
+        "Consulta la edad recomendada y las advertencias sobre piezas pequeñas del producto que uses. Los Bloques waffle arcoíris de SUPUZZ están indicados para 2–8 años; el primer robot puede necesitar un adulto cerca y las piezas deben mantenerse lejos de niños menores de tres que aún se llevan cosas a la boca."
+      ]
+    },
+    "choose": {
+      "title": "Elegir bloques para construir robots",
+      "paragraphs": [
+        "Busca piezas que se conecten en más de una dirección. Un robot necesita una unión horizontal en las caderas, una vertical en los hombros y otra lateral en los brazos. Los bloques que solo se apilan hacia arriba hacen una torre, no un robot.",
+        "La cantidad de piezas importa menos que la variedad de formas. Un set con muchas barras, conectores y algunas ruedas construirá más robots que un set mayor de ladrillos idénticos. El almacenamiento también cuenta: una caja que se cierra facilita empezar la siguiente construcción.",
+        "El set de SUPUZZ que aparece aquí es Rainbow Waffle Blocks de 128 piezas, con maletín de cierre y guía de proyectos. La guía incluye construcciones de nivel inicial, intermedio y avanzado, algo útil cuando el primer robot ya se sostiene."
+      ],
+      "links": {
+        "robotBlocks": "Ver Bloques waffle arcoíris L3",
+        "giftChecklist": "Lista de regalos de construcción"
+      }
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cuántos bloques hacen falta para construir un robot?",
+        "answer": "Con unas 40 a 70 piezas se puede hacer un robot con cabeza, cuerpo, brazos y piernas. El ejemplo usa 64. Un robot pequeño se construye con 20 piezas y las piezas extra sirven para decorar."
+      },
+      {
+        "question": "¿A qué edad es adecuado construir un robot?",
+        "answer": "Depende de los bloques. Las piezas grandes encajables van bien a preescolares con ayuda; las pequeñas, a niños mayores. Consulta la edad recomendada y las advertencias de piezas pequeñas del producto."
+      },
+      {
+        "question": "¿Hacen falta pilas o programación?",
+        "answer": "No. Un robot de bloques es una construcción sin conexión; el niño aporta el movimiento y la historia. Los kits electrónicos son otra actividad y pueden llegar más adelante."
+      },
+      {
+        "question": "¿Cómo se hace para que un robot de bloques se sostenga?",
+        "answer": "Construye desde los pies hacia arriba, mantén la base más ancha que la cabeza, une las piernas con una placa sobre las caderas y prueba cada pocas filas. Si se inclina, arregla la base antes de añadir piezas."
+      },
+      {
+        "question": "¿Se puede construir un robot sin instrucciones?",
+        "answer": "Sí. Usa el orden de esta guía como estructura y deja que el niño decida la misión, los colores y los detalles. Una foto del robot terminado basta para volver a construirlo."
+      },
+      {
+        "question": "¿Cuánto tarda el primer robot?",
+        "answer": "Calcula 30 o 40 minutos con un niño, contando la clasificación. Cuando las piezas ya son conocidas, el mismo robot lleva unos 15 minutos."
+      }
+    ]
+  },
+  "related": {
+    "title": "Sigue descubriendo",
+    "links": {
+      "robotBlocks": "Bloques waffle arcoíris L3: 128 piezas",
+      "premium": "Cómo funcionan los bloques encajables",
+      "stem": "Primeros juegos STEM con bloques waffle",
+      "gift": "Lista de regalos de construcción",
+      "education": "Compra educativa · 10 % de descuento"
+    }
+  }
+}

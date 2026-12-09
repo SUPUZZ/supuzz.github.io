@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/en/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/en/contact.html</loc>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/es/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/es/contact.html</loc>
@@ -192,7 +192,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/ja/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/ja/contact.html</loc>
@@ -257,7 +257,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/zh-Hant/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/zh-Hant/contact.html</loc>
@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/de/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/de/contact.html</loc>
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/pt/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/pt/contact.html</loc>
@@ -452,7 +452,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/fr/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/fr/contact.html</loc>
@@ -1075,5 +1075,33 @@
   <url>
     <loc>https://supuzz.com/fr/article-puzzle-photo-story.html</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/en/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/es/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/ja/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/zh-Hant/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/de/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/pt/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/fr/article-building-a-robot.html</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>

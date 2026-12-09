@@ -1,0 +1,100 @@
+{
+  "file": "article-building-a-robot.html",
+  "builder": "BuildingARobotBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/article-guide.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-12-09T10:00:00+08:00",
+    "dateModified": "2026-12-09T10:00:00+08:00",
+    "image": "/product-images/building-a-robot-cover.webp",
+    "imageWidth": 1600,
+    "imageHeight": 899,
+    "preloadImage": {
+      "href": "/product-images/building-a-robot-cover.webp"
+    },
+    "summary": true,
+    "sections": [
+      {
+        "key": "robot"
+      },
+      {
+        "key": "parts",
+        "table": true,
+        "image": {
+          "src": "/product-images/building-a-robot-parts.webp",
+          "width": 1200,
+          "height": 675
+        }
+      },
+      {
+        "key": "build",
+        "list": true,
+        "ordered": true
+      },
+      {
+        "key": "stand",
+        "table": true
+      },
+      {
+        "key": "play",
+        "list": true
+      },
+      {
+        "key": "variations",
+        "list": true
+      },
+      {
+        "key": "grownups"
+      },
+      {
+        "key": "choose",
+        "links": [
+          {
+            "key": "robotBlocks",
+            "href": "product-waffle-building-blocks-128.html"
+          },
+          {
+            "key": "giftChecklist",
+            "href": "article-rainbow-blocks-gift-checklist.html"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "key": "robotBlocks",
+        "href": "product-waffle-building-blocks-128.html"
+      },
+      {
+        "key": "premium",
+        "href": "article-building-blocks-premium.html"
+      },
+      {
+        "key": "stem",
+        "href": "article-waffle-blocks-stem-toddler.html"
+      },
+      {
+        "key": "gift",
+        "href": "article-rainbow-blocks-gift-checklist.html"
+      },
+      {
+        "key": "education",
+        "href": "procurement.html"
+      }
+    ]
+  }
+}

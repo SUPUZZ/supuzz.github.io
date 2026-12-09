@@ -1,0 +1,227 @@
+{
+  "documentTitle": "Building a Robot with Blocks: Step-by-Step Guide for Kids | SUPUZZ",
+  "title": "Building a Robot with Blocks: A Step-by-Step Guide for Kids",
+  "description": "Build a robot from interlocking waffle blocks in nine steps: sort the 64 pieces, stand the legs, add wheel hands, then test what makes it tip.",
+  "shortTitle": "Building a Robot",
+  "categoryLabel": "STEM & play",
+  "author": "SUPUZZ Editorial Team",
+  "publishedLabel": "Published ",
+  "backLabel": "Back to the blog",
+  "homeLabel": "Home",
+  "blogLabel": "Blog",
+  "imageAlt": "A father and son building a colorful robot from interlocking waffle blocks on a living-room rug",
+  "hero": {
+    "caption": "The finished robot: 64 pieces, two wheels for hands and a chest disc that hides the shoulder join."
+  },
+  "intro": "Building a robot does not require a motor, a battery or an app. It requires a robot with a job, a tray of interlocking pieces and one adult willing to let it fall over. The robot on this page uses 64 pieces, and the order below is the one that kept it standing while a child added pieces to the head.",
+  "summary": {
+    "title": "Quick answers",
+    "items": [
+      "You can build a robot from ordinary interlocking blocks — no motor, battery or screen needed.",
+      "The example on this page uses 64 pieces from one parts tray, including two round pieces as hands.",
+      "Build from the floor up: feet, legs, hips, body, shoulders, head, then arms.",
+      "Test the robot after every two or three layers, and widen the base before it leans.",
+      "First build with a child: about 30 to 40 minutes, including sorting."
+    ]
+  },
+  "sections": {
+    "robot": {
+      "title": "A robot is a job before it is a shape",
+      "paragraphs": [
+        "Ask what the robot is for before choosing a color. A door guardian, a pillow finder, a dinosaur feeder: each job suggests a different body. A guard needs a wide stance, a helper needs long arms, and a small rover needs wheels underneath rather than on its hands.",
+        "This is the part of robot building that children do best. Adults tend to start with the torso because it is the biggest section. Children start with the story, and the story decides whether the robot is tall, fast, friendly or slightly wobbly on purpose.",
+        "A block robot does not sense or decide anything. The play comes from pretending that it does: the child supplies the instructions, the voice and the reason the robot stops at the edge of the rug."
+      ]
+    },
+    "parts": {
+      "title": "The parts tray: what each piece does",
+      "paragraphs": [
+        "The parts tray for this robot holds 64 pieces in 16 shapes. Sorting by shape rather than color makes the build faster, because the next piece is chosen for its job instead of its look.",
+        "These are the roles the shapes play in the build. The counts come from the tray in the photo; a smaller set can build the same robot with fewer decorative pieces."
+      ],
+      "table": {
+        "headers": [
+          "Piece shape",
+          "Where it goes",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Long bars",
+            "Legs, arms, spine",
+            "Adds height without much weight"
+          ],
+          [
+            "H-shaped and square connectors",
+            "Hips, shoulders, chest",
+            "Joins two sides at a right angle"
+          ],
+          [
+            "Small cross pieces",
+            "Hands, ears, details",
+            "Fills a gap and locks a corner"
+          ],
+          [
+            "Round wheels",
+            "Hands, eyes, joints",
+            "Creates a turning point"
+          ],
+          [
+            "Curved pieces",
+            "Shoulders, feet",
+            "Softens a corner so it does not catch"
+          ],
+          [
+            "Flat plates",
+            "Feet, base",
+            "Spreads weight over a wider area"
+          ]
+        ]
+      },
+      "image": {
+        "alt": "Parts tray for the robot: 16 block shapes labeled with counts, next to the finished robot",
+        "caption": "The tray used for this build. The labels show how many of each shape are included."
+      }
+    },
+    "build": {
+      "title": "Build the robot in this order",
+      "paragraphs": [
+        "The sequence matters more than the model. Each step below makes the next one easier to attach, and the robot can stand on its own from step three."
+      ],
+      "items": [
+        "Sort the pieces by shape. Put the long bars in one pile, the connectors in another, and the small crosses within reach.",
+        "Make two feet. Lay a flat plate down and press a bar across it so each foot is at least three squares wide.",
+        "Stand the legs. Push a bar into each foot, then join the two bars at the top with an H-shaped piece. Stand the robot up and let go.",
+        "Lock the hips. Press a flat plate across both legs. This is the piece that stops the legs from sliding apart when the body gets heavy.",
+        "Build the body in short rows. Add two or three pieces, press them down, and check the wobble before adding more.",
+        "Add the chest disc. The round piece on the front covers the join between body and shoulders, and it gives the robot a face for its body.",
+        "Build the head separately. Eyes, ears and antennae are easier to place while the head is lying flat on the rug.",
+        "Attach the head, then the arms. Put the wheels on last and keep the arms light; a heavy hand pulls a block robot forward.",
+        "Stand back and test it. Push gently at shoulder height, then at the feet. Fix the first wobble before adding decoration."
+      ]
+    },
+    "stand": {
+      "title": "Why block robots fall over — and what to change",
+      "paragraphs": [
+        "Almost every block robot leans at some point. The fix is usually one piece, not a rebuild. Look at where the robot moves when you press it, then change that part of the structure."
+      ],
+      "table": {
+        "headers": [
+          "What you see",
+          "Likely cause",
+          "What to try"
+        ],
+        "rows": [
+          [
+            "It tips forward",
+            "The head or arms are heavier than the base",
+            "Move the head back one square and shorten each arm by one bar"
+          ],
+          [
+            "The legs splay outward",
+            "Nothing connects the two legs",
+            "Press a flat plate across the hips and lengthen each foot by one row"
+          ],
+          [
+            "The arms droop",
+            "The shoulder join is holding too much length",
+            "Move the wheel hand closer to the body or support the arm from below"
+          ],
+          [
+            "The whole robot slides",
+            "The feet are small and the surface is smooth",
+            "Build on a rug or a large base plate and add weight to the feet"
+          ],
+          [
+            "It stands, then collapses",
+            "The top rows are wider than the bottom",
+            "Make each row slightly narrower as you build upward"
+          ]
+        ]
+      }
+    },
+    "play": {
+      "title": "Turn the robot into a character",
+      "paragraphs": [
+        "Once the robot stands, the building is only half finished. A name, a job and a voice turn a stack of blocks into something a child returns to after lunch.",
+        "Keep the additions cheap and removable: a paper badge, a cardboard control panel, a route drawn on paper. The robot can guard a shelf, deliver a snack or wait at a pretend bus stop."
+      ],
+      "items": [
+        "Give it a name and a job, then ask what it does when nobody is watching.",
+        "Draw a three-panel comic: the robot arrives, meets a problem, finds a solution.",
+        "Film a ten-second clip and let the child narrate the robot's instructions.",
+        "Build a second robot with a different job, then let the two talk to each other."
+      ]
+    },
+    "variations": {
+      "title": "Three robots from the same tray",
+      "paragraphs": [
+        "The same pieces can produce very different robots. Each of these variations changes one section at a time, which keeps the build familiar and the result new."
+      ],
+      "items": [
+        "Tall sentry: two extra body rows, long legs and a wide foot. Good for guarding a doorway, awkward on a narrow shelf.",
+        "Small rover: the body sits low on a wheel base and the arms become antennae. Faster to build and easier for a younger child to carry.",
+        "Helper: short legs, long arms and a wheel hand on one side only. It can reach a tabletop without tipping, as long as the other side carries some weight."
+      ]
+    },
+    "grownups": {
+      "title": "What grown-ups can say instead of “let me do it”",
+      "paragraphs": [
+        "The most useful adult move is a question, not a correction. “Where does it move when you press it?” gives the child a way to find the problem. “Which piece could hold those two sides together?” points at a solution without placing it.",
+        "Reserve your hands for the parts that need strength or precision: pressing a stubborn connector fully down, or holding the body steady while a child adds the head. Let the child choose the colors, the name and the order of the decorations, even when the result looks less like the picture.",
+        "Check the age guidance and small-part warnings on the product you are using. SUPUZZ Rainbow Waffle Blocks are suggested for ages 2–8; a first robot may still need an adult nearby, and pieces should be kept away from children under three who still mouth toys."
+      ]
+    },
+    "choose": {
+      "title": "Choosing blocks for robot building",
+      "paragraphs": [
+        "Look for pieces that connect in more than one direction. A robot needs a horizontal join at the hips, a vertical join at the shoulders and a sideways join at the arms. Blocks that only stack upward make a tower, not a robot.",
+        "Piece count matters less than the mix of shapes. A set with plenty of bars, connectors and a few wheels will build more robots than a larger set of identical bricks. Storage matters too: a case that closes makes the next build easier to start.",
+        "The photos use the 128-piece SUPUZZ Rainbow Waffle Blocks set, which includes a locking case and a project guide. The guide has beginner, intermediate and advanced builds, which is useful once the first robot is standing."
+      ],
+      "links": {
+        "robotBlocks": "View Rainbow Waffle Blocks L3",
+        "giftChecklist": "Building-toy gift checklist"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "How many blocks do you need to build a robot?",
+        "answer": "About 40 to 70 pieces are enough for a robot with a head, body, arms and legs. The example here uses 64. A small robot can be built with 20 pieces, and extra pieces are useful for decorations."
+      },
+      {
+        "question": "What age is building a robot suitable for?",
+        "answer": "It depends on the blocks. Large interlocking pieces suit preschoolers with adult help; smaller pieces suit older children. Check the age guidance and small-part warnings on the specific product."
+      },
+      {
+        "question": "Do you need batteries or coding to build a robot?",
+        "answer": "No. A block robot is an unplugged build; the child supplies the movement and the story. Electronic kits are a separate activity and can come later."
+      },
+      {
+        "question": "How do you make a block robot stand up?",
+        "answer": "Build from the feet up, keep the base wider than the head, connect the legs with a plate across the hips, and test after every few rows. If it leans, fix the base before adding more pieces."
+      },
+      {
+        "question": "Can you build a robot without instructions?",
+        "answer": "Yes. Use the order in this guide as a structure, then let the child decide the job, colors and details. A photo of the finished robot is enough to build it again."
+      },
+      {
+        "question": "How long does the first robot take?",
+        "answer": "Allow 30 to 40 minutes with a child, including sorting. Once the pieces are familiar, the same robot takes about 15 minutes."
+      }
+    ]
+  },
+  "related": {
+    "title": "Keep exploring",
+    "links": {
+      "robotBlocks": "Rainbow Waffle Blocks L3: 128 pieces",
+      "premium": "How interlocking blocks work",
+      "stem": "First STEM play with waffle blocks",
+      "gift": "Building-toy gift checklist",
+      "education": "Education purchasing · 10% discount"
+    }
+  }
+}

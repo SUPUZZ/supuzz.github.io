@@ -1,0 +1,227 @@
+{
+  "documentTitle": "Construire un robot en blocs : guide pas à pas pour enfants | SUPUZZ",
+  "title": "Construire un robot en blocs : guide pas à pas pour enfants",
+  "description": "Construire un robot avec 64 blocs gaufrés : trier les pièces, monter les jambes, fixer des roues en guise de mains et tester l'équilibre.",
+  "shortTitle": "Construire un robot",
+  "categoryLabel": "STEM et jeu",
+  "author": "Équipe éditoriale SUPUZZ",
+  "publishedLabel": "Publié le ",
+  "backLabel": "Retour aux articles",
+  "homeLabel": "Accueil",
+  "blogLabel": "Blog",
+  "imageAlt": "Un père et son fils construisent un robot coloré en blocs gaufrés sur un tapis du salon",
+  "hero": {
+    "caption": "Le robot terminé : 64 pièces, deux roues en guise de mains et un disque sur la poitrine qui cache l'assemblage des épaules."
+  },
+  "intro": "Construire un robot ne demande ni moteur, ni pile, ni application. Il faut un robot avec une mission, un plateau de pièces à assembler et un adulte prêt à le laisser tomber. Le robot de cette page compte 64 pièces, et l'ordre ci-dessous est celui qui l'a maintenu debout pendant qu'un enfant ajoutait des pièces à la tête.",
+  "summary": {
+    "title": "Réponses rapides",
+    "items": [
+      "On peut construire un robot avec des blocs à assembler ordinaires, sans moteur, pile ni écran.",
+      "L'exemple de cette page utilise 64 pièces d'un même plateau, dont deux pièces rondes en guise de mains.",
+      "Construisez du sol vers le haut : pieds, jambes, hanches, corps, épaules, tête, puis bras.",
+      "Testez le robot toutes les deux ou trois couches et élargissez la base avant qu'il ne penche.",
+      "Première construction avec un enfant : environ 30 à 40 minutes, tri compris."
+    ]
+  },
+  "sections": {
+    "robot": {
+      "title": "Un robot est une mission avant d'être une forme",
+      "paragraphs": [
+        "Demandez à quoi sert le robot avant de choisir une couleur. Un gardien de porte, un chercheur d'oreiller, un nourrisseur de dinosaures : chaque mission suggère un corps différent. Un gardien a besoin d'une base large, un aide de longs bras, et un petit rover de roues dessous, pas sur les mains.",
+        "C'est la partie où les enfants sont meilleurs que les adultes. Les adultes commencent souvent par le torse, parce que c'est la plus grande section. Les enfants commencent par l'histoire, et l'histoire décide si le robot est grand, rapide, sympathique ou volontairement un peu instable.",
+        "Un robot en blocs ne perçoit rien et ne décide rien. Le jeu vient du faire-semblant : l'enfant fournit les instructions, la voix et la raison pour laquelle le robot s'arrête au bord du tapis."
+      ]
+    },
+    "parts": {
+      "title": "Le plateau de pièces : le rôle de chacune",
+      "paragraphs": [
+        "Le plateau de ce robot contient 64 pièces en 16 formes. Trier par forme plutôt que par couleur accélère la construction, car la pièce suivante est choisie pour sa fonction et non pour son apparence.",
+        "Voici les rôles des formes dans la construction. Les quantités viennent du plateau de la photo ; un set plus petit permet de construire le même robot avec moins de pièces décoratives."
+      ],
+      "table": {
+        "headers": [
+          "Forme",
+          "Emplacement",
+          "Rôle"
+        ],
+        "rows": [
+          [
+            "Barres longues",
+            "Jambes, bras, colonne",
+            "Ajoutent de la hauteur sans trop de poids"
+          ],
+          [
+            "Connecteurs en H et carrés",
+            "Hanches, épaules, poitrine",
+            "Relient deux côtés à angle droit"
+          ],
+          [
+            "Petites croix",
+            "Mains, oreilles, détails",
+            "Comblent un vide et bloquent un coin"
+          ],
+          [
+            "Roues rondes",
+            "Mains, yeux, articulations",
+            "Créent un point de rotation"
+          ],
+          [
+            "Pièces courbes",
+            "Épaules, pieds",
+            "Arrondissent un coin pour éviter les accrocs"
+          ],
+          [
+            "Plaques plates",
+            "Pieds, base",
+            "Répartissent le poids sur une plus grande surface"
+          ]
+        ]
+      },
+      "image": {
+        "alt": "Plateau de pièces du robot : 16 formes de blocs avec leurs quantités, à côté du robot terminé",
+        "caption": "Le plateau utilisé pour cette construction. Les étiquettes indiquent le nombre de pièces par forme."
+      }
+    },
+    "build": {
+      "title": "Construisez le robot dans cet ordre",
+      "paragraphs": [
+        "L'ordre compte plus que le modèle. Chaque étape facilite la suivante, et le robot tient debout seul dès la troisième."
+      ],
+      "items": [
+        "Triez les pièces par forme. Les barres longues d'un côté, les connecteurs de l'autre, les petites croix à portée de main.",
+        "Fabriquez deux pieds. Posez une plaque plate et pressez une barre dessus, pour que chaque pied fasse au moins trois carrés de large.",
+        "Montez les jambes. Enfoncez une barre dans chaque pied, puis reliez les deux barres en haut avec une pièce en H. Mettez le robot debout et lâchez.",
+        "Bloquez les hanches. Pressez une plaque plate en travers des deux jambes. C'est elle qui empêche les jambes de s'écarter quand le corps devient lourd.",
+        "Montez le corps par rangées courtes. Ajoutez deux ou trois pièces, pressez et vérifiez le balancement avant de continuer.",
+        "Ajoutez le disque de poitrine. La pièce ronde à l'avant cache l'assemblage entre le corps et les épaules et donne au corps un centre ressemblant à un visage.",
+        "Construisez la tête à part. Yeux, oreilles et antennes sont plus faciles à placer avec la tête posée à plat sur le tapis.",
+        "Fixez la tête, puis les bras. Les roues viennent en dernier et les bras restent légers ; une main lourde fait pencher le robot vers l'avant.",
+        "Reculez et testez. Poussez doucement à hauteur des épaules, puis aux pieds. Corrigez le premier balancement avant de décorer."
+      ]
+    },
+    "stand": {
+      "title": "Pourquoi les robots en blocs tombent — et quoi changer",
+      "paragraphs": [
+        "Presque tous les robots en blocs penchent à un moment. La solution est souvent une pièce, pas une reconstruction. Regardez où le robot bouge quand vous poussez, puis modifiez cette partie de la structure."
+      ],
+      "table": {
+        "headers": [
+          "Ce que vous voyez",
+          "Cause probable",
+          "À essayer"
+        ],
+        "rows": [
+          [
+            "Il penche vers l'avant",
+            "La tête ou les bras pèsent plus que la base",
+            "Reculez la tête d'un carré et raccourcissez chaque bras d'une barre"
+          ],
+          [
+            "Les jambes s'écartent",
+            "Rien ne relie les deux jambes",
+            "Pressez une plaque plate sur les hanches et allongez chaque pied d'une rangée"
+          ],
+          [
+            "Les bras tombent",
+            "L'assemblage d'épaule supporte trop de longueur",
+            "Rapprochez la main à roue du corps ou soutenez le bras par dessous"
+          ],
+          [
+            "Tout le robot glisse",
+            "Les pieds sont petits et la surface lisse",
+            "Construisez sur un tapis ou une grande plaque de base et alourdissez les pieds"
+          ],
+          [
+            "Il tient puis s'effondre",
+            "Les rangées du haut sont plus larges que celles du bas",
+            "Rétrécissez chaque rangée à mesure que vous montez"
+          ]
+        ]
+      }
+    },
+    "play": {
+      "title": "Faites du robot un personnage",
+      "paragraphs": [
+        "Quand le robot tient debout, la construction n'est qu'à moitié finie. Un nom, une mission et une voix transforment une pile de blocs en quelque chose vers quoi l'enfant revient après le déjeuner.",
+        "Gardez les ajouts peu coûteux et amovibles : un badge en papier, un panneau de commande en carton, un trajet dessiné sur une feuille. Le robot peut surveiller une étagère, livrer un goûter ou attendre à un arrêt de bus imaginaire."
+      ],
+      "items": [
+        "Donnez-lui un nom et une mission, puis demandez ce qu'il fait quand personne ne regarde.",
+        "Dessinez une bande dessinée en trois cases : le robot arrive, rencontre un problème, trouve une solution.",
+        "Filmez dix secondes et laissez l'enfant raconter les instructions du robot.",
+        "Construisez un second robot avec une autre mission, puis faites-les dialoguer."
+      ]
+    },
+    "variations": {
+      "title": "Trois robots avec le même plateau",
+      "paragraphs": [
+        "Les mêmes pièces donnent des robots très différents. Chaque variante ne change qu'une section à la fois : la construction reste familière et le résultat est nouveau."
+      ],
+      "items": [
+        "Sentinelle haute : deux rangées de corps en plus, de longues jambes et des pieds larges. Bien pour garder une porte, mal adaptée à une étagère étroite.",
+        "Petit rover : le corps est bas sur une base à roues et les bras deviennent des antennes. Plus rapide à construire et plus facile à porter pour un jeune enfant.",
+        "Aide : jambes courtes, longs bras et une main à roue d'un seul côté. Il atteint une table sans basculer, à condition que l'autre côté porte un peu de poids."
+      ]
+    },
+    "grownups": {
+      "title": "Ce qu'un adulte peut dire au lieu de « laisse-moi faire »",
+      "paragraphs": [
+        "Le geste adulte le plus utile est une question, pas une correction. « Où bouge-t-il quand tu appuies ? » donne à l'enfant un moyen de trouver le problème. « Quelle pièce pourrait tenir ces deux côtés ensemble ? » indique une solution sans la placer.",
+        "Gardez vos mains pour ce qui demande de la force ou de la précision : enfoncer complètement un connecteur récalcitrant ou tenir le corps pendant que l'enfant ajoute la tête. Laissez l'enfant choisir les couleurs, le nom et l'ordre des décorations, même si le résultat ressemble moins à l'image.",
+        "Vérifiez l'âge recommandé et les avertissements sur les petites pièces du produit utilisé. Les Blocs gaufrés arc-en-ciel SUPUZZ sont conseillés de 2 à 8 ans ; le premier robot peut encore demander un adulte à proximité, et les pièces doivent rester hors de portée des enfants de moins de trois ans qui portent encore les objets à la bouche."
+      ]
+    },
+    "choose": {
+      "title": "Choisir des blocs pour construire des robots",
+      "paragraphs": [
+        "Cherchez des pièces qui se connectent dans plusieurs directions. Un robot a besoin d'une jonction horizontale aux hanches, d'une jonction verticale aux épaules et d'une jonction latérale aux bras. Des blocs qui s'empilent seulement vers le haut font une tour, pas un robot.",
+        "Le nombre de pièces compte moins que le mélange des formes. Un set avec beaucoup de barres, de connecteurs et quelques roues construira plus de robots qu'un set plus grand composé de briques identiques. Le rangement compte aussi : une boîte qui se ferme facilite la construction suivante.",
+        "Le set SUPUZZ utilisé ici est le Rainbow Waffle Blocks de 128 pièces, avec mallette fermée et guide de projets. Le guide propose des modèles débutant, intermédiaire et avancé, utile une fois le premier robot debout."
+      ],
+      "links": {
+        "robotBlocks": "Voir les Blocs gaufrés arc-en-ciel L3",
+        "giftChecklist": "Liste de cadeaux de construction"
+      }
+    }
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "question": "Combien de blocs faut-il pour construire un robot ?",
+        "answer": "Environ 40 à 70 pièces suffisent pour un robot avec tête, corps, bras et jambes. L'exemple en utilise 64. Un petit robot se construit avec 20 pièces, et les pièces en plus servent aux décorations."
+      },
+      {
+        "question": "À quel âge construire un robot ?",
+        "answer": "Cela dépend des blocs. Les grandes pièces à assembler conviennent aux enfants d'âge préscolaire avec de l'aide ; les petites, aux plus grands. Vérifiez l'âge recommandé et les avertissements sur les petites pièces du produit."
+      },
+      {
+        "question": "Faut-il des piles ou de la programmation ?",
+        "answer": "Non. Un robot en blocs est une construction sans électricité ; l'enfant apporte le mouvement et l'histoire. Les kits électroniques sont une autre activité, à envisager plus tard."
+      },
+      {
+        "question": "Comment faire tenir un robot en blocs debout ?",
+        "answer": "Construisez des pieds vers le haut, gardez la base plus large que la tête, reliez les jambes par une plaque sur les hanches et testez toutes les quelques rangées. S'il penche, réparez la base avant d'ajouter des pièces."
+      },
+      {
+        "question": "Peut-on construire un robot sans notice ?",
+        "answer": "Oui. Utilisez l'ordre de ce guide comme structure, puis laissez l'enfant décider de la mission, des couleurs et des détails. Une photo du robot terminé suffit pour le reconstruire."
+      },
+      {
+        "question": "Combien de temps prend le premier robot ?",
+        "answer": "Comptez 30 à 40 minutes avec un enfant, tri compris. Une fois les pièces connues, le même robot prend environ 15 minutes."
+      }
+    ]
+  },
+  "related": {
+    "title": "Pour aller plus loin",
+    "links": {
+      "robotBlocks": "Blocs gaufrés arc-en-ciel L3 : 128 pièces",
+      "premium": "Comment fonctionnent les blocs à assembler",
+      "stem": "Premiers jeux STEM avec des blocs gaufrés",
+      "gift": "Liste de cadeaux de construction",
+      "education": "Achat éducation · 10 % de réduction"
+    }
+  }
+}

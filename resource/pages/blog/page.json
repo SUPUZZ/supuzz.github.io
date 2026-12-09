@@ -34,6 +34,10 @@
     ],
     "posts": [
       {
+        "href": "article-building-a-robot.html",
+        "category": "stem-learning"
+      },
+      {
         "href": "article-puzzle-photo-story.html",
         "category": "brand-story"
       },

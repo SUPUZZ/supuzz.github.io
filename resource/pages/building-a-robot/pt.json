@@ -1,0 +1,227 @@
+{
+  "documentTitle": "Construir um robô com blocos: guia passo a passo para crianças | SUPUZZ",
+  "title": "Construir um robô com blocos: guia passo a passo para crianças",
+  "description": "Monte um robô com blocos waffle: separe as 64 peças, levante as pernas, use rodas como mãos e descubra o que faz a construção tombar.",
+  "shortTitle": "Construir um robô",
+  "categoryLabel": "STEM e brincadeira",
+  "author": "Equipe editorial SUPUZZ",
+  "publishedLabel": "Publicado em ",
+  "backLabel": "Voltar ao blog",
+  "homeLabel": "Início",
+  "blogLabel": "Blog",
+  "imageAlt": "Pai e filho montam um robô colorido com blocos waffle de encaixe em um tapete da sala",
+  "hero": {
+    "caption": "O robô pronto: 64 peças, duas rodas como mãos e um disco no peito que esconde a junção dos ombros."
+  },
+  "intro": "Construir um robô não exige motor, pilha ou aplicativo. Exige um robô com uma tarefa, uma bandeja de peças de encaixe e um adulto disposto a deixar a construção cair. O robô desta página usa 64 peças, e a ordem abaixo foi a que o manteve em pé enquanto uma criança acrescentava peças à cabeça.",
+  "summary": {
+    "title": "Respostas rápidas",
+    "items": [
+      "Dá para construir um robô com blocos de encaixe comuns, sem motor, pilha ou tela.",
+      "O exemplo desta página usa 64 peças de uma bandeja, incluindo duas peças redondas como mãos.",
+      "Construa de baixo para cima: pés, pernas, quadril, corpo, ombros, cabeça e, por último, braços.",
+      "Teste o robô a cada duas ou três camadas e alargue a base antes de ele inclinar.",
+      "Primeira montagem com uma criança: cerca de 30 a 40 minutos, incluindo a separação."
+    ]
+  },
+  "sections": {
+    "robot": {
+      "title": "Um robô é uma tarefa antes de ser uma forma",
+      "paragraphs": [
+        "Pergunte para que serve o robô antes de escolher a cor. Um guarda da porta, um caçador de travesseiros, um alimentador de dinossauros: cada tarefa sugere um corpo diferente. Um guarda precisa de base larga, um ajudante precisa de braços longos e um pequeno explorador precisa de rodas embaixo, não nas mãos.",
+        "É a parte em que as crianças são melhores que os adultos. Adultos costumam começar pelo tronco, porque é a seção maior. Crianças começam pela história, e a história decide se o robô é alto, rápido, simpático ou um pouco instável de propósito.",
+        "Um robô de blocos não sente nem decide nada. A brincadeira vem de fingir que sim: a criança fornece as instruções, a voz e o motivo pelo qual o robô para na borda do tapete."
+      ]
+    },
+    "parts": {
+      "title": "A bandeja de peças: o que cada uma faz",
+      "paragraphs": [
+        "A bandeja deste robô tem 64 peças em 16 formatos. Separar por formato em vez de cor acelera a montagem, porque a próxima peça é escolhida pela função, não pela aparência.",
+        "Estes são os papéis dos formatos na montagem. As quantidades vêm da bandeja da foto; um conjunto menor monta o mesmo robô com menos peças decorativas."
+      ],
+      "table": {
+        "headers": [
+          "Formato da peça",
+          "Onde vai",
+          "O que faz"
+        ],
+        "rows": [
+          [
+            "Barras longas",
+            "Pernas, braços, coluna",
+            "Dão altura sem muito peso"
+          ],
+          [
+            "Conectores em H e quadrados",
+            "Quadril, ombros, peito",
+            "Unem dois lados em ângulo reto"
+          ],
+          [
+            "Peças em cruz pequenas",
+            "Mãos, orelhas, detalhes",
+            "Preenchem um vão e travam um canto"
+          ],
+          [
+            "Rodas redondas",
+            "Mãos, olhos, articulações",
+            "Criam um ponto de giro"
+          ],
+          [
+            "Peças curvas",
+            "Ombros, pés",
+            "Arredondam um canto para não enroscar"
+          ],
+          [
+            "Placas planas",
+            "Pés, base",
+            "Espalham o peso por uma área maior"
+          ]
+        ]
+      },
+      "image": {
+        "alt": "Bandeja de peças do robô: 16 formatos de blocos com quantidades, ao lado do robô pronto",
+        "caption": "A bandeja usada nesta montagem. Os rótulos mostram quantas peças há de cada formato."
+      }
+    },
+    "build": {
+      "title": "Monte o robô nesta ordem",
+      "paragraphs": [
+        "A ordem importa mais que o modelo. Cada passo facilita o seguinte, e o robô fica em pé sozinho a partir do terceiro."
+      ],
+      "items": [
+        "Separe as peças por formato. Barras longas em um monte, conectores em outro e as cruzes pequenas ao alcance.",
+        "Faça dois pés. Coloque uma placa plana e pressione uma barra por cima, para cada pé ter pelo menos três quadrados de largura.",
+        "Levante as pernas. Encaixe uma barra em cada pé e una as duas barras no topo com uma peça em H. Coloque o robô em pé e solte.",
+        "Trave o quadril. Pressione uma placa plana sobre as duas pernas. É a peça que impede as pernas de se abrirem quando o corpo fica pesado.",
+        "Monte o corpo em fileiras curtas. Acrescente duas ou três peças, pressione e confira o equilíbrio antes de continuar.",
+        "Coloque o disco do peito. A peça redonda da frente cobre a junção entre corpo e ombros e dá um centro parecido com um rosto.",
+        "Monte a cabeça separadamente. Olhos, orelhas e antenas são mais fáceis de encaixar com a cabeça deitada no tapete.",
+        "Encaixe a cabeça e depois os braços. As rodas vêm por último e os braços ficam leves; uma mão pesada puxa o robô para a frente.",
+        "Afaste-se e teste. Empurre de leve na altura dos ombros e depois nos pés. Corrija o primeiro balanço antes de decorar."
+      ]
+    },
+    "stand": {
+      "title": "Por que robôs de blocos caem — e o que mudar",
+      "paragraphs": [
+        "Quase todo robô de blocos inclina em algum momento. A solução costuma ser uma peça, não refazer tudo. Veja onde o robô se move ao empurrar e mude aquela parte da estrutura."
+      ],
+      "table": {
+        "headers": [
+          "O que você vê",
+          "Causa provável",
+          "O que tentar"
+        ],
+        "rows": [
+          [
+            "Inclina para a frente",
+            "A cabeça ou os braços pesam mais que a base",
+            "Recue a cabeça um quadrado e encurte cada braço em uma barra"
+          ],
+          [
+            "As pernas se abrem",
+            "Nada liga as duas pernas",
+            "Pressione uma placa plana sobre o quadril e alongue cada pé em uma fileira"
+          ],
+          [
+            "Os braços caem",
+            "A junção do ombro sustenta comprimento demais",
+            "Aproxime a mão com roda do corpo ou apoie o braço por baixo"
+          ],
+          [
+            "O robô inteiro escorrega",
+            "Os pés são pequenos e a superfície é lisa",
+            "Monte sobre um tapete ou uma placa base grande e adicione peso aos pés"
+          ],
+          [
+            "Fica em pé e depois desmonta",
+            "As fileiras de cima são mais largas que as de baixo",
+            "Deixe cada fileira um pouco mais estreita ao subir"
+          ]
+        ]
+      }
+    },
+    "play": {
+      "title": "Transforme o robô em personagem",
+      "paragraphs": [
+        "Quando o robô fica em pé, a montagem está só na metade. Um nome, uma tarefa e uma voz transformam uma pilha de blocos em algo a que a criança volta depois do almoço.",
+        "Mantenha os acréscimos baratos e removíveis: um crachá de papel, um painel de papelão, uma rota desenhada na folha. O robô pode vigiar uma estante, entregar um lanche ou esperar num ponto de ônibus imaginário."
+      ],
+      "items": [
+        "Dê um nome e uma tarefa e pergunte o que ele faz quando ninguém está olhando.",
+        "Desenhe uma história em três quadros: o robô chega, enfrenta um problema e encontra uma solução.",
+        "Grave um vídeo de dez segundos e deixe a criança narrar as instruções do robô.",
+        "Monte um segundo robô com outra tarefa e faça os dois conversarem."
+      ]
+    },
+    "variations": {
+      "title": "Três robôs da mesma bandeja",
+      "paragraphs": [
+        "As mesmas peças produzem robôs bem diferentes. Cada variação muda uma seção por vez, o que mantém a montagem familiar e o resultado novo."
+      ],
+      "items": [
+        "Sentinela alto: duas fileiras extras de corpo, pernas longas e pés largos. Bom para vigiar uma porta, ruim em uma estante estreita.",
+        "Pequeno explorador: o corpo fica baixo sobre uma base de rodas e os braços viram antenas. Monta rápido e é fácil de carregar por uma criança menor.",
+        "Ajudante: pernas curtas, braços longos e uma mão com roda só de um lado. Alcança a mesa sem tombar, desde que o outro lado tenha algum peso."
+      ]
+    },
+    "grownups": {
+      "title": "O que um adulto pode dizer em vez de “deixa que eu faço”",
+      "paragraphs": [
+        "A atitude mais útil do adulto é uma pergunta, não uma correção. “Onde ele se mexe quando você empurra?” dá à criança um caminho para achar o problema. “Qual peça poderia segurar esses dois lados?” aponta uma solução sem colocá-la no lugar.",
+        "Guarde as mãos para o que exige força ou precisão: pressionar um conector teimoso até o fim ou segurar o corpo enquanto a criança encaixa a cabeça. Deixe a criança escolher as cores, o nome e a ordem dos enfeites, mesmo que o resultado fique menos parecido com a imagem.",
+        "Confira a idade recomendada e os avisos de peças pequenas do produto que estiver usando. Os Blocos waffle arco-íris da SUPUZZ são indicados para 2–8 anos; o primeiro robô pode precisar de um adulto por perto, e as peças devem ficar longe de crianças menores de três anos que ainda levam objetos à boca."
+      ]
+    },
+    "choose": {
+      "title": "Escolher blocos para construir robôs",
+      "paragraphs": [
+        "Procure peças que se conectem em mais de uma direção. Um robô precisa de uma junção horizontal no quadril, uma vertical nos ombros e uma lateral nos braços. Blocos que só empilham para cima fazem uma torre, não um robô.",
+        "A quantidade de peças importa menos que a variedade de formatos. Um conjunto com muitas barras, conectores e algumas rodas monta mais robôs do que um conjunto maior de tijolos iguais. O armazenamento também conta: uma caixa que fecha facilita começar a próxima montagem.",
+        "O conjunto SUPUZZ usado aqui é o Rainbow Waffle Blocks de 128 peças, com maleta de fechamento e guia de projetos. O guia traz montagens de nível iniciante, intermediário e avançado, útil quando o primeiro robô já está em pé."
+      ],
+      "links": {
+        "robotBlocks": "Ver Blocos waffle arco-íris L3",
+        "giftChecklist": "Lista de presentes de construção"
+      }
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "Quantos blocos são necessários para construir um robô?",
+        "answer": "Cerca de 40 a 70 peças bastam para um robô com cabeça, corpo, braços e pernas. O exemplo aqui usa 64. Um robô pequeno sai com 20 peças, e as peças extras servem para decoração."
+      },
+      {
+        "question": "A partir de que idade é adequado construir um robô?",
+        "answer": "Depende dos blocos. Peças grandes de encaixe servem para pré-escolares com ajuda; peças pequenas, para crianças maiores. Confira a idade recomendada e os avisos de peças pequenas do produto."
+      },
+      {
+        "question": "Precisa de pilhas ou programação?",
+        "answer": "Não. Um robô de blocos é uma montagem sem energia; a criança fornece o movimento e a história. Kits eletrônicos são outra atividade e podem vir depois."
+      },
+      {
+        "question": "Como fazer um robô de blocos ficar em pé?",
+        "answer": "Monte dos pés para cima, mantenha a base mais larga que a cabeça, ligue as pernas com uma placa sobre o quadril e teste a cada poucas fileiras. Se inclinar, conserte a base antes de acrescentar peças."
+      },
+      {
+        "question": "Dá para construir um robô sem instruções?",
+        "answer": "Sim. Use a ordem deste guia como estrutura e deixe a criança decidir a tarefa, as cores e os detalhes. Uma foto do robô pronto basta para montá-lo de novo."
+      },
+      {
+        "question": "Quanto tempo leva o primeiro robô?",
+        "answer": "Reserve 30 a 40 minutos com uma criança, incluindo a separação. Quando as peças já são conhecidas, o mesmo robô leva cerca de 15 minutos."
+      }
+    ]
+  },
+  "related": {
+    "title": "Continue explorando",
+    "links": {
+      "robotBlocks": "Blocos waffle arco-íris L3: 128 peças",
+      "premium": "Como funcionam os blocos de encaixe",
+      "stem": "Primeiras brincadeiras STEM com blocos waffle",
+      "gift": "Lista de presentes de construção",
+      "education": "Compra educacional · 10% de desconto"
+    }
+  }
+}
