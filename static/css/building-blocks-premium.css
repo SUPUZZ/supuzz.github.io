@@ -7,6 +7,7 @@
 .blocks-guide .meta, .blocks-guide figcaption { color: var(--text-sub); font-size: .9rem; }
 .blocks-guide figure { margin: 28px 0; }
 .blocks-guide .featured-img, .blocks-guide .detail-img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.blocks-guide .featured-img { aspect-ratio: 16 / 9; min-height: 0; object-fit: cover; }
 .blocks-guide figcaption { margin-top: 10px; }
 .blocks-guide .content { font-size: 1.05rem; line-height: 1.9; color: var(--text-sub); overflow-wrap: anywhere; }
 .blocks-guide .content p, .blocks-guide .content ul { margin-bottom: 20px; }

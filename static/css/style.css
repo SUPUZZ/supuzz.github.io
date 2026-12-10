@@ -904,6 +904,15 @@ footer {
     position: relative;
 }
 
+/* Article covers keep one 16:9 frame. Crop wide or square sources instead of stretching them. */
+.article-header + figure .featured-img,
+.article-header + .featured-img {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    min-height: 0;
+    object-fit: cover;
+}
+
 .featured-img picture {
     display: block;
     height: 100%;

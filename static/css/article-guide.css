@@ -7,6 +7,7 @@
 .article-guide .meta, .article-guide figcaption { color: var(--text-sub); font-size: .9rem; }
 .article-guide figure { margin: 28px 0; }
 .article-guide .featured-img, .article-guide .detail-img { width: 100%; height: auto; border-radius: 16px; }
+.article-guide .featured-img { aspect-ratio: 16 / 9; min-height: 0; object-fit: cover; }
 .article-guide .detail-img { max-width: 680px; margin: auto; }
 .article-guide figcaption { margin-top: 10px; }
 .article-guide .content { font-size: 1.05rem; line-height: 1.9; color: var(--text-sub); overflow-wrap: anywhere; }

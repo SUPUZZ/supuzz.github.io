@@ -4,7 +4,7 @@
 .thanksgiving-story .tag { display: inline-block; color: var(--on-primary); background: var(--brand-yellow); padding: 6px 14px; border-radius: 999px; font-weight: 700; }
 .thanksgiving-story h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 20px 0; }
 .thanksgiving-story .meta, .thanksgiving-story figcaption { color: var(--text-sub); font-size: .9rem; }
-.thanksgiving-story .featured-img { display: block; width: 100%; height: auto; border-radius: 20px; }
+.thanksgiving-story .featured-img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; min-height: 0; object-fit: cover; border-radius: 20px; }
 .thanksgiving-story figure { margin: 24px 0; }
 .thanksgiving-story figcaption { margin-top: 10px; }
 .thanksgiving-story .content { font-size: 1.08rem; line-height: 1.8; color: var(--text-sub); }
