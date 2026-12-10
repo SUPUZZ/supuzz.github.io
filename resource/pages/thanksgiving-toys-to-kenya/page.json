@@ -1,0 +1,30 @@
+{
+  "file": "article-thanksgiving-toys-to-kenya.html",
+  "builder": "ThanksgivingKenyaBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/thanksgiving-story.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-10-08T00:00:00+08:00",
+    "dateModified": "2026-10-08T00:00:00+08:00",
+    "image": "/product-images/journal/thanksgiving-gift-box-cover.webp",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "preloadImage": {
+      "href": "/product-images/journal/thanksgiving-gift-box-cover.webp"
+    }
+  }
+}

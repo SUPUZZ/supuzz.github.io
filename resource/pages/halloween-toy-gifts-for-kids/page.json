@@ -1,0 +1,30 @@
+{
+  "file": "article-halloween-toy-gifts-for-kids.html",
+  "builder": "HalloweenGuideBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/halloween-guides.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-09-22T09:00:00+08:00",
+    "dateModified": "2026-10-15T09:00:00+08:00",
+    "image": "/product-images/journal/halloween-gifts-pumpkins-cover.webp",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "preloadImage": {
+      "href": "/product-images/journal/halloween-gifts-pumpkins-cover.webp"
+    }
+  }
+}

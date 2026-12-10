@@ -1,0 +1,58 @@
+/* Extracted from the legacy article layout. */
+
+        .breadcrumb {
+            padding-top: 100px;
+            padding-bottom: 20px;
+            font-size: 0.9rem;
+            color: var(--text-sub);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .breadcrumb a:hover { color: var(--primary); text-decoration: underline; }
+        .breadcrumb .separator { color: #ccc; user-select: none; }
+        .breadcrumb .current { color: var(--text-main); font-weight: 600; }
+        .article-container { max-width: 800px; margin: 0 auto; padding-bottom: 60px; }
+        .article-header { margin: 20px 0 40px; text-align: center; }
+        .article-header h1 { font-size: 2.45rem; line-height: 1.2; margin-bottom: 16px; color: var(--text-main); }
+        .article-header .tag {
+            background: var(--primary-container); color: var(--on-primary-container);
+            padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 0.8rem;
+            text-transform: uppercase; letter-spacing: 0.06em; display: inline-block; margin-bottom: 12px;
+        }
+        .article-header .meta { color: #777; font-size: 0.95rem; }
+        .featured-img { width: 100%; border-radius: 24px; margin-bottom: 40px; box-shadow: var(--shadow-sm); }
+        .content { font-size: 1.1rem; line-height: 1.8; color: var(--text-sub); }
+        .content p { margin-bottom: 24px; }
+        .content h2 { font-size: 1.75rem; color: var(--text-main); margin-top: 40px; margin-bottom: 16px; }
+        .content h3 { font-size: 1.35rem; color: var(--text-main); margin-top: 28px; margin-bottom: 12px; }
+        .content ul { margin: 0 0 24px 24px; padding-left: 8px; }
+        .content ol { margin: 0 0 24px 24px; padding-left: 8px; }
+        .content li { margin-bottom: 12px; }
+        .content blockquote {
+            background: #FFF9E8;
+            border-left: 4px solid #8A6D00;
+            border-radius: 0 12px 12px 0;
+            padding: 20px 24px;
+            margin: 28px 0;
+            font-style: italic;
+            color: #4A4458;
+        }
+        .content blockquote p { margin-bottom: 10px; }
+        .content blockquote p:last-child { margin-bottom: 0; }
+        .content img {
+            width: 100%;
+            border-radius: 16px;
+            margin: 24px 0;
+            box-shadow: var(--shadow-sm);
+        }
+        .content hr {
+            border: none;
+            border-top: 1px solid #E0E0E0;
+            margin: 36px 0;
+        }
+        @media (max-width: 768px) {
+            .article-header h1 { font-size: 2rem; }
+        }
+    

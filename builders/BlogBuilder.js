@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { publicationMetadata } = require('../scripts/article-publication');
+const { publicationMetadata, metadataFromDate } = require('../scripts/article-publication');
 const { halloweenCardCover } = require('../scripts/halloween-card-cover');
 
 // Blog index page: one renderer for every locale. Card data comes from the
@@ -37,11 +37,8 @@ class BlogBuilder {
         const card = post => {
             if (!/^[\w-]+\.html$/.test(post.href)) throw new Error(`Invalid blog href: ${post.href}`);
             if (!shared.filters.includes(post.category)) throw new Error(`Unknown blog category: ${post.category}`);
-            const articlePath = path.join(this.rootDir, locale.directory, post.href);
-            if (!fs.existsSync(articlePath)) throw new Error(`Missing blog article: ${locale.directory}/${post.href}`);
-            const meta = publicationMetadata(articlePath, locale.directory);
             const source = migrated.get(post.href);
-            let title, excerpt, alt, image, width, height;
+            let title, excerpt, alt, image, width, height, meta;
             if (source) {
                 const copy = JSON.parse(fs.readFileSync(path.join(this.rootDir, 'resource', 'pages', source.id, `${locale.directory}.json`), 'utf8'));
                 title = copy.title;
@@ -50,10 +47,14 @@ class BlogBuilder {
                 image = source.definition.shared.image;
                 width = source.definition.shared.imageWidth;
                 height = source.definition.shared.imageHeight;
+                meta = metadataFromDate(source.definition.shared.datePublished, locale.directory);
             } else {
+                const articlePath = path.join(this.rootDir, locale.directory, post.href);
+                if (!fs.existsSync(articlePath)) throw new Error(`Missing blog article: ${locale.directory}/${post.href}`);
                 const copy = legacy[post.href] && legacy[post.href][locale.directory];
                 if (!copy) throw new Error(`Missing legacy blog card: ${locale.directory}/${post.href}`);
                 ({ title, excerpt, alt, image, width, height } = copy);
+                meta = publicationMetadata(articlePath, locale.directory);
             }
             if (post.category === 'halloween-gifts') {
                 const cover = halloweenCardCover(locale.directory, post.href);

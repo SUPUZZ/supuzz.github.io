@@ -1,0 +1,30 @@
+{
+  "file": "toddler-chairs-for-table.html",
+  "builder": "ToddlerChairsBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/toddler-chairs-for-table.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-09-09T00:00:00+08:00",
+    "dateModified": "2026-09-09T00:00:00+08:00",
+    "image": "/product-images/toddler-chair-pink.webp",
+    "imageWidth": 1000,
+    "imageHeight": 1000,
+    "preloadImage": {
+      "href": "/product-images/toddler-chair-pink.webp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "article-ocean-world-l2.html",
+  "builder": "OceanWorldL2Builder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/ocean-world-l2.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-07-24T00:00:00+00:00",
+    "dateModified": "2026-07-24T00:00:00+00:00",
+    "image": "/product-images/ocean-world-l2-amazon.webp",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "preloadImage": {
+      "href": "/product-images/ocean-world-l2-amazon.webp"
+    }
+  }
+}

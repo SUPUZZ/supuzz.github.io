@@ -3,6 +3,13 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.resolve(__dirname, '..');
+const configuredPages = new Set(
+  fs.readdirSync(path.join(root, 'resource', 'pages'), { withFileTypes: true })
+    .filter(entry => entry.isDirectory())
+    .map(entry => path.join(root, 'resource', 'pages', entry.name, 'page.json'))
+    .filter(file => fs.existsSync(file))
+    .map(file => JSON.parse(fs.readFileSync(file, 'utf8')).file)
+);
 const sourceCatalog = require('../resource/products-en.json');
 const productOffers = require('../resource/product-offers.json');
 const productRatings = require('../resource/product-ratings.json');
@@ -120,7 +127,7 @@ function generateLocale(locale) {
     }[product.category];
     if (!guides) return '';
     for (const [file] of guides) {
-      if (!fs.existsSync(path.join(root, locale.directory, file))) throw new Error(`Missing play guide: ${file}`);
+      if (!configuredPages.has(file) && !fs.existsSync(path.join(root, locale.directory, file))) throw new Error(`Missing play guide: ${file}`);
     }
     return `<section class="product-story" aria-labelledby="play-guides-title"><h2 id="play-guides-title">Choosing and using your set</h2><p>${product.category === 'furniture' ? 'Check the fit of your table and plan a space for drawing, building and everyday activities.' : 'Find a starting activity, compare your options and plan your next shared building session.'}</p><ul>${guides.map(([file, label]) => `<li><a href="${file}">${escape(label)}</a></li>`).join('')}</ul></section>`;
   }

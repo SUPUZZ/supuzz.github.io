@@ -1,0 +1,30 @@
+{
+  "file": "article-dinosaur-building-blocks-ocean-inspired.html",
+  "builder": "DinosaurStoryBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/dinosaur-building-blocks-ocean-inspired.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-09-21T09:00:00+08:00",
+    "dateModified": "2026-09-21T09:00:00+08:00",
+    "image": "/product-images/supuzz-dinosaur-jungle-l3-main.webp",
+    "imageWidth": 1386,
+    "imageHeight": 1400,
+    "preloadImage": {
+      "href": "/product-images/supuzz-dinosaur-jungle-l3-main.webp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "article-how-supuzz-designs-building-toys.html",
+  "builder": "HowSupuzzDesignsBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/brand-story.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-10-08T00:00:00+08:00",
+    "dateModified": "2026-10-08T00:00:00+08:00",
+    "image": "/product-images/supuzz-toy-design-story.webp",
+    "imageWidth": 1600,
+    "imageHeight": 600,
+    "preloadImage": {
+      "href": "/product-images/supuzz-toy-design-story.webp"
+    }
+  }
+}

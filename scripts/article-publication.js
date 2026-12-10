@@ -21,11 +21,18 @@ function publicationDate(articlePath) {
   return date;
 }
 
-function publicationMetadata(articlePath, directory) {
+function metadataFromDate(datePublished, directory) {
   if (!labels[directory]) throw new Error(`Unknown publication locale: ${directory}`);
-  const date = publicationDate(articlePath);
+  const date = String(datePublished || '').slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || new Date(`${date}T12:00:00Z`).toISOString().slice(0, 10) !== date) {
+    throw new Error(`Invalid publication date: ${datePublished}`);
+  }
   const formatter = new Intl.DateTimeFormat(directory, {year:'numeric', month:'short', day:'numeric', timeZone:'UTC'});
   return { label:labels[directory], date, dateText:formatter.format(new Date(`${date}T12:00:00Z`)) };
 }
 
-module.exports = { publicationDate, publicationMetadata };
+function publicationMetadata(articlePath, directory) {
+  return metadataFromDate(publicationDate(articlePath), directory);
+}
+
+module.exports = { publicationDate, publicationMetadata, metadataFromDate };

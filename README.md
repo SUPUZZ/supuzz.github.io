@@ -53,6 +53,8 @@ npm run build
 
 新页面采用“一份 Builder 代码 + 共享资料 + 各语言文案”，由 `npm run pages:build` 生成语言目录中的 HTML。此步骤已接入 `npm start` 和 `npm run build`；生产构建之后仍由 `seo:prepare` 汇总 sitemap。旧页面按需求逐步迁移。
 
+生成的语言 HTML 不纳入版本库（见 `.gitignore`）。仓库只保存 `builders/`、`resource/pages/`、`static/` 等源码；`npm run build` 和 `npm start` 会先运行 prebuild 生成页面，再交给 Parcel 打包。不要直接编辑 `en/*.html` 等生成结果。
+
 每个新页面在 `resource/pages/<id>/` 下保存：
 
 - `page.json`：网址文件名、Builder 文件名、发布语言、共享图片/日期/产品资料。
@@ -139,15 +141,15 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 `templates/pages/document.cjs` 自动提供公共头尾组件、页面语言、canonical、双向 hreflang、社交分享标记和页面/文章结构化数据。内容模板不要重复输出文档头、公共头尾或 include；可通过 JS 模块复用内部渲染函数。复用已有页面模式和样式，文章标题区必须是 `div.article-header`。
 
-生成的 HTML 带来源注释，只修改源文件；Builder 和译文修改后重新运行构建命令，本地预览不会自动监听这些源文件并重新生成。生成器也兼容已有 `template` 配置指向 `templates/pages/*.cjs` 的函数模板；新页面优先使用 Builder 类。博客列表页由 `builders/BlogBuilder.js` 生成：已迁移文章的标题、摘要、封面、图片说明和发布日期直接读取 `resource/pages/*` 的语言 JSON；尚未迁移文章的卡片数据保存在 `resource/blog-legacy.json`；页面标题、导语和分类筛选标签在 `resource/pages/blog/`。旧的 `scripts/build-article-blog.js` 只为未迁移的旧博客页保留同步能力，生成的博客页会自动跳过。删去一个页面或语言时，需要明确移除对应的旧生成 HTML，生成器不会自动删除文件。
+生成的 HTML 不纳入版本库并带来源注释，只修改源文件；Builder 和译文修改后重新运行构建命令，本地预览不会自动监听这些源文件并重新生成。生成器也兼容已有 `template` 配置指向 `templates/pages/*.cjs` 的函数模板；新页面优先使用 Builder 类。博客列表页由 `builders/BlogBuilder.js` 生成：所有已迁移文章的标题、摘要、封面、图片说明和发布日期直接读取 `resource/pages/*` 的语言 JSON；`resource/blog-legacy.json` 只保留给尚未迁移的旧博客页；页面标题、导语和分类筛选标签在 `resource/pages/blog/`。删去一个页面或语言时，应同步清理本地遗留的生成文件；CI 从干净检出构建，不受影响。
 
 只生成 `locales` 指定的语言；新多语言页面通常列出全部七种语言，单语言需求只列对应语言。指定译文缺失时会在写入前失败，不发布伪装成其他语言的英文页。英文文案更新时同步检查译文；AI 翻译应先确认并保存，构建不调用在线翻译。
 
 验证：运行 `npm run pages:test`、`npm run pages:build`，针对实际新增页面执行 Parcel 构建，检查公共组件展开，再运行 `git diff --check`。生成器会拒绝覆盖不带当前来源注释的旧页面；迁移旧页面应先核对并保存旧内容，再明确替换为生成输出。
 
-文章 `building-blocks-premium`、`icy-world`、`mix-play`、`waffle-blocks-stem-toddler`、`rainbow-blocks-gift-checklist`、`thanksgiving-gift`、`kids-chair`、`levels`、`building-a-robot` 已全部迁入新框架，生成英语、西班牙语、日语、繁体中文、德语、葡萄牙语、法语共 63 个页面。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期、链接与章节配置；同目录七份语言 JSON 保存各语言正文和图片说明。其余八篇复用 `builders/ArticleBuilder.js` 的文章布局及 `static/css/article-guide.css`，彩虹华夫积木详解保留独立的图片画廊布局。
+全部 22 篇博客文章已迁入新框架，其中最后 9 篇保留原版式：`how-supuzz-designs-building-toys`、`thanksgiving-toys-to-kenya`、`halloween-toy-gifts-for-kids`、`dinosaur-building-blocks-ocean-inspired`、`coral-reef-building-toy-play-ideas`、`toddler-chairs-for-table`、`ocean-world-l2`、`kids-chair-gift`、`waffle-blocks-early-education`。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期和页面定义；同目录七份语言 JSON 保存各语言标题、描述和原有正文 HTML。标准文章复用 `builders/ArticleBuilder.js` 的布局；品牌故事、万圣节、恐龙、两栏玩法指南等使用各自的专用 Builder 和原 CSS，避免改变既有版式。
 
-运行 `npm run pages:build` 会生成所有已迁移页面并同步七种语言的博客卡片；`npm start` 和生产构建都会先执行。也可直接运行对应 Builder，仅生成该篇的七种语言页面（例如 `npm run building-blocks-premium:build`）；需要同步博客时再运行 `npm run pages:build`。缺少译文会使构建失败，不使用英文兜底。旧 HTML 已由生成文件替换，后续只改 Builder、共享资料与语言 JSON。
+运行 `npm run pages:build` 会生成所有已配置页面并同步七种语言的博客卡片；`npm start` 和生产构建都会先执行。也可直接运行对应 Builder，仅生成该篇的七种语言页面（例如 `npm run building-blocks-premium:build`）；需要同步博客时再运行 `npm run pages:build`。缺少译文会使构建失败，不使用英文兜底。生成 HTML 不再入库，后续只改 Builder、共享资料与语言 JSON，构建时重新生成。`builders/BlogBuilder.js` 和 `scripts/build-home-journal.js` 只读 `resource/pages`，因此 `pages:build` 可以在文章 HTML 尚不存在时运行；prebuild 仍然负责生成 `index.html`、sitemap 等后续产物。尚未迁移的 `en/future.html`、`zh-Hant/future.html` 和非英文 `article-creativity.html` 副本继续纳入版本库。
 
 冰雪世界文章保留圣诞送礼主题，感恩节文章保留品牌故事。`christmas:build` 现在直接调用 `IcyWorldBuilder`，不再维护另一套文章布局；仍负责保留 42 个节日旧网址跳转和英文首页资料。现有网址和原始发布日期保留。
 

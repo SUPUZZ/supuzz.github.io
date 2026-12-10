@@ -1,0 +1,30 @@
+{
+  "file": "article-waffle-blocks-early-education.html",
+  "builder": "WaffleEarlyEducationBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/waffle-blocks-early-education.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-06-17T00:00:00+00:00",
+    "dateModified": "2026-06-17T00:00:00+00:00",
+    "image": "/product-images/waffle-blocks-early-education.webp",
+    "imageWidth": 600,
+    "imageHeight": 450,
+    "preloadImage": {
+      "href": "/product-images/waffle-blocks-early-education.webp"
+    }
+  }
+}

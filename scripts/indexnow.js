@@ -29,13 +29,84 @@ function readKey() {
   return key;
 }
 
+function configuredPages() {
+  const source = path.join(root, 'resource', 'pages');
+  return fs.readdirSync(source, { withFileTypes: true })
+    .filter(entry => entry.isDirectory())
+    .map(entry => {
+      const file = path.join(source, entry.name, 'page.json');
+      if (!fs.existsSync(file)) return null;
+      return { id: entry.name, definition: JSON.parse(fs.readFileSync(file, 'utf8')) };
+    })
+    .filter(Boolean);
+}
+
+function addPageUrls(urls, definition) {
+  for (const directory of definition.locales || []) {
+    if (locales.has(directory)) urls.add(`https://${host}/${directory}/${definition.file}`);
+  }
+}
+
+function addLocaleUrls(urls, file) {
+  for (const directory of locales) urls.add(`https://${host}/${directory}/${file}`);
+}
+
+function productUrls() {
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'resource', 'products-en.json'), 'utf8'));
+  const urls = new Set();
+  for (const product of catalog) {
+    if (!product.slug) continue;
+    for (const directory of locales) urls.add(`https://${host}/${directory}/product-${product.slug}.html`);
+  }
+  return urls;
+}
+
 function changedUrls(before, after) {
   const output = execFileSync('git', ['diff', '--name-only', before, after], { cwd: root, encoding: 'utf8' });
-  return output.split('\n').filter(Boolean)
-    .filter(file => /^[a-z-]+\/[a-z0-9-]+\.html$/i.test(file))
-    .filter(file => locales.has(file.split('/')[0]))
-    .filter(file => fs.existsSync(path.join(root, file)))
-    .map(file => `https://${host}/${file}`);
+  const files = output.split('\n').filter(Boolean);
+  const pages = configuredPages();
+  const urls = new Set();
+  const homepageSources = new Set([
+    'builders/HomeBuilder.js', 'scripts/build-home-journal.js', 'scripts/build-root-homepage.js',
+    'resource/home-posts-en.json', 'resource/homepage-locales.json', 'templates/pages/home.cjs'
+  ]);
+  for (const file of files) {
+    if (file === 'resource/pages/blog/page.json') {
+      addLocaleUrls(urls, 'blog.html');
+      continue;
+    }
+    const pageMatch = file.match(/^resource\/pages\/([^/]+)\//);
+    if (pageMatch) {
+      const page = pages.find(item => item.id === pageMatch[1]);
+      if (page) addPageUrls(urls, page.definition);
+      continue;
+    }
+    if (file === 'builders/BlogBuilder.js') {
+      addLocaleUrls(urls, 'blog.html');
+      continue;
+    }
+    if (homepageSources.has(file)) {
+      addLocaleUrls(urls, 'index.html');
+      continue;
+    }
+    if (file === 'builders/ArticleBuilder.js' || file === 'builders/newsletter-cta.js') {
+      for (const page of pages) if (page.definition.type === 'article') addPageUrls(urls, page.definition);
+      continue;
+    }
+    if (file.startsWith('builders/')) {
+      const builder = file.slice('builders/'.length);
+      for (const page of pages) if (page.definition.builder === builder) addPageUrls(urls, page.definition);
+      continue;
+    }
+    if (file.startsWith('resource/product') || file === 'scripts/build-products.js') {
+      for (const url of productUrls()) urls.add(url);
+      continue;
+    }
+    if (/^[a-z-]+\/[a-z0-9-]+\.html$/i.test(file) && locales.has(file.split('/')[0]) && fs.existsSync(path.join(root, file))) {
+      urls.add(`https://${host}/${file}`);
+    }
+  }
+  return [...urls];
 }
 
 function sitemapUrls() {

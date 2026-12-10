@@ -24,3 +24,22 @@ Thumbs.db
 
 # Local agent/tool state
 /.workbuddy/
+
+# Generated localized pages. Sources live in resource/pages, builders and static/.
+# npm run build / npm start regenerate these before Parcel runs.
+/en/*.html
+!/en/future.html
+/es/*.html
+!/es/article-creativity.html
+/ja/*.html
+!/ja/article-creativity.html
+/zh-Hant/*.html
+!/zh-Hant/future.html
+!/zh-Hant/article-creativity.html
+/de/*.html
+!/de/article-creativity.html
+/pt/*.html
+!/pt/article-creativity.html
+/fr/*.html
+!/fr/article-creativity.html
+/index.html

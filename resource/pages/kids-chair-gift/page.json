@@ -1,0 +1,30 @@
+{
+  "file": "article-kids-chair-gift.html",
+  "builder": "KidsChairGiftBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/kids-chair-gift.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2025-12-05T00:00:00+00:00",
+    "dateModified": "2025-12-05T00:00:00+00:00",
+    "image": "/product-images/kids-chair-gift.webp",
+    "imageWidth": 1344,
+    "imageHeight": 768,
+    "preloadImage": {
+      "href": "/product-images/kids-chair-gift.webp"
+    }
+  }
+}
