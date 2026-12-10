@@ -4,7 +4,12 @@
   "type": "page",
   "locales": [
     "en",
-    "es"
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
   ],
   "styles": [
     "/css/article-guide.css",

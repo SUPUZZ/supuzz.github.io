@@ -160,7 +160,7 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 - 新文章必须加入 `resource/pages/blog/page.json` 的 `posts`，否则不会出现在博客列表和首页最新文章。
 
 
-运行 `npm run pages:build` 会生成所有已配置页面并同步七种语言的博客卡片；`npm start` 和生产构建都会先执行。也可直接运行对应 Builder，仅生成该篇的七种语言页面（例如 `npm run building-blocks-premium:build`）；需要同步博客时再运行 `npm run pages:build`。缺少译文会使构建失败，不使用英文兜底。生成 HTML 不再入库，后续只改 Builder、共享资料与语言 JSON，构建时重新生成。`builders/BlogBuilder.js` 和 `scripts/build-home-journal.js` 只读 `resource/pages`，因此 `pages:build` 可以在文章 HTML 尚不存在时运行；prebuild 仍然负责生成 `index.html`、sitemap 等后续产物。尚未迁移的 `en/future.html`、`zh-Hant/future.html` 和 `de/fr/ja/pt/zh-Hant` 的 `article-creativity.html` 旧副本继续纳入版本库；西班牙语 `es/article-creativity.html` 由 `FlowerGardenBuilder` 生成。
+运行 `npm run pages:build` 会生成所有已配置页面并同步七种语言的博客卡片；`npm start` 和生产构建都会先执行。也可直接运行对应 Builder，仅生成该篇的七种语言页面（例如 `npm run building-blocks-premium:build`）；需要同步博客时再运行 `npm run pages:build`。缺少译文会使构建失败，不使用英文兜底。生成 HTML 不再入库，后续只改 Builder、共享资料与语言 JSON，构建时重新生成。`builders/BlogBuilder.js` 和 `scripts/build-home-journal.js` 只读 `resource/pages`，因此 `pages:build` 可以在文章 HTML 尚不存在时运行；prebuild 仍然负责生成 `index.html`、sitemap 等后续产物。尚未迁移的 `en/future.html`、`zh-Hant/future.html` 继续纳入版本库；`article-creativity.html` 的七种语言现在全部由 `FlowerGardenBuilder` 生成，不再提交。
 
 冰雪世界文章保留圣诞送礼主题，感恩节文章保留品牌故事。`christmas:build` 现在直接调用 `IcyWorldBuilder`，不再维护另一套文章布局；仍负责保留 42 个节日旧网址跳转和英文首页资料。现有网址和原始发布日期保留。
 
