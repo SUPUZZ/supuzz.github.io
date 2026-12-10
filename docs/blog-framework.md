@@ -236,11 +236,12 @@ Builder 只补充页面特有的结构化数据：
 ## 构建与产物
 
 ```bash
-npm run pages:build     # 生成所有 Builder 页面（文章、博客列表、About、Contact 等）
-npm run homepage:build  # 首页骨架、产品页、评论、首页文章区、根 index
-npm run seo:prepare     # 规范化和 sitemap
-npm run build           # prebuild + Parcel + postbuild 检查
-npm run start           # 开发服务器（prestart 先生成页面）
+npm run pages:build       # 生成所有 Builder 页面（文章、博客列表、About、Contact 等）
+npm run homepage:build    # 首页骨架、产品页、评论、首页文章区、根 index
+npm run seo:prepare       # 规范化和 sitemap
+npm run build             # prebuild + Parcel + postbuild 检查
+npm run start             # 开发服务器（prestart 先生成页面）
+npm run clean:generated   # 删除本地生成的 HTML，只保留源码和 tracked 例外
 ```
 
 完整构建顺序由 `package.json` 的 `prebuild` 决定：
@@ -258,7 +259,7 @@ homepage:build
 
 - 各语言 HTML、根 `index.html` 已被 `.gitignore` 忽略，不提交。
 - 干净检出中没有这些 HTML；`npm run build` / `npm start` 先生成再打包。
-- 本地构建后文件会出现在工作区，但处于 ignored 状态；不要手动编辑。
+- 本地构建后文件会出现在工作区，但处于 ignored 状态；不要手动编辑。只想看源码时运行 `npm run clean:generated`，它会删除所有生成 HTML，保留 `en/future.html` 和 `zh-Hant/future.html`。
 - 例外：`en/future.html`、`zh-Hant/future.html` 仍是静态文件；`article-creativity.html` 的七种语言由 `FlowerGardenBuilder` 生成；`static/sitemap.xml` 和 `static/data/product-galleries-*.json` 仍是生成后提交的文件。
 
 ## 新增一篇博客文章

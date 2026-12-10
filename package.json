@@ -6,6 +6,7 @@
     "prestart": "npm run homepage:build && npm run pages:build",
     "start": "parcel *.html en/*.html es/*.html ja/*.html zh-Hant/*.html de/*.html pt/*.html fr/*.html",
     "pages:build": "node scripts/build-pages.js",
+    "clean:generated": "node scripts/clean-generated.js",
     "contact:build": "node builders/ContactBuilder.js",
     "about:build": "node builders/AboutBuilder.js",
     "puzzle:build": "node builders/PuzzleBuilder.js",

@@ -9,7 +9,7 @@
 - Contact 示例为 `builders/ContactBuilder.js`，运行 `npm run contact:build` 可生成七种语言的 `contact.html`；`npm run pages:build` 会统一调用已配置的 Builder。公共文档外壳放在 `templates/pages/document.cjs`。
 - 布局、交互、图片地址、产品标识等共用；需要本地化的文本使用命名字段，不能为每种语言复制整份模板或通过替换英文整句维护布局。历史文章为逐字保留原版式迁移时，可在 locale JSON 的 `body` 保存本地化正文；新文章不得采用这种方式。
 - 默认支持 en、es、ja、zh-Hant、de、pt、fr；以需求指定的语言为准，在页面定义中明确列出。构建仅生成有完整译文的指定语言，不静默回退为英文。
-- 生成的语言 HTML 不纳入版本库，由 `npm run build` / `npm start` 在编译前生成；只修改 Builder、共享资料和译文，不得直接修改生成结果。
+- 生成的语言 HTML 不纳入版本库，由 `npm run build` / `npm start` 在编译前生成；只修改 Builder、共享资料和译文，不得直接修改生成结果。需要清理本地生成物时运行 `npm run clean:generated`。
 - 英文内容变更时检查对应译文；翻译可由 AI 辅助，确认后保存在项目中，构建不调用在线翻译服务。
 - 新页面必须使用 Builder；旧页面按需求逐步迁移，新增工作不得继续扩展逐语言复制页面的维护方式。
 
