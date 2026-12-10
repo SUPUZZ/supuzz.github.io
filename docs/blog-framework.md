@@ -259,8 +259,8 @@ homepage:build
 
 - 各语言 HTML、根 `index.html` 已被 `.gitignore` 忽略，不提交。
 - 干净检出中没有这些 HTML；`npm run build` / `npm start` 先生成再打包。
-- 本地构建后文件会出现在工作区，但处于 ignored 状态；不要手动编辑。只想看源码时运行 `npm run clean:generated`，它会删除所有生成 HTML，保留 `en/future.html` 和 `zh-Hant/future.html`。
-- 例外：`en/future.html`、`zh-Hant/future.html` 仍是静态文件；`article-creativity.html` 的七种语言由 `FlowerGardenBuilder` 生成；`static/sitemap.xml` 和 `static/data/product-galleries-*.json` 仍是生成后提交的文件。
+- 本地构建后文件会出现在工作区，但处于 ignored 状态；不要手动编辑。只想看源码时运行 `npm run clean:generated`，它会删除所有生成 HTML。
+- 例外：`static/sitemap.xml` 和 `static/data/product-galleries-*.json` 仍是生成后提交的文件；`article-creativity.html` 的七种语言由 `FlowerGardenBuilder` 生成。
 
 ## 新增一篇博客文章
 

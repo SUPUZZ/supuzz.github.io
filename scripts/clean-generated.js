@@ -1,5 +1,5 @@
 // Remove generated locale HTML from the working tree so editors and AI tools
-// only see source files. Tracked files (legacy exceptions) are always kept.
+// only see source files. Tracked files are always kept.
 const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');

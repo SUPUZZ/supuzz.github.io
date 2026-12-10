@@ -28,11 +28,9 @@ Thumbs.db
 # Generated localized pages. Sources live in resource/pages, builders and static/.
 # npm run build / npm start regenerate these before Parcel runs.
 /en/*.html
-!/en/future.html
 /es/*.html
 /ja/*.html
 /zh-Hant/*.html
-!/zh-Hant/future.html
 /de/*.html
 /pt/*.html
 /fr/*.html
