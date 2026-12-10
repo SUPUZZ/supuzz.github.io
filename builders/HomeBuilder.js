@@ -44,7 +44,10 @@ class HomeBuilder {
         template({ locale, data, hero, worldLinks, alternates, canonical }).replace(/[ \t]+$/gm, '')
       ]);
     }
-    for (const [file, html] of outputs) fs.writeFileSync(file, html, 'utf8');
+    for (const [file, html] of outputs) {
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, html, 'utf8');
+    }
     console.log(`Generated ${outputs.length} localized homepages from the shared HomeBuilder template.`);
     return outputs.length;
   }

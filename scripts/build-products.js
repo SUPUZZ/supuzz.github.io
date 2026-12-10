@@ -275,7 +275,11 @@ function generateLocale(locale) {
   function alternates(filename) {
     return [...locales.map(item => `<link rel="alternate" hreflang="${item.directory}" href="${site}/${item.directory}/${filename}">`), `<link rel="alternate" hreflang="x-default" href="${site}/en/${filename}">`].join('\n    ');
   }
-  for (const product of availableCatalog) fs.writeFileSync(path.join(root, locale.directory, pageName(product)), localizeUi(productPage(product)).replace(/[ \t]+$/gm, ''));
+  for (const product of availableCatalog) {
+    const destination = path.join(root, locale.directory, pageName(product));
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.writeFileSync(destination, localizeUi(productPage(product)).replace(/[ \t]+$/gm, ''));
+  }
 
   const galleryData = {
     lang: locale.directory,
