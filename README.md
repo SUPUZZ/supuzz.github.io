@@ -53,7 +53,7 @@ npm run build
 
 新页面采用“一份 Builder 代码 + 共享资料 + 各语言文案”，由 `npm run pages:build` 生成语言目录中的 HTML。此步骤已接入 `npm start` 和 `npm run build`；生产构建之后仍由 `seo:prepare` 汇总 sitemap。旧页面按需求逐步迁移。
 
-生成的语言 HTML 不纳入版本库（见 `.gitignore`）。仓库只保存 `builders/`、`resource/pages/`、`static/` 等源码；`npm run build` 和 `npm start` 会先运行 prebuild 生成页面，再交给 Parcel 打包。不要直接编辑 `en/*.html` 等生成结果；需要让工作区只保留源码时运行 `npm run clean:generated`。
+生成的语言 HTML 不纳入版本库（见 `.gitignore`）。仓库只保存 `builders/`、`resource/pages/`、`static/` 等源码；语言目录用 `.gitkeep` 保留，`npm run build` 和 `npm start` 会先运行 prebuild 生成页面，再交给 Parcel 打包。不要直接编辑 `en/*.html` 等生成结果；需要让工作区只保留源码时运行 `npm run clean:generated`。
 
 每个新页面在 `resource/pages/<id>/` 下保存：
 
