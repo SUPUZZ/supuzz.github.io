@@ -30,7 +30,6 @@ Thumbs.db
 /en/*.html
 !/en/future.html
 /es/*.html
-!/es/article-creativity.html
 /ja/*.html
 !/ja/article-creativity.html
 /zh-Hant/*.html

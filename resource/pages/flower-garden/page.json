@@ -3,7 +3,8 @@
   "builder": "FlowerGardenBuilder.js",
   "type": "page",
   "locales": [
-    "en"
+    "en",
+    "es"
   ],
   "styles": [
     "/css/article-guide.css",

@@ -1,8 +1,7 @@
 const path = require('node:path');
 
-// Flower-garden landing page. One shared layout; English copy lives in
-// resource/pages/flower-garden/en.json. The page is intentionally published in
-// English only because it targets English search terms.
+// Flower-garden landing page. One shared layout; localized copy lives in
+// resource/pages/flower-garden/<locale>.json.
 class FlowerGardenBuilder {
   constructor({ rootDir = path.resolve(__dirname, '..') } = {}) {
     this.rootDir = rootDir;
@@ -52,7 +51,7 @@ class FlowerGardenBuilder {
 
     return `
 <main class="container article-guide flower-garden-page">
-    <div class="breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Flower garden building toy</span></div>
+    <div class="breadcrumb"><a href="index.html">${text('homeLabel')}</a> / <span aria-current="page">${text('breadcrumbLabel')}</span></div>
     <article class="article-container">
         <div class="article-header">
             <span class="tag">${text('tag')}</span>
@@ -79,7 +78,7 @@ class FlowerGardenBuilder {
                     ${related}
                 </ul>
             </aside>
-            <p class="back-link"><a href="blog.html">More building toy guides</a></p>
+            <p class="back-link"><a href="blog.html">${text('backLabel')}</a></p>
         </div>
     </article>
 </main>`.replace(/[ \t]+$/gm, '');
@@ -101,7 +100,7 @@ class FlowerGardenBuilder {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://supuzz.com/en/index.html' },
+          { '@type': 'ListItem', position: 1, name: content.homeLabel, item: new URL('index.html', url).href },
           { '@type': 'ListItem', position: 2, name: content.title, item: url }
         ]
       },
