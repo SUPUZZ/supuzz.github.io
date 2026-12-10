@@ -15,6 +15,7 @@
 
 ## 共享结构与验证
 
+- 博客文章的文件结构、SEO 分工、图片规则和新增/修改步骤见 `docs/blog-framework.md`；改博客前先读该文档。
 - 沿用现有全站样式、组件和页面模式。普通页面通过共享文档模板引入 `components/header.html` 和 `components/footer.html`，不复制或自行修改公共头尾。
 - 文章标题区使用 `<div class="article-header">`，不得使用嵌套的 `<header>`。
 - 保留各语言独立网址、正确的 canonical、hreflang、页面语言和结构化数据。最终 sitemap 由现有 `seo:prepare` 生成。

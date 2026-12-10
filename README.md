@@ -149,6 +149,17 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 全部 22 篇博客文章已迁入新框架，其中最后 9 篇保留原版式：`how-supuzz-designs-building-toys`、`thanksgiving-toys-to-kenya`、`halloween-toy-gifts-for-kids`、`dinosaur-building-blocks-ocean-inspired`、`coral-reef-building-toy-play-ideas`、`toddler-chairs-for-table`、`ocean-world-l2`、`kids-chair-gift`、`waffle-blocks-early-education`。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期和页面定义；同目录七份语言 JSON 保存各语言标题、描述和原有正文 HTML。标准文章复用 `builders/ArticleBuilder.js` 的布局；品牌故事、万圣节、恐龙、两栏玩法指南等使用各自的专用 Builder 和原 CSS，避免改变既有版式。
 
+### 博客文章框架
+
+博客文章、博客列表、首页最新文章的完整文件结构、SEO 分工、图片规则和新增/修改步骤，见 [docs/blog-framework.md](docs/blog-framework.md)。
+
+- 每篇文章一个 `resource/pages/<id>/` + 一个 Builder；标准文章继承 `ArticleBuilder`，9 篇旧文用专用 Builder 逐字保留原版式。
+- `page.json` 的 `file`/`locales` 决定输出路径；Builder 的 `build()` 只指定页面 ID。
+- 博客列表和首页最新文章只读 `resource/pages`，不依赖已生成的文章 HTML。
+- 生成文章 HTML 不纳入 git；`npm run build` / `npm start` 先在 prebuild 生成，再交给 Parcel。
+- 新文章必须加入 `resource/pages/blog/page.json` 的 `posts`，否则不会出现在博客列表和首页最新文章。
+
+
 运行 `npm run pages:build` 会生成所有已配置页面并同步七种语言的博客卡片；`npm start` 和生产构建都会先执行。也可直接运行对应 Builder，仅生成该篇的七种语言页面（例如 `npm run building-blocks-premium:build`）；需要同步博客时再运行 `npm run pages:build`。缺少译文会使构建失败，不使用英文兜底。生成 HTML 不再入库，后续只改 Builder、共享资料与语言 JSON，构建时重新生成。`builders/BlogBuilder.js` 和 `scripts/build-home-journal.js` 只读 `resource/pages`，因此 `pages:build` 可以在文章 HTML 尚不存在时运行；prebuild 仍然负责生成 `index.html`、sitemap 等后续产物。尚未迁移的 `en/future.html`、`zh-Hant/future.html` 和 `de/fr/ja/pt/zh-Hant` 的 `article-creativity.html` 旧副本继续纳入版本库；西班牙语 `es/article-creativity.html` 由 `FlowerGardenBuilder` 生成。
 
 冰雪世界文章保留圣诞送礼主题，感恩节文章保留品牌故事。`christmas:build` 现在直接调用 `IcyWorldBuilder`，不再维护另一套文章布局；仍负责保留 42 个节日旧网址跳转和英文首页资料。现有网址和原始发布日期保留。
