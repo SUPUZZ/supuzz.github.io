@@ -133,7 +133,7 @@ if (require.main === module) new OceanPlayBuilder().build();
 
 Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 `builders/PuzzleBuilder.js` 生成，`resource/pages/puzzle/` 保存七种语言的文案、产品链接和游戏集合说明；运行 `npm run puzzle:build` 仅重新生成这七个页面。游戏本身在 `static/js/puzzle-game.js`，样式在 `static/css/puzzle.css`，沿用品牌浅色、黄色主按钮和 Outfit 字体。
 
-拼图图片集合由后台 `https://api.supuzz.cn/admin/puzzle` 管理（见 `feedback-server/API.md`）：管理员可创建集合、上传图片或填写站内路径/图片地址、调整顺序和 alt 文本。前台通过 `GET /api/puzzle/collections` 读取启用内容；接口不可用或集合为空时，页面自动回退到内置的四组产品图，保证游戏始终可玩。页面包含 How to play、产品主题集合、FAQ 以及 `VideoGame`、`FAQPage`、`BreadcrumbList` 结构化数据，标题与正文覆盖 snow garden stacking toy、sea creatures toys for kids、winter garden stacking set toy、coral reef toys 等关键词；sitemap 由 `seo:prepare` 自动加入七种语言地址。
+拼图图片集合由后台 `https://api.supuzz.cn/admin/puzzle` 管理（见 `server/API.md`，仓库 `feedback-server`）：管理员可创建集合、上传图片或填写站内路径/图片地址、调整顺序和 alt 文本。前台通过 `GET /api/puzzle/collections` 读取启用内容；接口不可用或集合为空时，页面自动回退到内置的四组产品图，保证游戏始终可玩。页面包含 How to play、产品主题集合、FAQ 以及 `VideoGame`、`FAQPage`、`BreadcrumbList` 结构化数据，标题与正文覆盖 snow garden stacking toy、sea creatures toys for kids、winter garden stacking set toy、coral reef toys 等关键词；sitemap 由 `seo:prepare` 自动加入七种语言地址。
 
 普通页面可设置 `schemaType: "ContactPage"` 或 `"AboutPage"`（默认 `WebPage`），译文可通过 `documentTitle` 保留完整的搜索标题。Builder 可提供 `structuredData(context)` 方法，返回附加结构化数据对象数组；例如联系页面的 Organization 和联系邮箱。页面运行时需要的提示也须从译文生成，嵌入 JSON 时将 `<` 转为 `\\u003c`，由共用 JS 读取，避免七份重复交互代码。
 
