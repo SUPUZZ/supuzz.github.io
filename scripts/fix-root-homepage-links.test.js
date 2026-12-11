@@ -13,6 +13,7 @@ test('published root homepage resolves every internal link without a base tag', 
     '<a href="product-coral-reef-l3.html">Reef</a>',
     '<a href="https://www.amazon.com/stores/Supuzz">Amazon</a>',
     '<img src="/product-images/reef.webp">',
+    '<script>var targetPath = "/en/blog.html"; window.location.href = targetPath;</script>',
     '</body></html>'
   ].join('\n');
 
@@ -24,6 +25,8 @@ test('published root homepage resolves every internal link without a base tag', 
   assert.match(output, /href="https:\/\/www\.amazon\.com\/stores\/Supuzz"/);
   assert.match(output, /src="\/product-images\/reef\.webp"/);
   assert.match(output, /rel="canonical" href="https:\/\/supuzz\.com\/en\/index\.html"/);
+  assert.match(output, /window\.location\.href = targetPath;/);
+  assert.doesNotMatch(output, /\/en\/targetPath/);
 });
 
 test('rewrite also handles Parcel-minified unquoted attributes', () => {
