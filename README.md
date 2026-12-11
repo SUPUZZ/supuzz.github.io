@@ -194,7 +194,7 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 GitHub Pages 部署使用零秒 `meta refresh` 和指向新地址的 canonical；[Google 将零秒跳转识别为永久迁移](https://developers.google.com/search/docs/crawling-indexing/301-redirects#metarefresh)。保留可点击的新地址作为浏览器备用入口，不添加 `noindex`。Sitemap 只收录语言目录中的正式页面，不收录旧跳转网址。
 
-根首页 `/`、`/index.html` 直接展示完整英文首页，不再显示跳转提示或根据浏览器语言跳走。`scripts/build-root-homepage.js` 从 `en/index.html` 生成根入口，开发和生产构建自动执行；更新英文首页后可运行 `npm run homepage:root` 单独同步。生成的根文件保留公共头尾 include，使用 `<base href="/en/">` 确保导航、商品、文章、样式和模块引用与英文目录一致。canonical 保留 `https://supuzz.com/en/index.html`，统一同内容入口的搜索信号。
+根首页 `/`、`/index.html` 直接展示完整英文首页，不再显示跳转提示或根据浏览器语言跳走。`scripts/build-root-homepage.js` 从 `en/index.html` 生成根入口，开发和生产构建自动执行；更新英文首页后可运行 `npm run homepage:root` 单独同步。生成的根文件保留公共头尾 include；源文件用 `<base href="/en/">` 供本地预览复用英文目录资源，生产构建由 `scripts/fix-root-homepage-links.js` 在 `postbuild` 中把导航、商品、文章等内链改写成 `/en/...` 绝对路径并移除 base，避免爬虫按根路径解析相对链接导致 404。canonical 保留 `https://supuzz.com/en/index.html`，统一同内容入口的搜索信号。
 
 首页由 `builders/HomeBuilder.js`、`templates/pages/home.cjs` 和 `resource/home/<locale>.json` 生成，英雄区文案在 `resource/homepage-locales.json`。`npm run home:base` 只写首页骨架；`npm run homepage:build` 会继续运行商品集合、评论、首页文章卡片和根入口脚本，生成完整首页。商品、评论和文章区仍由各自的数据脚本填充，避免在首页模板里复制这些内容。
 
