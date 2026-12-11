@@ -2,7 +2,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const SITE = 'https://supuzz.com/';
-const ATTRIBUTE = /\b(href|src|srcset|poster|action)\s*=\s*(["'])([\s\S]*?)\2/gi;
+const ATTRIBUTE = /\b(href|src|srcset|poster|action)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
+
+function attributeValue(match) {
+  return match[2] ?? match[3] ?? match[4] ?? '';
+}
 
 function isExternal(value) {
   return /^(?:[a-z][a-z\d+.-]*:|\/\/|\/|#)/i.test(value) || value === '';
@@ -25,7 +29,8 @@ function rewrite(html) {
 
   const fixed = html
     .replace(/[ \t]*<base\b[^>]*>\r?\n?/gi, '')
-    .replace(ATTRIBUTE, (match, attribute, quote, value) => {
+    .replace(ATTRIBUTE, (match, attribute, doubleQuoted, singleQuoted, unquoted) => {
+      const value = doubleQuoted ?? singleQuoted ?? unquoted ?? '';
       const rewritten = attribute.toLowerCase() === 'srcset'
         ? value.split(',').map((entry) => {
           const parts = entry.trim().split(/\s+/);
@@ -33,16 +38,16 @@ function rewrite(html) {
           return parts.join(' ');
         }).join(', ')
         : rewriteUrl(value);
-      return `${attribute}=${quote}${rewritten}${quote}`;
+      return `${attribute}="${rewritten}"`;
     });
 
   const leftover = [...fixed.matchAll(ATTRIBUTE)]
-    .filter(([, attribute, , value]) => attribute.toLowerCase() !== 'srcset' && !isExternal(value))
-    .map(([, , , value]) => value);
+    .filter((match) => match[1].toLowerCase() !== 'srcset' && !isExternal(attributeValue(match)))
+    .map((match) => attributeValue(match));
   if (leftover.length) {
     throw new Error(`Unresolved relative URLs in the root homepage: ${leftover.join(', ')}`);
   }
-  if (!/rel="canonical" href="https:\/\/supuzz\.com\/en\/index\.html"/.test(fixed)) {
+  if (!/rel=["']?canonical["']?\s+href=["']?https:\/\/supuzz\.com\/en\/index\.html/.test(fixed)) {
     throw new Error('Root homepage canonical changed unexpectedly');
   }
   return fixed;
