@@ -1,0 +1,92 @@
+{
+  "file": "article-open-ended-toys-without-characters.html",
+  "builder": "OpenEndedToysBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/article-guide.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-12-16T10:00:00+08:00",
+    "dateModified": "2026-12-16T10:00:00+08:00",
+    "image": "/product-images/journal/article-open-ended-toys-cover.webp",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "preloadImage": {
+      "href": "/product-images/journal/article-open-ended-toys-cover.webp"
+    },
+    "summary": true,
+    "sections": [
+      {
+        "key": "what"
+      },
+      {
+        "key": "why"
+      },
+      {
+        "key": "worlds",
+        "image": {
+          "src": "/product-images/ocean-world-l2-amazon.webp",
+          "width": 1200,
+          "height": 675
+        }
+      },
+      {
+        "key": "play",
+        "list": true,
+        "ordered": false
+      },
+      {
+        "key": "choose",
+        "list": true,
+        "ordered": false
+      },
+      {
+        "key": "l2",
+        "links": [
+          {
+            "key": "oceanGuide",
+            "href": "article-ocean-world-l2.html"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "key": "ocean",
+        "href": "article-ocean-world-l2.html"
+      },
+      {
+        "key": "flower",
+        "href": "article-creativity.html"
+      },
+      {
+        "key": "mix",
+        "href": "article-mix-play.html"
+      },
+      {
+        "key": "coralPlay",
+        "href": "coral-reef-building-toy-play-ideas.html"
+      },
+      {
+        "key": "levels",
+        "href": "article-levels.html"
+      },
+      {
+        "key": "shop",
+        "href": "index.html#products"
+      }
+    ]
+  }
+}

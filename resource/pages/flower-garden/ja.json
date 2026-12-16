@@ -139,6 +139,10 @@
     "title": "こちらもご覧ください",
     "links": [
       {
+        "label": "キャラクターなしのオープンエンド玩具",
+        "href": "article-open-ended-toys-without-characters.html"
+      },
+      {
         "label": "雪の庭の積み木：Icy Worldの冬セット",
         "href": "article-icy-world.html"
       },
