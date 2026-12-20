@@ -1,6 +1,6 @@
 {
   "source": "Amazon.com",
-  "checkedAt": "2026-11-10",
+  "checkedAt": "2026-12-20",
   "bestRating": 5,
   "worstRating": 1,
   "products": {
@@ -20,55 +20,55 @@
       "asin": "B0H6C64K2K",
       "url": "https://www.amazon.com/dp/B0H6C64K2K",
       "ratingValue": 5.0,
-      "ratingCount": 5
+      "ratingCount": 6
     },
     "dinosaur-l3": {
       "asin": "B0H6C5SCCL",
       "url": "https://www.amazon.com/dp/B0H6C5SCCL",
       "ratingValue": 5.0,
-      "ratingCount": 2
+      "ratingCount": 4
     },
     "ocean-l1": {
       "asin": "B0F5PNRWJ1",
       "url": "https://www.amazon.com/dp/B0F5PNRWJ1",
-      "ratingValue": 4.3,
-      "ratingCount": 53
+      "ratingValue": 4.5,
+      "ratingCount": 62
     },
     "ocean-l2": {
       "asin": "B0FHK6BW37",
       "url": "https://www.amazon.com/dp/B0FHK6BW37",
-      "ratingValue": 4.3,
-      "ratingCount": 53
+      "ratingValue": 4.5,
+      "ratingCount": 62
     },
     "ocean-l3": {
       "asin": "B0FHK6RHT9",
       "url": "https://www.amazon.com/dp/B0FHK6RHT9",
-      "ratingValue": 4.3,
-      "ratingCount": 53
+      "ratingValue": 4.5,
+      "ratingCount": 62
     },
     "ice-l1": {
       "asin": "B0F5PPQ2T3",
       "url": "https://www.amazon.com/dp/B0F5PPQ2T3",
-      "ratingValue": 4.3,
-      "ratingCount": 53
+      "ratingValue": 4.5,
+      "ratingCount": 62
     },
     "ice-l2": {
       "asin": "B0FHK5NP9T",
       "url": "https://www.amazon.com/dp/B0FHK5NP9T",
-      "ratingValue": 4.3,
-      "ratingCount": 53
+      "ratingValue": 4.5,
+      "ratingCount": 62
     },
     "ice-l3": {
       "asin": "B0FHK8V6ZZ",
       "url": "https://www.amazon.com/dp/B0FHK8V6ZZ",
-      "ratingValue": 4.3,
-      "ratingCount": 53
+      "ratingValue": 4.5,
+      "ratingCount": 62
     },
     "kids-chair-pink": {
       "asin": "B0CT9R3PRQ",
       "url": "https://www.amazon.com/dp/B0CT9R3PRQ",
       "ratingValue": 4.4,
-      "ratingCount": 22
+      "ratingCount": 23
     }
   }
 }
