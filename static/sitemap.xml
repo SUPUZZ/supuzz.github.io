@@ -69,7 +69,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/en/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/en/contact.html</loc>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/es/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/es/contact.html</loc>
@@ -192,7 +192,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/ja/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/ja/contact.html</loc>
@@ -257,7 +257,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/zh-Hant/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/zh-Hant/contact.html</loc>
@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/de/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/de/contact.html</loc>
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/pt/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/pt/contact.html</loc>
@@ -452,7 +452,7 @@
   </url>
   <url>
     <loc>https://supuzz.com/fr/blog.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://supuzz.com/fr/contact.html</loc>
@@ -1131,5 +1131,33 @@
   <url>
     <loc>https://supuzz.com/fr/article-open-ended-toys-without-characters.html</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/en/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/es/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/ja/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/zh-Hant/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/de/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/pt/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://supuzz.com/fr/article-toy-gun-with-blocks.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,123 @@
+{
+  "file": "article-toy-gun-with-blocks.html",
+  "builder": "ToyGunWithBlocksBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/article-guide.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-12-26T10:00:00+08:00",
+    "dateModified": "2026-12-26T10:00:00+08:00",
+    "image": "/product-images/journal/article-toy-gun-cover.webp",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "preloadImage": {
+      "href": "/product-images/journal/article-toy-gun-cover.webp"
+    },
+    "summary": true,
+    "sections": [
+      {
+        "key": "what"
+      },
+      {
+        "key": "pieces",
+        "list": true,
+        "image": {
+          "src": "/product-images/journal/article-toy-gun-parts.webp",
+          "width": 1600,
+          "height": 1200
+        }
+      },
+      {
+        "key": "build",
+        "list": true,
+        "ordered": true,
+        "image": {
+          "src": "/product-images/journal/article-toy-gun-build.webp",
+          "width": 1600,
+          "height": 1200
+        }
+      },
+      {
+        "key": "balance",
+        "table": true,
+        "image": {
+          "src": "/product-images/journal/article-toy-gun-balance.webp",
+          "width": 1600,
+          "height": 1200
+        }
+      },
+      {
+        "key": "play",
+        "list": true
+      },
+      {
+        "key": "learn",
+        "list": true
+      },
+      {
+        "key": "choose",
+        "links": [
+          {
+            "key": "l3",
+            "href": "product-waffle-building-blocks-128.html"
+          },
+          {
+            "key": "l2",
+            "href": "product-waffle-building-blocks-80.html"
+          },
+          {
+            "key": "giftChecklist",
+            "href": "article-rainbow-blocks-gift-checklist.html"
+          }
+        ],
+        "image": {
+          "src": "/product-images/journal/article-toy-gun-play.webp",
+          "width": 1600,
+          "height": 1200
+        }
+      },
+      {
+        "key": "rules"
+      }
+    ],
+    "related": [
+      {
+        "key": "robot",
+        "href": "article-building-a-robot.html"
+      },
+      {
+        "key": "openEnded",
+        "href": "article-open-ended-toys-without-characters.html"
+      },
+      {
+        "key": "giftChecklist",
+        "href": "article-rainbow-blocks-gift-checklist.html"
+      },
+      {
+        "key": "stem",
+        "href": "article-waffle-blocks-stem-toddler.html"
+      },
+      {
+        "key": "levels",
+        "href": "article-levels.html"
+      },
+      {
+        "key": "l3",
+        "href": "product-waffle-building-blocks-128.html"
+      }
+    ]
+  }
+}

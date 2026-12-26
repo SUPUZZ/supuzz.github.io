@@ -54,6 +54,10 @@
     ],
     "related": [
       {
+        "key": "toyGun",
+        "href": "article-toy-gun-with-blocks.html"
+      },
+      {
         "key": "overview",
         "href": "article-building-blocks-premium.html"
       },

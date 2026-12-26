@@ -103,6 +103,7 @@ function generateLocale(locale) {
     const guides = {
       blocks: [
         ['article-building-a-robot.html', 'Building a robot with blocks: a step-by-step guide'],
+        ['article-toy-gun-with-blocks.html', 'Build a toy gun with blocks: an eight-step pretend-play guide'],
         ['article-waffle-blocks-stem-toddler.html', 'Waffle blocks for toddlers: first builds and choosing a set'],
         ['article-waffle-blocks-early-education.html', 'Waffle blocks for shared play and early education']
       ],
