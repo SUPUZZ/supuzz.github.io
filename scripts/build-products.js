@@ -58,7 +58,7 @@ function generateLocale(locale) {
     })
     : images.filter((image) => image.key === product.key).map((image, index) => ({ ...image, alt: product.imageAlts[index] }));
   const photoFor = (product, suffix) => productImages(product).find((image) => image.file.endsWith(`-${suffix}.webp`));
-  const amazonUrl = (product) => product.storeOnly ? links.storefrontUrl : (product.amazonUrl || links.products[product.key].url);
+  const amazonUrl = (product) => product.storeOnly ? links.storefrontUrl : (links.products[product.key]?.url || product.amazonUrl);
   const amazonLabel = (product) => product.storeOnly ? 'Visit Amazon Store' : 'Shop on Amazon';
 
   function img(image, alt, { main = false, card = false } = {}) {

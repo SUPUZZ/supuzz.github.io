@@ -13,8 +13,9 @@
     "dinosaur-l1": { "asin": "B0H6C6XGJ9", "url": "https://www.amazon.com/dp/B0H6C6XGJ9?maas=maas_adg_F157FD482EDBE3D7CFF46A7676C4AA5E_afap_abs&ref_=aa_maas&tag=maas" },
     "dinosaur-l2": { "asin": "B0H6C64K2K", "url": "https://www.amazon.com/dp/B0H6C64K2K?maas=maas_adg_77F5AD9FFADB9A29E2977FBDD9DFB1CD_afap_abs&ref_=aa_maas&tag=maas" },
     "dinosaur-l3": { "asin": "B0H6C5SCCL", "url": "https://www.amazon.com/dp/B0H6C5SCCL?maas=maas_adg_CA1FA59F12EA33763BF626F25A6FACEB_afap_abs&ref_=aa_maas&tag=maas" },
-    "kids-table-chairs": { "asin": "B0FLPJ2DMP", "url": "https://www.amazon.com/dp/B0FLPJ2DMP?th=1" },
-    "rotating-forest": { "asin": "B0F5PPWYML", "url": "https://www.amazon.com/dp/B0F5PPWYML?th=1" }
+    "kids-chair-pink": { "asin": "B0CT9R3PRQ", "url": "https://www.amazon.com/dp/B0CT9R3PRQ?maas=maas_adg_6E08DEB93CED55464C04979D074D4DE6_afap_abs&ref_=aa_maas&tag=maas" },
+    "kids-table-chairs": { "asin": "B0FLPJ2DMP", "url": "https://www.amazon.com/dp/B0FLPJ2DMP?maas=maas_adg_A0511B4A3B67306815F1AFB49F3354D6_afap_abs&ref_=aa_maas&tag=maas" },
+    "rotating-forest": { "asin": "B0F5PPWYML", "url": "https://www.amazon.com/dp/B0F5PPWYML?maas=maas_adg_047EA1E490CAC3BB24F9B6806AA9A003_afap_abs&ref_=aa_maas&tag=maas" }
   },
   "homeCardMappings": [
     { "imageToken": "rainbow-building-blocks-robot-hero.png", "product": "soft-blocks-l3" },

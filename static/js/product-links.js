@@ -41,6 +41,10 @@ async function applyProductLinks() {
       const product = config.products[productKey];
       if (image && product) updateCardLink(image.closest('.product-card'), product, label);
     });
+
+    document.querySelectorAll('[data-storefront-link]').forEach((link) => {
+      if (config.storefrontUrl) link.href = config.storefrontUrl;
+    });
   } catch (error) {
     console.warn('Amazon product links were not updated:', error.message);
   }

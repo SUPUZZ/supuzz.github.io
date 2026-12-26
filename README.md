@@ -173,6 +173,12 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 更新报价后运行 `npm run products:build` 和 `npm run products:check`，再构建发布。检查会扫描全站 HTML 中的产品标记，防止缺少 `offers`、`review` 和 `aggregateRating` 的问题再次出现。发布后可在 Google 富媒体搜索结果测试中检查 URL，再在 Search Console 中点击“验证修复”；报告需等待 Google 重新抓取后更新。
 
+## Amazon 引流链接
+
+所有可点击的 Amazon 购买链接和商店链接统一维护在 `static/data/product-links.json`。`products.<key>.url` 与 `storefrontUrl` 保存最终引流地址，必须带 `maas=...&ref_=aa_maas&tag=maas` 参数；需要换链接时只改这个文件，然后重新构建，不要在各页面里分散修改。
+
+`npm start` 和 `npm run build` 会自动执行 `npm run amazon:track`，把生成页面中的 Amazon 产品/商店链接统一替换为该文件中的地址。商品详情页的“ratings on Amazon”评分链接和评论原文链接保持裸链接，它们不是购买引流链接。如果页面中出现尚未收录到该文件的 Amazon `/dp/` 引流链接，构建会报错并列出需要补充的 ASIN。
+
 ## 发布后的搜索引擎收录
 
 新文章上线后**不需要**在 Google Search Console 里逐篇添加网址。一次性把 `https://supuzz.com/sitemap.xml` 提交到 GSC（域名资源提交一次即可），之后每次 push 自动完成：
