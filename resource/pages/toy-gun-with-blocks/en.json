@@ -123,7 +123,11 @@
         "Camera crew: the round piece is a lens. Take imaginary photos of a block-built garden or a toy parade.",
         "Block target range: build targets from blocks and “scan” them. Aim only at the targets, never at people or pets.",
         "Swap the story: ask what the blaster does, who uses it and what happens when it runs out of power."
-      ]
+      ],
+      "image": {
+        "alt": "Two children act out a pretend story with colorful block toy guns in a home hallway, staged for the camera",
+        "caption": "A staged story scene for the camera. Before play, agree on the rule: aim at imaginary targets, not at each other."
+      }
     },
     "learn": {
       "title": "What children practice while building",

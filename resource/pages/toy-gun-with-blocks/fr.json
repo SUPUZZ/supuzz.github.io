@@ -123,7 +123,11 @@
         "Équipe de tournage : la pièce ronde est un objectif. Prenez des photos imaginaires d’un jardin en briques ou d’un défilé de jouets.",
         "Parcours de cibles en briques : construisez des cibles avec des briques et « scannez-les ». Visez uniquement les cibles, jamais des personnes ni des animaux.",
         "Changez l’histoire : demandez ce que fait le blaster, qui l’utilise et ce qui se passe quand il n’a plus d’énergie."
-      ]
+      ],
+      "image": {
+        "alt": "Deux enfants jouent une histoire imaginaire avec des pistolets jouets en briques colorées dans un couloir de maison ; scène mise en scène pour la caméra",
+        "caption": "Une scène d’histoire mise en scène pour la caméra. Avant de jouer, convenez de la règle : viser des cibles imaginaires, pas l’un l’autre."
+      }
     },
     "learn": {
       "title": "Ce que les enfants exercent en construisant",

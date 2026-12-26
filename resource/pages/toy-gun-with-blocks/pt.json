@@ -123,7 +123,11 @@
         "Equipe de câmera: a peça redonda é uma lente. Tire fotos imaginárias de um jardim de blocos ou de um desfile de brinquedos.",
         "Circuito de alvos com blocos: monte alvos com blocos e “escaneie” esses alvos. Mire apenas neles, nunca em pessoas ou animais.",
         "Troque a história: pergunte o que o blaster faz, quem o usa e o que acontece quando a energia acaba."
-      ]
+      ],
+      "image": {
+        "alt": "Duas crianças encenam uma história com pistolas de brinquedo coloridas feitas de blocos no corredor de uma casa; cena montada para a câmera",
+        "caption": "Uma cena de história montada para a câmera. Antes de brincar, combine a regra: mire em alvos imaginários, não um no outro."
+      }
     },
     "learn": {
       "title": "O que as crianças praticam ao montar",

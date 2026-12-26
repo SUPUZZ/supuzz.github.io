@@ -61,7 +61,12 @@
       },
       {
         "key": "play",
-        "list": true
+        "list": true,
+        "image": {
+          "src": "/product-images/journal/article-toy-gun-scene.webp",
+          "width": 1600,
+          "height": 900
+        }
       },
       {
         "key": "learn",

@@ -123,7 +123,11 @@
         "Equipo de cámara: la pieza redonda es una lente. Haz fotos imaginarias de un jardín de bloques o de un desfile de juguetes.",
         "Circuito de objetivos con bloques: construye objetivos con bloques y “escanea” esos objetivos. Apunta solo a ellos, nunca a personas ni animales.",
         "Cambia la historia: pregunta qué hace el bláster, quién lo usa y qué ocurre cuando se queda sin energía."
-      ]
+      ],
+      "image": {
+        "alt": "Dos niños representan una historia imaginaria con pistolas de bloques de colores en el pasillo de una casa; es una escena preparada para la cámara",
+        "caption": "Escena de una historia preparada para la cámara. Antes de jugar, hay que acordar la norma: apuntar a objetivos imaginarios, no a los demás."
+      }
     },
     "learn": {
       "title": "Qué practican los niños mientras construyen",

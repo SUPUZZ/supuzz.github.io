@@ -123,7 +123,11 @@
         "Kamerateam: Das runde Teil ist eine Linse. Machen Sie Fantasiefotos von einem Garten aus Bausteinen oder einer Spielzeugparade.",
         "Zielparcours aus Bausteinen: Ziele aus Bausteinen bauen und „scannen“. Nur auf die Ziele zielen, nie auf Menschen oder Tiere.",
         "Geschichte tauschen: Fragen Sie, was der Blaster tut, wer ihn benutzt und was passiert, wenn die Energie ausgeht."
-      ]
+      ],
+      "image": {
+        "alt": "Zwei Kinder spielen im Flur eines Hauses eine Fantasiegeschichte mit bunten Spielzeugpistolen aus Bausteinen; eine für die Kamera gestellte Szene",
+        "caption": "Eine für die Kamera gestellte Szene. Vor dem Spielen die Regel vereinbaren: auf Fantasieziele zielen, nicht aufeinander."
+      }
     },
     "learn": {
       "title": "Was Kinder beim Bauen üben",
