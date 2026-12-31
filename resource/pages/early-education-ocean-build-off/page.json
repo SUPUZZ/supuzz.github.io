@@ -1,0 +1,138 @@
+{
+  "file": "article-early-education-ocean-build-off.html",
+  "builder": "EarlyEducationOceanBuildOffBuilder.js",
+  "type": "article",
+  "locales": [
+    "en",
+    "es",
+    "ja",
+    "zh-Hant",
+    "de",
+    "pt",
+    "fr"
+  ],
+  "styles": [
+    "/css/article-guide.css"
+  ],
+  "scripts": [
+    "/js/article-pageview.js"
+  ],
+  "shared": {
+    "datePublished": "2026-12-31T20:30:00+08:00",
+    "dateModified": "2026-12-31T20:30:00+08:00",
+    "image": "/product-images/journal/article-early-education-cover.webp",
+    "imageWidth": 1344,
+    "imageHeight": 756,
+    "preloadImage": {
+      "href": "/product-images/journal/article-early-education-cover.webp"
+    },
+    "summary": true,
+    "sections": [
+      {
+        "key": "why"
+      },
+      {
+        "key": "ocean",
+        "list": true,
+        "ordered": true,
+        "image": {
+          "src": "/product-images/journal/article-early-education-beach.webp",
+          "width": 1400,
+          "height": 1050
+        }
+      },
+      {
+        "key": "teach",
+        "list": true,
+        "image": {
+          "src": "/product-images/journal/article-early-education-scene.webp",
+          "width": 1400,
+          "height": 1050
+        }
+      },
+      {
+        "key": "buildOff",
+        "list": true,
+        "ordered": true,
+        "table": true,
+        "image": {
+          "src": "/product-images/journal/article-early-education-build-off.webp",
+          "width": 1400,
+          "height": 1050
+        }
+      },
+      {
+        "key": "judge",
+        "table": true,
+        "image": {
+          "src": "/product-images/journal/article-early-education-creatures.webp",
+          "width": 1400,
+          "height": 1050
+        }
+      },
+      {
+        "key": "plan",
+        "list": true,
+        "image": {
+          "src": "/product-images/journal/article-early-education-garden.webp",
+          "width": 1400,
+          "height": 1050
+        }
+      },
+      {
+        "key": "home"
+      },
+      {
+        "key": "choose",
+        "links": [
+          {
+            "key": "oceanL2",
+            "href": "product-coral-reef-l2.html"
+          },
+          {
+            "key": "oceanL3",
+            "href": "product-coral-reef-l3.html"
+          },
+          {
+            "key": "waffleL2",
+            "href": "product-waffle-building-blocks-80.html"
+          },
+          {
+            "key": "waffleL3",
+            "href": "product-waffle-building-blocks-128.html"
+          },
+          {
+            "key": "procurement",
+            "href": "procurement.html"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "key": "oceanWorldL2",
+        "href": "article-ocean-world-l2.html"
+      },
+      {
+        "key": "coralPlay",
+        "href": "coral-reef-building-toy-play-ideas.html"
+      },
+      {
+        "key": "robot",
+        "href": "article-building-a-robot.html"
+      },
+      {
+        "key": "waffleStem",
+        "href": "article-waffle-blocks-stem-toddler.html"
+      },
+      {
+        "key": "procurement",
+        "href": "procurement.html"
+      },
+      {
+        "key": "products",
+        "href": "index.html#products"
+      }
+    ]
+  }
+}
