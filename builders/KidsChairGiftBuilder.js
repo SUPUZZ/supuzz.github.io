@@ -1,27 +1,17 @@
-const path = require('node:path');
+const ArticleBuilder = require('./ArticleBuilder');
 
-// Migrated from the legacy static article. The localized body is kept verbatim
-// so the original layout and copy stay unchanged across all seven locales.
-class KidsChairGiftBuilder {
-    constructor({ rootDir = path.resolve(__dirname, '..') } = {}) {
-        this.rootDir = rootDir;
-    }
-
-    build() {
-        return require('../scripts/build-pages').run(this.rootDir, ['kids-chair-gift']);
-    }
-
-    render({ content, escape }) {
-        const mainClass = content.mainClass ? ` class="${escape(content.mainClass)}"` : '';
-        return `<main${mainClass}>${content.body}</main>`;
+// Standard article layout; localized copy lives in
+// resource/pages/kids-chair-gift/<locale>.json.
+class KidsChairGiftBuilder extends ArticleBuilder {
+    constructor(options = {}) {
+        super({ ...options, pageId: 'kids-chair-gift' });
     }
 
     structuredData({ content }) {
-        if (!Array.isArray(content.faq) || !content.faq.length) return [];
         return [{
             '@context': 'https://schema.org',
             '@type': 'FAQPage',
-            mainEntity: content.faq.map(({ question, answer }) => ({
+            mainEntity: content.faq.items.map(({ question, answer }) => ({
                 '@type': 'Question',
                 name: question,
                 acceptedAnswer: { '@type': 'Answer', text: answer }

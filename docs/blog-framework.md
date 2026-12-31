@@ -106,7 +106,7 @@ if (require.main === module) new ExampleBuilder().build();
 
 ### 2. 专用 Builder：保留旧版式
 
-9 篇旧文章使用各自专用 Builder，正文 HTML 逐字保存在各语言 JSON 的 `body` 字段：
+8 篇旧文章使用各自专用 Builder，正文 HTML 逐字保存在各语言 JSON 的 `body` 字段：
 
 - `HowSupuzzDesignsBuilder`
 - `ThanksgivingKenyaBuilder`
@@ -115,8 +115,9 @@ if (require.main === module) new ExampleBuilder().build();
 - `CoralReefPlayBuilder`
 - `ToddlerChairsBuilder`
 - `OceanWorldL2Builder`
-- `KidsChairGiftBuilder`
 - `WaffleEarlyEducationBuilder`
+
+`KidsChairGiftBuilder` 已从 `body` 迁移到标准 `ArticleBuilder`（保留 FAQPage 结构化数据）；2026-12-31 迁移时同时补齐了日语全文和繁体中文的英文残留描述。
 
 这类 Builder 的 `render()` 通常是：
 

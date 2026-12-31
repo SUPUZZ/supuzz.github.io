@@ -147,13 +147,13 @@ Games 菜单下的 `Puzzle Online` 指向各语言的 `puzzle.html`。页面由 
 
 验证：运行 `npm run pages:test`、`npm run pages:build`，针对实际新增页面执行 Parcel 构建，检查公共组件展开，再运行 `git diff --check`。生成器会拒绝覆盖不带当前来源注释的旧页面；迁移旧页面应先核对并保存旧内容，再明确替换为生成输出。
 
-全部 22 篇博客文章已迁入新框架，其中最后 9 篇保留原版式：`how-supuzz-designs-building-toys`、`thanksgiving-toys-to-kenya`、`halloween-toy-gifts-for-kids`、`dinosaur-building-blocks-ocean-inspired`、`coral-reef-building-toy-play-ideas`、`toddler-chairs-for-table`、`ocean-world-l2`、`kids-chair-gift`、`waffle-blocks-early-education`。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期和页面定义；同目录七份语言 JSON 保存各语言标题、描述和原有正文 HTML。标准文章复用 `builders/ArticleBuilder.js` 的布局；品牌故事、万圣节、恐龙、两栏玩法指南等使用各自的专用 Builder 和原 CSS，避免改变既有版式。
+全部 22 篇博客文章已迁入新框架，其中最后 8 篇保留原版式：`how-supuzz-designs-building-toys`、`thanksgiving-toys-to-kenya`、`halloween-toy-gifts-for-kids`、`dinosaur-building-blocks-ocean-inspired`、`coral-reef-building-toy-play-ideas`、`toddler-chairs-for-table`、`ocean-world-l2`、`waffle-blocks-early-education`。每篇文章只维护一个 `builders/<Article>Builder.js`，`resource/pages/<id>/page.json` 保存共享图片、日期和页面定义；同目录七份语言 JSON 保存各语言标题、描述和原有正文 HTML。标准文章复用 `builders/ArticleBuilder.js` 的布局（`kids-chair-gift` 已迁移为标准文章）；品牌故事、万圣节、恐龙、两栏玩法指南等使用各自的专用 Builder 和原 CSS，避免改变既有版式。
 
 ### 博客文章框架
 
 博客文章、博客列表、首页最新文章的完整文件结构、SEO 分工、图片规则和新增/修改步骤，见 [docs/blog-framework.md](docs/blog-framework.md)。
 
-- 每篇文章一个 `resource/pages/<id>/` + 一个 Builder；标准文章继承 `ArticleBuilder`，9 篇旧文用专用 Builder 逐字保留原版式。
+- 每篇文章一个 `resource/pages/<id>/` + 一个 Builder；标准文章继承 `ArticleBuilder`，8 篇旧文用专用 Builder 逐字保留原版式。
 - `page.json` 的 `file`/`locales` 决定输出路径；Builder 的 `build()` 只指定页面 ID。
 - 博客列表和首页最新文章只读 `resource/pages`，不依赖已生成的文章 HTML。
 - 生成文章 HTML 不纳入 git；`npm run build` / `npm start` 先在 prebuild 生成，再交给 Parcel。
